@@ -927,13 +927,21 @@
         "privacy": []
       },
       "screenshots": [],
-      "version": "355.0_1.13.0",
-      "versionDate": "2026-11-26T19:39:30Z",
-      "versionDescription": "Unbound official IPA, Discord 355.0_1.13.0, upstream release loader-latest. The current inspected build contains five app extensions; free signing may use multiple App IDs. Discord updates can break compatibility. Requires iOS 16.0 or later.",
+      "version": "355.0_1.13.1",
+      "versionDate": "2026-11-28T13:33:28Z",
+      "versionDescription": "Unbound official IPA, Discord 355.0_1.13.1, upstream release loader-latest. The current inspected build contains five app extensions; free signing may use multiple App IDs. Discord updates can break compatibility. Requires iOS 16.0 or later.",
       "downloadURL": "https://github.com/marioparaschiv/unbound/releases/download/loader-latest/Unbound.ipa",
-      "size": 85568821,
+      "size": 85569830,
       "minOSVersion": "16.0",
       "versions": [
+        {
+          "version": "355.0_1.13.1",
+          "date": "2026-11-28T13:33:28Z",
+          "size": 85569830,
+          "downloadURL": "https://github.com/marioparaschiv/unbound/releases/download/loader-latest/Unbound.ipa",
+          "localizedDescription": "Unbound official IPA, Discord 355.0_1.13.1, upstream release loader-latest. The current inspected build contains five app extensions; free signing may use multiple App IDs. Discord updates can break compatibility. Requires iOS 16.0 or later.",
+          "minOSVersion": "16.0"
+        },
         {
           "version": "355.0_1.13.0",
           "date": "2026-11-26T19:39:30Z",
@@ -1005,19 +1013,21 @@
           "downloadURL": "https://github.com/marioparaschiv/unbound/releases/download/loader-latest/Unbound.ipa",
           "localizedDescription": "Unbound official IPA, Discord 354.0_1.10.0, upstream release loader-latest. The current inspected build contains five app extensions; free signing may use multiple App IDs. Discord updates can break compatibility. Requires iOS 16.0 or later.",
           "minOSVersion": "16.0"
-        },
-        {
-          "version": "305.1",
-          "date": "2026-03-08T22:04:51Z",
-          "size": 94058786,
-          "downloadURL": "https://github.com/C0C0B01/KettuTweak/releases/download/v305.1/KettuTweak.ipa",
-          "localizedDescription": "KettuTweak official IPA, Discord 305.1, upstream release v305.1. This project currently provides an older Discord build; it may not work with the current Discord service. Requires iOS 15.1 or later.",
-          "minOSVersion": "15.1"
         }
       ]
     }
   ],
   "news": [
+    {
+      "title": "Upstream update: Unbound 355.0_1.13.1",
+      "identifier": "auto-marioparaschiv-unbound-804683786",
+      "caption": "Detected official release loader-latest from marioparaschiv/unbound. The IPA reports app version 355.0_1.13.1 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-11-28T13:33:28Z",
+      "tintColor": "5865F2",
+      "imageURL": "https://github.com/marioparaschiv.png",
+      "notify": true,
+      "url": "https://github.com/marioparaschiv/unbound/releases/tag/loader-latest"
+    },
     {
       "title": "Upstream update: Unbound 355.0_1.13.0",
       "identifier": "auto-marioparaschiv-unbound-797422019",
@@ -1307,16 +1317,6 @@
       "imageURL": "https://github.com/SideStore.png",
       "notify": true,
       "url": "https://github.com/KB01111/Sideload-Sources"
-    },
-    {
-      "title": "NEW: Mirarr 3.3.2 — FOSS movie & TV app (25 apps!)",
-      "identifier": "update-2026-08-08-mirarr",
-      "caption": "Mirarr, a free & open-source movie and TV app (Flutter, cross-platform), is now included from its official GitHub Release IPA v3.3.2. 25 apps live — pull-to-refresh Sources to update.",
-      "date": "2026-08-08T19:00:00Z",
-      "tintColor": "E50914",
-      "imageURL": "https://github.com/mirarr-app.png",
-      "notify": true,
-      "url": "https://github.com/mirarr-app/mirarr/releases/tag/3.3.2"
     }
   ]
 }

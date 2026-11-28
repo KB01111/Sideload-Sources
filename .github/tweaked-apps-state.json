@@ -13,11 +13,11 @@
     "marioparaschiv/unbound": {
       "releaseId": 459833691,
       "tag": "loader-latest",
-      "assetId": 797422019,
-      "assetUpdatedAt": "2026-11-26T19:39:28Z",
-      "version": "355.0_1.13.0",
+      "assetId": 804683786,
+      "assetUpdatedAt": "2026-11-28T13:33:28Z",
+      "version": "355.0_1.13.1",
       "minOSVersion": "16.0",
-      "size": 85568821,
+      "size": 85569830,
       "downloadURL": "https://github.com/marioparaschiv/unbound/releases/download/loader-latest/Unbound.ipa"
     },
     "C0C0B01/KettuTweak": {
