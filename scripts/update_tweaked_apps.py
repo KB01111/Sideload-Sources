@@ -71,6 +71,11 @@ def latest_release_and_asset(project: dict[str, Any]) -> tuple[dict[str, Any], d
     for release in releases:
         if release.get("draft") or release.get("prerelease"):
             continue
+        ipa_assets = [asset for asset in release.get("assets", []) if asset.get("name", "").lower().endswith(".ipa") and asset.get("state") == "uploaded"]
+        if project.get("requireSingleIPA") and ipa_assets:
+            if len(ipa_assets) != 1:
+                raise RuntimeError(f"Ambiguous stable IPA release for {project['repo']}: expected one IPA, found {len(ipa_assets)}")
+            return release, ipa_assets[0]
         matching = [
             asset for asset in release.get("assets", [])
             if fnmatch.fnmatchcase(asset.get("name", ""), pattern)
@@ -84,7 +89,7 @@ def latest_release_and_asset(project: dict[str, Any]) -> tuple[dict[str, Any], d
     raise RuntimeError(f"No stable release IPA matching {pattern!r} found for {project['repo']}")
 
 
-def ipa_info(download_url: str, expected_size: int, expected_bundle: str) -> tuple[dict[str, Any], int]:
+def ipa_info(download_url: str, expected_size: int, expected_bundle: str | None) -> tuple[dict[str, Any], int]:
     request = urllib.request.Request(download_url, headers={"User-Agent": USER_AGENT})
     total = 0
     with tempfile.SpooledTemporaryFile(max_size=16 * 1024 * 1024, mode="w+b") as package:
@@ -110,13 +115,15 @@ def ipa_info(download_url: str, expected_size: int, expected_bundle: str) -> tup
                     if name.startswith("Payload/") and name.count("/") == 2
                     and name.endswith(".app/Info.plist")
                 ]
-                matches = []
+                app_infos = []
                 for plist_path in plist_paths:
+                    if archive.getinfo(plist_path).file_size > 2 * 1024 * 1024:
+                        raise RuntimeError(f"IPA Info.plist exceeds 2 MiB: {plist_path}")
                     info = plistlib.loads(archive.read(plist_path))
-                    if info.get("CFBundleIdentifier") == expected_bundle:
-                        matches.append(info)
+                    app_infos.append(info)
         except (zipfile.BadZipFile, plistlib.InvalidFileException) as exc:
             raise RuntimeError(f"Could not read IPA Info.plist for {download_url}: {exc}") from exc
+    matches = app_infos if expected_bundle is None else [item for item in app_infos if item.get("CFBundleIdentifier") == expected_bundle]
     if len(matches) != 1:
         found = [item.get("CFBundleIdentifier") for item in matches]
         raise RuntimeError(
@@ -291,7 +298,13 @@ def main() -> int:
     changed_repos: list[str] = []
 
     for project in projects:
-        release, asset = latest_release_and_asset(project)
+        try:
+            release, asset = latest_release_and_asset(project)
+        except Exception as exc:
+            if project.get("autoDiscovered"):
+                print(f"Skipping unavailable auto-discovered project {project['repo']}: {exc}")
+                continue
+            raise
         repo = project["repo"]
         old_state = state["projects"].get(repo, {})
         identity = {
@@ -305,9 +318,15 @@ def main() -> int:
         need_inspection = identity != old_identity or not project_version_present(existing_app, project)
 
         if need_inspection:
-            info, downloaded_size = ipa_info(
-                asset["browser_download_url"], int(asset["size"]), project["expectedBundleIdentifier"]
-            )
+            try:
+                info, downloaded_size = ipa_info(
+                    asset["browser_download_url"], int(asset["size"]), project["expectedBundleIdentifier"]
+                )
+            except Exception as exc:
+                if project.get("autoDiscovered"):
+                    print(f"Skipping invalid auto-discovered IPA {project['repo']}: {exc}")
+                    continue
+                raise
             record = version_record(project, release, asset, info)
             record["size"] = downloaded_size
             prior_version = old_state.get("version")
@@ -349,6 +368,7 @@ def main() -> int:
     count = len(source.get("apps", []))
     description = source.get("description", "")
     description = re.sub(r"\b\d+ direct upstream GitHub Release IPAs\b", f"{count} direct upstream GitHub Release IPAs", description)
+    description = description.replace("Curated SideStore/AltStore source", "SideStore/AltStore source")
     source["description"] = description
 
     SOURCE_PATH.write_text(json.dumps(source, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

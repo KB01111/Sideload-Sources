@@ -19,6 +19,32 @@
       "iconURL": "https://github.com/marioparaschiv.png",
       "tintColor": "5865F2",
       "category": "social"
+    },
+    "auto-guohuiyuan-go-music-dl": {
+      "name": "MusicDL",
+      "bundleIdentifier": "com.guohuiyuan.musicdl",
+      "developerName": "guohuiyuan",
+      "subtitle": "Multi-source music search and download app",
+      "localizedDescription": "MusicDL is a cross-platform music search and download app with an unsigned iOS IPA for self-signing. Use it only to access content you are authorized to download. GitHub discovery signal: 6,985 repository stars at addition; this is not a user rating. Automatically discovered; the package is not security-audited or endorsed. Review the upstream project before installing.",
+      "iconURL": "https://raw.githubusercontent.com/guohuiyuan/go-music-dl/main/internal/web/templates/static/images/icon.png",
+      "tintColor": "4455AA",
+      "category": "entertainment",
+      "autoDiscovered": true,
+      "discoveryStars": 6985,
+      "upstreamRepo": "guohuiyuan/go-music-dl"
+    },
+    "auto-inukaasith-twindesk": {
+      "name": "TwinDesk",
+      "bundleIdentifier": "com.twindesk.ios",
+      "developerName": "InukaAsith",
+      "subtitle": "All your computers and your phone/iPhone, working as one desk.",
+      "localizedDescription": "All your computers and your phone/iPhone, working as one desk. GitHub discovery signal: 5221 repository stars at addition; this is not a user rating. Automatically discovered using GitHub popularity and recent-activity signals. The package is not security-audited or endorsed; review the upstream project before installing.",
+      "iconURL": "https://github.com/InukaAsith.png",
+      "tintColor": "4455AA",
+      "category": "utilities",
+      "autoDiscovered": true,
+      "discoveryStars": 5221,
+      "upstreamRepo": "InukaAsith/TwinDesk"
     }
   },
   "projects": [
@@ -50,6 +76,30 @@
       "expectedBundleIdentifier": "com.hammerandchisel.discord",
       "releasePolicy": "latest-stable-with-matching-ipa",
       "description": "KettuTweak official IPA, Discord {version}, upstream release {tag}. This project currently provides an older Discord build; it may not work with the current Discord service.",
+      "minimumIOSNote": "Read from the bundled app Info.plist."
+    },
+    {
+      "repo": "guohuiyuan/go-music-dl",
+      "group": "auto-guohuiyuan-go-music-dl",
+      "displayName": "MusicDL",
+      "assetGlob": "*.ipa",
+      "requireSingleIPA": true,
+      "autoDiscovered": true,
+      "expectedBundleIdentifier": "com.guohuiyuan.musicdl",
+      "releasePolicy": "latest-stable-single-ipa-within-45-days",
+      "description": "Automatically tracked IPA from guohuiyuan/go-music-dl, upstream release {tag} (embedded app version {version}).",
+      "minimumIOSNote": "Read from the bundled app Info.plist."
+    },
+    {
+      "repo": "InukaAsith/TwinDesk",
+      "group": "auto-inukaasith-twindesk",
+      "displayName": "TwinDesk",
+      "assetGlob": "*.ipa",
+      "requireSingleIPA": true,
+      "autoDiscovered": true,
+      "expectedBundleIdentifier": "com.twindesk.ios",
+      "releasePolicy": "latest-stable-single-ipa-within-45-days",
+      "description": "Automatically tracked IPA from InukaAsith/TwinDesk, upstream release {tag} (embedded app version {version}).",
       "minimumIOSNote": "Read from the bundled app Info.plist."
     }
   ]

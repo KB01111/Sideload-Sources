@@ -1,6 +1,6 @@
 # Kevin's GitHub Sideload Source
 
-A SideStore/AltStore catalog of iOS apps whose install packages are published as first-party GitHub Release assets. It now contains **33 entries**. Every package link goes directly to its upstream release asset; there are no repacked IPAs.
+A SideStore/AltStore catalog of iOS apps whose install packages are published as first-party GitHub Release assets. It now contains **35 entries**. Every package link goes directly to its upstream release asset; there are no repacked IPAs. The catalog also runs a daily, popularity-and-recency-based discovery scan; automatic discovery is not a safety endorsement.
 
 The latest relevant upstream IPA is listed. Alpha, beta, nightly and automated daily builds are marked **PRE-RELEASE**. Where upstream changes a bundle ID, the preview is listed separately rather than presented as an update to the stable app. Read each app description and minimum iOS version before installing.
 
@@ -51,6 +51,8 @@ In SideStore, open **Settings → Sources → Add Source** and paste the URL. Af
 | AppDB | `it.ned.appdb-ios` | [1.1.6](https://github.com/n3d1117/appdb/releases/tag/v1.1.6) | Client for the appdb.to catalog. Review the content and source you choose. |
 | AerioTV | `app.molinete.aerio` | [1.8.44](https://github.com/jonzey231/AerioTV/releases/tag/v1.8.44) | IPTV player for user-configured playlists and servers; iOS 18+. |
 | Mirarr | `com.example.Mirarr` | [3.3.3](https://github.com/mirarr-app/mirarr/releases/tag/3.3.3) | Cross-platform movie and TV app; use authorized sources only. |
+| MusicDL | `com.guohuiyuan.musicdl` | Auto-updated | [Upstream project](https://github.com/guohuiyuan/go-music-dl); 6,985 GitHub stars at discovery (not a rating); see the live source feed for the current version. Not security-audited. <!-- auto-discovered:guohuiyuan/go-music-dl -->
+| TwinDesk | `com.twindesk.ios` | Auto-updated | [Upstream project](https://github.com/InukaAsith/TwinDesk); 5,221 GitHub stars at discovery (not a rating); see the live source feed for the current version. Not security-audited. <!-- auto-discovered:inukaasith/twindesk -->
 
 ## Modified apps and compatibility notes
 
@@ -63,13 +65,19 @@ Pocket8 needs cartridges supplied by the user. AerioTV needs a user-configured s
 
 ## Automatic updates for modified clients
 
-The repository GitHub Action at `.github/workflows/update-tweaked-apps.yml` checks the official GitHub release assets for TwitchMods, Unbound, and KettuTweak every six hours, and can also be run manually from the Actions tab. When an upstream IPA changes, the updater reads that IPA's `Info.plist` and updates the catalog version, package size, download link, and iOS minimum. Unbound and KettuTweak share Discord's bundle ID, so they remain under one source listing. The action only tracks these three projects; the other catalog entries are not automatically refreshed.
+The repository GitHub Action at `.github/workflows/update-tweaked-apps.yml` checks the official GitHub release assets for TwitchMods, Unbound, KettuTweak, and apps accepted by daily discovery every six hours. When an upstream IPA changes, the updater reads that IPA's `Info.plist` and updates the catalog version, package size, download link, and iOS minimum. Unbound and KettuTweak share Discord's bundle ID, so they remain under one source listing. Other entries not declared in the tracker configuration still require manual maintenance.
 
 The action updates and publishes the source feed, but it does not silently install an app on an iPhone. Refresh the source in SideStore and tap **Update** when SideStore offers it. SideStore requires the source version to match `CFBundleShortVersionString`; when a tweak-only release changes the IPA but leaves the embedded app version unchanged, SideStore may not show its normal update button even though the source asset has been refreshed. Such a release is noted in the feed news; reinstalling that unchanged-version build may still require a manual step.
 
+## Daily app discovery
+
+The workflow at `.github/workflows/discover-trending-apps.yml` runs once daily and can also be started from GitHub Actions. “Trending” is a limited GitHub heuristic, not a rating: a candidate must have at least 100 stars, recent repository activity within 60 days, and a stable GitHub release with exactly one IPA asset published within 45 days. The repository must be at least 30 days old, not a fork or archived, have a recognized SPDX license, and describe an iOS app and sideloading. The IPA must be no larger than 250 MiB and contain one root app with a valid bundle ID, embedded version, and minimum iOS version. Duplicate bundle IDs and projects with multiple IPA assets are rejected; no more than two apps are added per run.
+
+Accepted release assets are checked for their `Info.plist` and then added to the same tracker configuration used by the six-hour updater. The automation does not install apps, inspect their code for malware, or guarantee that upstream releases are trustworthy or compatible. Review the upstream repository and release before installing. Projects whose README suggests piracy, bypassing paid features, or adult-oriented content are excluded from automatic intake.
+
 ## Maintenance
 
-Catalog versions, sizes, bundle IDs and minimum iOS requirements are taken from upstream metadata and the IPA's `Info.plist`. The scheduled updater validates the embedded bundle ID against the tracked entry before publishing. Other apps not listed in the updater configuration still require manual maintenance.
+Catalog versions, sizes, bundle IDs and minimum iOS requirements are taken from upstream metadata and the IPA's `Info.plist`. The scheduled updater validates the embedded bundle ID against the tracked entry before publishing. Apps outside the updater configuration still require manual maintenance.
 
 ## TrollStore-only apps
 

@@ -2,7 +2,7 @@
   "name": "Kevin's Legit GitHub Sideload",
   "identifier": "com.kevin.legit-github-sideload",
   "subtitle": "Open-source + tweaked IPAs — every IPA from GitHub Releases",
-  "description": "Curated SideStore/AltStore source — 33 direct upstream GitHub Release IPAs. The latest relevant release IPA is listed; alpha, beta, nightly and automated daily builds are clearly labelled as previews. No repacked downloads. Add via SideStore: Settings > Sources > Add Source > https://kb01111.github.io/Sideload-Sources/source.json",
+  "description": "SideStore/AltStore source — 35 direct upstream GitHub Release IPAs. The latest relevant release IPA is listed; alpha, beta, nightly and automated daily builds are clearly labelled as previews. No repacked downloads. Add via SideStore: Settings > Sources > Add Source > https://kb01111.github.io/Sideload-Sources/source.json",
   "iconURL": "https://github.com/KB01111.png",
   "website": "https://github.com/KB01111/Sideload-Sources",
   "sourceURL": "https://kb01111.github.io/Sideload-Sources/source.json",
@@ -1015,9 +1015,91 @@
           "minOSVersion": "15.1"
         }
       ]
+    },
+    {
+      "name": "MusicDL",
+      "bundleIdentifier": "com.guohuiyuan.musicdl",
+      "developerName": "guohuiyuan",
+      "subtitle": "Multi-source music search and download app",
+      "localizedDescription": "MusicDL is a cross-platform music search and download app with an unsigned iOS IPA for self-signing. Use it only to access content you are authorized to download. GitHub discovery signal: 6,985 repository stars at addition; this is not a user rating. Automatically discovered; the package is not security-audited or endorsed. Review the upstream project before installing.",
+      "iconURL": "https://raw.githubusercontent.com/guohuiyuan/go-music-dl/main/internal/web/templates/static/images/icon.png",
+      "tintColor": "4455AA",
+      "category": "entertainment",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": []
+      },
+      "screenshots": [],
+      "version": "1.0.0",
+      "versionDate": "2026-11-30T04:11:14Z",
+      "versionDescription": "Automatically tracked IPA from guohuiyuan/go-music-dl, upstream release v1.1.8 (embedded app version 1.0.0). Requires iOS 13.0 or later. Automatically discovered; review upstream before installing.",
+      "downloadURL": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.8/music-dl-ios-unsigned.ipa",
+      "size": 15511637,
+      "minOSVersion": "13.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-11-30T04:11:14Z",
+          "size": 15511637,
+          "downloadURL": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.8/music-dl-ios-unsigned.ipa",
+          "localizedDescription": "Automatically tracked IPA from guohuiyuan/go-music-dl, upstream release v1.1.8 (embedded app version 1.0.0). Requires iOS 13.0 or later. Automatically discovered; review upstream before installing.",
+          "minOSVersion": "13.0"
+        }
+      ]
+    },
+    {
+      "name": "TwinDesk",
+      "bundleIdentifier": "com.twindesk.ios",
+      "developerName": "InukaAsith",
+      "subtitle": "All your computers and your phone/iPhone, working as one desk.",
+      "localizedDescription": "All your computers and your phone/iPhone, working as one desk. GitHub discovery signal: 5221 repository stars at addition; this is not a user rating. Automatically discovered using GitHub popularity and recent-activity signals. The package is not security-audited or endorsed; review the upstream project before installing.",
+      "iconURL": "https://github.com/InukaAsith.png",
+      "tintColor": "4455AA",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": []
+      },
+      "screenshots": [],
+      "version": "3.2.1",
+      "versionDate": "2026-11-15T04:43:39Z",
+      "versionDescription": "Automatically tracked IPA from InukaAsith/TwinDesk, upstream release v3.2.1 (embedded app version 3.2.1). Requires iOS 16.0 or later. Automatically discovered; review upstream before installing.",
+      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.2.1/TwinDesk.ipa",
+      "size": 3706522,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "3.2.1",
+          "date": "2026-11-15T04:43:39Z",
+          "size": 3706522,
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.2.1/TwinDesk.ipa",
+          "localizedDescription": "Automatically tracked IPA from InukaAsith/TwinDesk, upstream release v3.2.1 (embedded app version 3.2.1). Requires iOS 16.0 or later. Automatically discovered; review upstream before installing.",
+          "minOSVersion": "16.0"
+        }
+      ]
     }
   ],
   "news": [
+    {
+      "title": "New automatically discovered app: TwinDesk",
+      "identifier": "discovery-inukaasith-twindesk",
+      "caption": "Added from InukaAsith/TwinDesk after it met the repository and release filters (5221 GitHub stars). The embedded app version is 3.2.1 and requires iOS 16.0. This is an automated discovery, not a security audit.",
+      "date": "2026-11-15T04:43:39Z",
+      "tintColor": "4455AA",
+      "imageURL": "https://github.com/InukaAsith.png",
+      "notify": false,
+      "url": "https://github.com/InukaAsith/TwinDesk/releases/tag/v3.2.1"
+    },
+    {
+      "title": "New automatically discovered app: MusicDL",
+      "identifier": "discovery-guohuiyuan-go-music-dl",
+      "caption": "Added from guohuiyuan/go-music-dl after it met the repository and release filters (6985 GitHub stars). The embedded app version is 1.0.0 and requires iOS 13.0. This is an automated discovery, not a security audit.",
+      "date": "2026-11-30T04:11:14Z",
+      "tintColor": "4455AA",
+      "imageURL": "https://github.com/guohuiyuan.png",
+      "notify": false,
+      "url": "https://github.com/guohuiyuan/go-music-dl/releases/tag/v1.1.8"
+    },
     {
       "title": "Upstream update: Unbound 355.0_1.13.1",
       "identifier": "auto-marioparaschiv-unbound-804683786",
@@ -1297,26 +1379,6 @@
       "imageURL": "https://github.com/mrdrvt99.png",
       "notify": true,
       "url": "https://github.com/mrdrvt99/YouProEXTRA/releases/tag/ytl-ipa6"
-    },
-    {
-      "title": "Added YTKACE modified YouTube IPA (31 apps)",
-      "identifier": "update-2026-11-02-ytkace",
-      "caption": "Added YTKACE 1.1.4, a first-party modified YouTube IPA for iOS 17+, and linked the maintainer’s iOS 16-compatible build in the listing notes. Existing modified clients BHTwitter and Apollo Patched remain in the catalog. Cracked subscription-bypass builds are excluded.",
-      "date": "2026-11-02T08:36:00Z",
-      "tintColor": "FF0000",
-      "imageURL": "https://github.com/itzzace.png",
-      "notify": true,
-      "url": "https://github.com/itzzace/ytkace/releases/tag/v1.1.4"
-    },
-    {
-      "title": "Catalog refresh: latest IPAs and 5 additions (30 apps)",
-      "identifier": "update-2026-11-02-latest-builds-and-apps",
-      "caption": "Updated UTM, SideStore, iSH, LiveContainer, StikDebug, Yattee and Mirarr from upstream GitHub releases. Added Provenance Alpha, Pocket8, Spotube 6 Beta, AerioTV and Roam Control. Alpha/beta/nightly builds and their iOS requirements are labelled in the app descriptions.",
-      "date": "2026-11-02T08:07:00Z",
-      "tintColor": "0A84FF",
-      "imageURL": "https://github.com/SideStore.png",
-      "notify": true,
-      "url": "https://github.com/KB01111/Sideload-Sources"
     }
   ]
 }
