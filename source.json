@@ -2,7 +2,7 @@
   "name": "Kevin's Legit GitHub Sideload",
   "identifier": "com.kevin.legit-github-sideload",
   "subtitle": "Open-source + tweaked IPAs — every IPA from GitHub Releases",
-  "description": "SideStore/AltStore source — 35 direct upstream GitHub Release IPAs. The latest relevant release IPA is listed; alpha, beta, nightly and automated daily builds are clearly labelled as previews. No repacked downloads. Add via SideStore: Settings > Sources > Add Source > https://kb01111.github.io/Sideload-Sources/source.json",
+  "description": "SideStore/AltStore source — 37 direct upstream GitHub Release IPAs. The latest relevant release IPA is listed; alpha, beta, nightly and automated daily builds are clearly labelled as previews. No repacked downloads. Add via SideStore: Settings > Sources > Add Source > https://kb01111.github.io/Sideload-Sources/source.json",
   "iconURL": "https://github.com/KB01111.png",
   "website": "https://github.com/KB01111/Sideload-Sources",
   "sourceURL": "https://kb01111.github.io/Sideload-Sources/source.json",
@@ -1077,9 +1077,91 @@
           "minOSVersion": "16.0"
         }
       ]
+    },
+    {
+      "name": "Aidoku",
+      "bundleIdentifier": "app.aidoku.Aidoku",
+      "developerName": "Aidoku",
+      "subtitle": "Manga reading app for iOS, iPadOS, and macOS",
+      "localizedDescription": "Manga reading app for iOS, iPadOS, and macOS GitHub discovery signal: 4839 repository stars at addition; this is not a user rating. Automatically discovered using GitHub popularity and recent-activity signals. The package is not security-audited or endorsed; review the upstream project before installing.",
+      "iconURL": "https://github.com/Aidoku.png",
+      "tintColor": "4455AA",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": []
+      },
+      "screenshots": [],
+      "version": "0.9.1",
+      "versionDate": "2026-11-30T19:57:32Z",
+      "versionDescription": "Automatically tracked IPA from Aidoku/Aidoku, upstream release v0.9.1 (embedded app version 0.9.1). Requires iOS 15.0 or later. Automatically discovered; review upstream before installing.",
+      "downloadURL": "https://github.com/Aidoku/Aidoku/releases/download/v0.9.1/Aidoku.ipa",
+      "size": 15039389,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "0.9.1",
+          "date": "2026-11-30T19:57:32Z",
+          "size": 15039389,
+          "downloadURL": "https://github.com/Aidoku/Aidoku/releases/download/v0.9.1/Aidoku.ipa",
+          "localizedDescription": "Automatically tracked IPA from Aidoku/Aidoku, upstream release v0.9.1 (embedded app version 0.9.1). Requires iOS 15.0 or later. Automatically discovered; review upstream before installing.",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Husk",
+      "bundleIdentifier": "com.husk.app",
+      "developerName": "Leviidev",
+      "subtitle": "Run Android on iOS",
+      "localizedDescription": "Run Android on iOS. Natively or Emulated. GitHub discovery signal: 3639 repository stars at addition; this is not a user rating. Automatically discovered using GitHub popularity and recent-activity signals. The package is not security-audited or endorsed; review the upstream project before installing.",
+      "iconURL": "https://github.com/Leviidev.png",
+      "tintColor": "4455AA",
+      "category": "games",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": []
+      },
+      "screenshots": [],
+      "version": "3.4",
+      "versionDate": "2026-11-05T03:33:53Z",
+      "versionDescription": "Automatically tracked IPA from Leviidev/Husk, upstream release 3.4 (embedded app version 3.4). Requires iOS 15.5 or later. Automatically discovered; review upstream before installing.",
+      "downloadURL": "https://github.com/Leviidev/Husk/releases/download/3.4/Husk.ipa",
+      "size": 142303569,
+      "minOSVersion": "15.5",
+      "versions": [
+        {
+          "version": "3.4",
+          "date": "2026-11-05T03:33:53Z",
+          "size": 142303569,
+          "downloadURL": "https://github.com/Leviidev/Husk/releases/download/3.4/Husk.ipa",
+          "localizedDescription": "Automatically tracked IPA from Leviidev/Husk, upstream release 3.4 (embedded app version 3.4). Requires iOS 15.5 or later. Automatically discovered; review upstream before installing.",
+          "minOSVersion": "15.5"
+        }
+      ]
     }
   ],
   "news": [
+    {
+      "title": "New automatically discovered app: Husk",
+      "identifier": "discovery-leviidev-husk",
+      "caption": "Added from Leviidev/Husk after it met the repository and release filters (3639 GitHub stars). The embedded app version is 3.4 and requires iOS 15.5. This is an automated discovery, not a security audit.",
+      "date": "2026-11-05T03:33:53Z",
+      "tintColor": "4455AA",
+      "imageURL": "https://github.com/Leviidev.png",
+      "notify": false,
+      "url": "https://github.com/Leviidev/Husk/releases/tag/3.4"
+    },
+    {
+      "title": "New automatically discovered app: Aidoku",
+      "identifier": "discovery-aidoku-aidoku",
+      "caption": "Added from Aidoku/Aidoku after it met the repository and release filters (4839 GitHub stars). The embedded app version is 0.9.1 and requires iOS 15.0. This is an automated discovery, not a security audit.",
+      "date": "2026-11-30T19:57:32Z",
+      "tintColor": "4455AA",
+      "imageURL": "https://github.com/Aidoku.png",
+      "notify": false,
+      "url": "https://github.com/Aidoku/Aidoku/releases/tag/v0.9.1"
+    },
     {
       "title": "New automatically discovered app: TwinDesk",
       "identifier": "discovery-inukaasith-twindesk",
@@ -1359,26 +1441,6 @@
       "imageURL": "https://github.com/gunnerkidBT.png",
       "notify": true,
       "url": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/tag/v31.9-0.1.18"
-    },
-    {
-      "title": "Added TwitchMods and Discord mods; release checks automated",
-      "identifier": "update-2026-11-05-tweaked-apps",
-      "caption": "Added TwitchMods and a single Discord-mod listing with Unbound and the older KettuTweak build, each linked to official IPA assets. GitHub Actions now checks their upstream releases every six hours and refreshes the catalog metadata. SideStore still requires source refresh and a tap on Update; unchanged embedded app versions may not trigger its update button.",
-      "date": "2026-11-05T14:33:00Z",
-      "tintColor": "5865F2",
-      "imageURL": "https://github.com/marioparaschiv.png",
-      "notify": true,
-      "url": "https://github.com/KB01111/Sideload-Sources/actions/workflows/update-tweaked-apps.yml"
-    },
-    {
-      "title": "Added YouProEXTRA YouTube build; retained YTKACE options",
-      "identifier": "update-2026-11-02-youproextra",
-      "caption": "The YouTube listing now defaults to YouProEXTRA / YouTubePlus 6.0-b2 (YouTube 21.43.5, iOS 17+). YTKACE 1.1.4 variants remain in the same listing for iOS 17+ and iOS 16. Upstream labels YouProEXTRA as cracked and says no subscription is required. All use the same YouTube bundle ID, so the source keeps one listing.",
-      "date": "2026-11-02T08:40:00Z",
-      "tintColor": "FF0000",
-      "imageURL": "https://github.com/mrdrvt99.png",
-      "notify": true,
-      "url": "https://github.com/mrdrvt99/YouProEXTRA/releases/tag/ytl-ipa6"
     }
   ]
 }

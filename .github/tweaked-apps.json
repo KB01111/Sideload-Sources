@@ -45,6 +45,32 @@
       "autoDiscovered": true,
       "discoveryStars": 5221,
       "upstreamRepo": "InukaAsith/TwinDesk"
+    },
+    "auto-aidoku-aidoku": {
+      "name": "Aidoku",
+      "bundleIdentifier": "app.aidoku.Aidoku",
+      "developerName": "Aidoku",
+      "subtitle": "Manga reading app for iOS, iPadOS, and macOS",
+      "localizedDescription": "Manga reading app for iOS, iPadOS, and macOS GitHub discovery signal: 4839 repository stars at addition; this is not a user rating. Automatically discovered using GitHub popularity and recent-activity signals. The package is not security-audited or endorsed; review the upstream project before installing.",
+      "iconURL": "https://github.com/Aidoku.png",
+      "tintColor": "4455AA",
+      "category": "utilities",
+      "autoDiscovered": true,
+      "discoveryStars": 4839,
+      "upstreamRepo": "Aidoku/Aidoku"
+    },
+    "auto-leviidev-husk": {
+      "name": "Husk",
+      "bundleIdentifier": "com.husk.app",
+      "developerName": "Leviidev",
+      "subtitle": "Run Android on iOS",
+      "localizedDescription": "Run Android on iOS. Natively or Emulated. GitHub discovery signal: 3639 repository stars at addition; this is not a user rating. Automatically discovered using GitHub popularity and recent-activity signals. The package is not security-audited or endorsed; review the upstream project before installing.",
+      "iconURL": "https://github.com/Leviidev.png",
+      "tintColor": "4455AA",
+      "category": "games",
+      "autoDiscovered": true,
+      "discoveryStars": 3639,
+      "upstreamRepo": "Leviidev/Husk"
     }
   },
   "projects": [
@@ -100,6 +126,30 @@
       "expectedBundleIdentifier": "com.twindesk.ios",
       "releasePolicy": "latest-stable-single-ipa-within-45-days",
       "description": "Automatically tracked IPA from InukaAsith/TwinDesk, upstream release {tag} (embedded app version {version}).",
+      "minimumIOSNote": "Read from the bundled app Info.plist."
+    },
+    {
+      "repo": "Aidoku/Aidoku",
+      "group": "auto-aidoku-aidoku",
+      "displayName": "Aidoku",
+      "assetGlob": "*.ipa",
+      "requireSingleIPA": true,
+      "autoDiscovered": true,
+      "expectedBundleIdentifier": "app.aidoku.Aidoku",
+      "releasePolicy": "latest-stable-single-ipa-within-45-days",
+      "description": "Automatically tracked IPA from Aidoku/Aidoku, upstream release {tag} (embedded app version {version}).",
+      "minimumIOSNote": "Read from the bundled app Info.plist."
+    },
+    {
+      "repo": "Leviidev/Husk",
+      "group": "auto-leviidev-husk",
+      "displayName": "Husk",
+      "assetGlob": "*.ipa",
+      "requireSingleIPA": true,
+      "autoDiscovered": true,
+      "expectedBundleIdentifier": "com.husk.app",
+      "releasePolicy": "latest-stable-single-ipa-within-45-days",
+      "description": "Automatically tracked IPA from Leviidev/Husk, upstream release {tag} (embedded app version {version}).",
       "minimumIOSNote": "Read from the bundled app Info.plist."
     }
   ]
