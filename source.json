@@ -1031,18 +1031,18 @@
       },
       "screenshots": [],
       "version": "1.0.0",
-      "versionDate": "2026-11-30T04:11:14Z",
-      "versionDescription": "Automatically tracked IPA from guohuiyuan/go-music-dl, upstream release v1.1.8 (embedded app version 1.0.0). Requires iOS 13.0 or later. Automatically discovered; review upstream before installing.",
+      "versionDate": "2026-12-02T04:47:44Z",
+      "versionDescription": "Automatically tracked IPA from guohuiyuan/go-music-dl, upstream release v1.1.8 (embedded app version 1.0.0). Requires iOS 13.0 or later.",
       "downloadURL": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.8/music-dl-ios-unsigned.ipa",
-      "size": 15511637,
+      "size": 15514688,
       "minOSVersion": "13.0",
       "versions": [
         {
           "version": "1.0.0",
-          "date": "2026-11-30T04:11:14Z",
-          "size": 15511637,
+          "date": "2026-12-02T04:47:44Z",
+          "size": 15514688,
           "downloadURL": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.8/music-dl-ios-unsigned.ipa",
-          "localizedDescription": "Automatically tracked IPA from guohuiyuan/go-music-dl, upstream release v1.1.8 (embedded app version 1.0.0). Requires iOS 13.0 or later. Automatically discovered; review upstream before installing.",
+          "localizedDescription": "Automatically tracked IPA from guohuiyuan/go-music-dl, upstream release v1.1.8 (embedded app version 1.0.0). Requires iOS 13.0 or later.",
           "minOSVersion": "13.0"
         }
       ]
@@ -1173,6 +1173,16 @@
     }
   ],
   "news": [
+    {
+      "title": "Upstream update: MusicDL 1.0.0",
+      "identifier": "auto-guohuiyuan-go-music-dl-820654383",
+      "caption": "Detected official release v1.1.8 from guohuiyuan/go-music-dl. The IPA reports app version 1.0.0 and requires iOS 13.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
+      "date": "2026-12-02T04:47:44Z",
+      "tintColor": "4455AA",
+      "imageURL": "https://raw.githubusercontent.com/guohuiyuan/go-music-dl/main/internal/web/templates/static/images/icon.png",
+      "notify": true,
+      "url": "https://github.com/guohuiyuan/go-music-dl/releases/tag/v1.1.8"
+    },
     {
       "title": "New automatically discovered app: Madeira",
       "identifier": "discovery-willfaust-madeira",
@@ -1458,16 +1468,6 @@
       "identifier": "auto-marioparaschiv-unbound-731715316",
       "caption": "Detected official release loader-latest from marioparaschiv/unbound. The IPA reports app version 353.0 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
       "date": "2026-11-10T14:25:20Z",
-      "tintColor": "5865F2",
-      "imageURL": "https://github.com/marioparaschiv.png",
-      "notify": true,
-      "url": "https://github.com/marioparaschiv/unbound/releases/tag/loader-latest"
-    },
-    {
-      "title": "Upstream update: Unbound 353.0",
-      "identifier": "auto-marioparaschiv-unbound-730713572",
-      "caption": "Detected official release loader-latest from marioparaschiv/unbound. The IPA reports app version 353.0 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-11-10T08:38:56Z",
       "tintColor": "5865F2",
       "imageURL": "https://github.com/marioparaschiv.png",
       "notify": true,
