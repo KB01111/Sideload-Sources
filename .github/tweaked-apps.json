@@ -71,6 +71,19 @@
       "autoDiscovered": true,
       "discoveryStars": 3639,
       "upstreamRepo": "Leviidev/Husk"
+    },
+    "auto-willfaust-madeira": {
+      "name": "Madeira",
+      "bundleIdentifier": "com.willfaust.madeora",
+      "developerName": "willfaust",
+      "subtitle": "Run x86-64 Windows PC games on jailed iOS via FEX-Emu + Wine + DXMT",
+      "localizedDescription": "Run x86-64 Windows PC games on jailed iOS via FEX-Emu + Wine + DXMT GitHub discovery signal: 3357 repository stars at addition; this is not a user rating. Automatically discovered using GitHub popularity and recent-activity signals. The package is not security-audited or endorsed; review the upstream project before installing.",
+      "iconURL": "https://github.com/willfaust.png",
+      "tintColor": "4455AA",
+      "category": "games",
+      "autoDiscovered": true,
+      "discoveryStars": 3357,
+      "upstreamRepo": "willfaust/Madeira"
     }
   },
   "projects": [
@@ -150,6 +163,18 @@
       "expectedBundleIdentifier": "com.husk.app",
       "releasePolicy": "latest-stable-single-ipa-within-45-days",
       "description": "Automatically tracked IPA from Leviidev/Husk, upstream release {tag} (embedded app version {version}).",
+      "minimumIOSNote": "Read from the bundled app Info.plist."
+    },
+    {
+      "repo": "willfaust/Madeira",
+      "group": "auto-willfaust-madeira",
+      "displayName": "Madeira",
+      "assetGlob": "*.ipa",
+      "requireSingleIPA": true,
+      "autoDiscovered": true,
+      "expectedBundleIdentifier": "com.willfaust.madeora",
+      "releasePolicy": "latest-stable-single-ipa-within-45-days",
+      "description": "Automatically tracked IPA from willfaust/Madeira, upstream release {tag} (embedded app version {version}).",
       "minimumIOSNote": "Read from the bundled app Info.plist."
     }
   ]

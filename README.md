@@ -1,6 +1,6 @@
 # Kevin's GitHub Sideload Source
 
-A SideStore/AltStore catalog of iOS apps whose install packages are published as first-party GitHub Release assets. It now contains **37 entries**. Every package link goes directly to its upstream release asset; there are no repacked IPAs. The catalog also runs a daily, popularity-and-recency-based discovery scan; automatic discovery is not a safety endorsement.
+A SideStore/AltStore catalog of iOS apps whose install packages are published as first-party GitHub Release assets. It now contains **38 entries**. Every package link goes directly to its upstream release asset; there are no repacked IPAs. The catalog also runs a daily, popularity-and-recency-based discovery scan; automatic discovery is not a safety endorsement.
 
 The latest relevant upstream IPA is listed. Alpha, beta, nightly and automated daily builds are marked **PRE-RELEASE**. Where upstream changes a bundle ID, the preview is listed separately rather than presented as an update to the stable app. Read each app description and minimum iOS version before installing.
 
@@ -55,6 +55,7 @@ In SideStore, open **Settings → Sources → Add Source** and paste the URL. Af
 | TwinDesk | `com.twindesk.ios` | Auto-updated | [Upstream project](https://github.com/InukaAsith/TwinDesk); 5,221 GitHub stars at discovery (not a rating); see the live source feed for the current version. Not security-audited. <!-- auto-discovered:inukaasith/twindesk -->
 | Aidoku | `app.aidoku.Aidoku` | Auto-updated | [Upstream project](https://github.com/Aidoku/Aidoku); 4,839 GitHub stars at discovery (not a rating); see the live source feed for the current version. Not security-audited. <!-- auto-discovered:aidoku/aidoku -->
 | Husk | `com.husk.app` | Auto-updated | [Upstream project](https://github.com/Leviidev/Husk); 3,639 GitHub stars at discovery (not a rating); see the live source feed for the current version. Not security-audited. <!-- auto-discovered:leviidev/husk -->
+| Madeira | `com.willfaust.madeora` | Auto-updated | [Upstream project](https://github.com/willfaust/Madeira); 3,357 GitHub stars at discovery (not a rating); see the live source feed for the current version. Not security-audited. <!-- auto-discovered:willfaust/madeira -->
 
 ## Modified apps and compatibility notes
 

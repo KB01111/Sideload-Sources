@@ -2,7 +2,7 @@
   "name": "Kevin's Legit GitHub Sideload",
   "identifier": "com.kevin.legit-github-sideload",
   "subtitle": "Open-source + tweaked IPAs — every IPA from GitHub Releases",
-  "description": "SideStore/AltStore source — 37 direct upstream GitHub Release IPAs. The latest relevant release IPA is listed; alpha, beta, nightly and automated daily builds are clearly labelled as previews. No repacked downloads. Add via SideStore: Settings > Sources > Add Source > https://kb01111.github.io/Sideload-Sources/source.json",
+  "description": "SideStore/AltStore source — 38 direct upstream GitHub Release IPAs. The latest relevant release IPA is listed; alpha, beta, nightly and automated daily builds are clearly labelled as previews. No repacked downloads. Add via SideStore: Settings > Sources > Add Source > https://kb01111.github.io/Sideload-Sources/source.json",
   "iconURL": "https://github.com/KB01111.png",
   "website": "https://github.com/KB01111/Sideload-Sources",
   "sourceURL": "https://kb01111.github.io/Sideload-Sources/source.json",
@@ -1139,9 +1139,50 @@
           "minOSVersion": "15.5"
         }
       ]
+    },
+    {
+      "name": "Madeira",
+      "bundleIdentifier": "com.willfaust.madeora",
+      "developerName": "willfaust",
+      "subtitle": "Run x86-64 Windows PC games on jailed iOS via FEX-Emu + Wine + DXMT",
+      "localizedDescription": "Run x86-64 Windows PC games on jailed iOS via FEX-Emu + Wine + DXMT GitHub discovery signal: 3357 repository stars at addition; this is not a user rating. Automatically discovered using GitHub popularity and recent-activity signals. The package is not security-audited or endorsed; review the upstream project before installing.",
+      "iconURL": "https://github.com/willfaust.png",
+      "tintColor": "4455AA",
+      "category": "games",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": []
+      },
+      "screenshots": [],
+      "version": "0.2.0",
+      "versionDate": "2026-11-04T03:29:04Z",
+      "versionDescription": "Automatically tracked IPA from willfaust/Madeira, upstream release v0.2.0 (embedded app version 0.2.0). Requires iOS 18.0 or later. Automatically discovered; review upstream before installing.",
+      "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.2.0/Madeira-0.2.0.ipa",
+      "size": 186400561,
+      "minOSVersion": "18.0",
+      "versions": [
+        {
+          "version": "0.2.0",
+          "date": "2026-11-04T03:29:04Z",
+          "size": 186400561,
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.2.0/Madeira-0.2.0.ipa",
+          "localizedDescription": "Automatically tracked IPA from willfaust/Madeira, upstream release v0.2.0 (embedded app version 0.2.0). Requires iOS 18.0 or later. Automatically discovered; review upstream before installing.",
+          "minOSVersion": "18.0"
+        }
+      ]
     }
   ],
   "news": [
+    {
+      "title": "New automatically discovered app: Madeira",
+      "identifier": "discovery-willfaust-madeira",
+      "caption": "Added from willfaust/Madeira after it met the repository and release filters (3357 GitHub stars). The embedded app version is 0.2.0 and requires iOS 18.0. This is an automated discovery, not a security audit.",
+      "date": "2026-11-04T03:29:04Z",
+      "tintColor": "4455AA",
+      "imageURL": "https://github.com/willfaust.png",
+      "notify": false,
+      "url": "https://github.com/willfaust/Madeira/releases/tag/v0.2.0"
+    },
     {
       "title": "New automatically discovered app: Husk",
       "identifier": "discovery-leviidev-husk",
@@ -1431,16 +1472,6 @@
       "imageURL": "https://github.com/marioparaschiv.png",
       "notify": true,
       "url": "https://github.com/marioparaschiv/unbound/releases/tag/loader-latest"
-    },
-    {
-      "title": "Upstream update: TwitchMods 31.9",
-      "identifier": "auto-gunnerkidBT-TwitchAdBlock-724694578",
-      "caption": "Detected official release v31.9-0.1.18 from gunnerkidBT/TwitchAdBlock. The IPA reports app version 31.9 and requires iOS 16.4. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-11-08T17:40:01Z",
-      "tintColor": "9146FF",
-      "imageURL": "https://github.com/gunnerkidBT.png",
-      "notify": true,
-      "url": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/tag/v31.9-0.1.18"
     }
   ]
 }

@@ -73,6 +73,17 @@
       "size": 142303569,
       "downloadURL": "https://github.com/Leviidev/Husk/releases/download/3.4/Husk.ipa",
       "discoveredAt": "2026-12-01T17:31:18.074447Z"
+    },
+    "willfaust/Madeira": {
+      "releaseId": 433478547,
+      "tag": "v0.2.0",
+      "assetId": 708075502,
+      "assetUpdatedAt": "2026-11-04T03:29:03Z",
+      "version": "0.2.0",
+      "minOSVersion": "18.0",
+      "size": 186400561,
+      "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.2.0/Madeira-0.2.0.ipa",
+      "discoveredAt": "2026-12-02T03:34:36.587289Z"
     }
   }
 }
