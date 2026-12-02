@@ -41,15 +41,14 @@
       "downloadURL": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.8/music-dl-ios-unsigned.ipa"
     },
     "InukaAsith/TwinDesk": {
-      "releaseId": 445790589,
-      "tag": "v3.2.1",
-      "assetId": 749723885,
-      "assetUpdatedAt": "2026-11-15T03:45:58Z",
-      "version": "3.2.1",
+      "releaseId": 466216924,
+      "tag": "v3.3.0",
+      "assetId": 821988827,
+      "assetUpdatedAt": "2026-12-02T11:41:32Z",
+      "version": "3.3.0",
       "minOSVersion": "16.0",
-      "size": 3706522,
-      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.2.1/TwinDesk.ipa",
-      "discoveredAt": "2026-12-01T17:22:25.269153Z"
+      "size": 4283609,
+      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.0/TwinDesk.ipa"
     },
     "Aidoku/Aidoku": {
       "releaseId": 463867218,

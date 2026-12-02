@@ -1061,13 +1061,21 @@
         "privacy": []
       },
       "screenshots": [],
-      "version": "3.2.1",
-      "versionDate": "2026-11-15T04:43:39Z",
-      "versionDescription": "Automatically tracked IPA from InukaAsith/TwinDesk, upstream release v3.2.1 (embedded app version 3.2.1). Requires iOS 16.0 or later. Automatically discovered; review upstream before installing.",
-      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.2.1/TwinDesk.ipa",
-      "size": 3706522,
+      "version": "3.3.0",
+      "versionDate": "2026-12-02T15:37:31Z",
+      "versionDescription": "Automatically tracked IPA from InukaAsith/TwinDesk, upstream release v3.3.0 (embedded app version 3.3.0). Requires iOS 16.0 or later.",
+      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.0/TwinDesk.ipa",
+      "size": 4283609,
       "minOSVersion": "16.0",
       "versions": [
+        {
+          "version": "3.3.0",
+          "date": "2026-12-02T15:37:31Z",
+          "size": 4283609,
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.0/TwinDesk.ipa",
+          "localizedDescription": "Automatically tracked IPA from InukaAsith/TwinDesk, upstream release v3.3.0 (embedded app version 3.3.0). Requires iOS 16.0 or later.",
+          "minOSVersion": "16.0"
+        },
         {
           "version": "3.2.1",
           "date": "2026-11-15T04:43:39Z",
@@ -1173,6 +1181,16 @@
     }
   ],
   "news": [
+    {
+      "title": "Upstream update: TwinDesk 3.3.0",
+      "identifier": "auto-InukaAsith-TwinDesk-821988827",
+      "caption": "Detected official release v3.3.0 from InukaAsith/TwinDesk. The IPA reports app version 3.3.0 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-02T15:37:31Z",
+      "tintColor": "4455AA",
+      "imageURL": "https://github.com/InukaAsith.png",
+      "notify": true,
+      "url": "https://github.com/InukaAsith/TwinDesk/releases/tag/v3.3.0"
+    },
     {
       "title": "Upstream update: MusicDL 1.0.0",
       "identifier": "auto-guohuiyuan-go-music-dl-820654383",
@@ -1458,16 +1476,6 @@
       "identifier": "auto-marioparaschiv-unbound-739226621",
       "caption": "Detected official release loader-latest from marioparaschiv/unbound. The IPA reports app version 353.0 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
       "date": "2026-11-12T11:28:54Z",
-      "tintColor": "5865F2",
-      "imageURL": "https://github.com/marioparaschiv.png",
-      "notify": true,
-      "url": "https://github.com/marioparaschiv/unbound/releases/tag/loader-latest"
-    },
-    {
-      "title": "Upstream update: Unbound 353.0",
-      "identifier": "auto-marioparaschiv-unbound-731715316",
-      "caption": "Detected official release loader-latest from marioparaschiv/unbound. The IPA reports app version 353.0 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
-      "date": "2026-11-10T14:25:20Z",
       "tintColor": "5865F2",
       "imageURL": "https://github.com/marioparaschiv.png",
       "notify": true,
