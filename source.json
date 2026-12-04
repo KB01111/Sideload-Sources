@@ -1512,13 +1512,21 @@
         "privacy": []
       },
       "screenshots": [],
-      "version": "2.4.0",
-      "versionDate": "2026-11-30T22:11:26Z",
-      "versionDescription": "SideInstaller upstream release v2.4.0; embedded app version 2.4.0. Requires iOS 17.4 or later.",
-      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.4.0/SideInstaller.ipa",
-      "size": 11989802,
+      "version": "2.4.1",
+      "versionDate": "2026-12-04T08:36:13Z",
+      "versionDescription": "SideInstaller upstream release v2.4.1; embedded app version 2.4.1. Requires iOS 17.4 or later.",
+      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.4.1/SideInstaller.ipa",
+      "size": 11996821,
       "minOSVersion": "17.4",
       "versions": [
+        {
+          "version": "2.4.1",
+          "date": "2026-12-04T08:36:13Z",
+          "size": 11996821,
+          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.4.1/SideInstaller.ipa",
+          "localizedDescription": "SideInstaller upstream release v2.4.1; embedded app version 2.4.1. Requires iOS 17.4 or later.",
+          "minOSVersion": "17.4"
+        },
         {
           "version": "2.4.0",
           "date": "2026-11-30T22:11:26Z",
@@ -1717,6 +1725,16 @@
     }
   ],
   "news": [
+    {
+      "title": "Upstream update: SideInstaller 2.4.1",
+      "identifier": "auto-FrizzleM-SideInstaller-831236031",
+      "caption": "Detected official release v2.4.1 from FrizzleM/SideInstaller. The IPA reports app version 2.4.1 and requires iOS 17.4. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-04T08:36:13Z",
+      "tintColor": "00C7BE",
+      "imageURL": "https://github.com/FrizzleM.png",
+      "notify": true,
+      "url": "https://github.com/FrizzleM/SideInstaller/releases/tag/v2.4.1"
+    },
     {
       "title": "Catalog expanded to 47 apps — now fully auto-updated",
       "identifier": "catalog-2026-12-04-auto-update-all",
@@ -2002,16 +2020,6 @@
       "identifier": "auto-marioparaschiv-unbound-761806865",
       "caption": "Detected official release loader-latest from marioparaschiv/unbound. The IPA reports app version 354.0_1.10.0 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
       "date": "2026-11-18T03:58:32Z",
-      "tintColor": "5865F2",
-      "imageURL": "https://github.com/marioparaschiv.png",
-      "notify": true,
-      "url": "https://github.com/marioparaschiv/unbound/releases/tag/loader-latest"
-    },
-    {
-      "title": "Upstream update: Unbound 353.0_1.9.0",
-      "identifier": "auto-marioparaschiv-unbound-760333963",
-      "caption": "Detected official release loader-latest from marioparaschiv/unbound. The IPA reports app version 353.0_1.9.0 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-11-17T19:25:39Z",
       "tintColor": "5865F2",
       "imageURL": "https://github.com/marioparaschiv.png",
       "notify": true,
