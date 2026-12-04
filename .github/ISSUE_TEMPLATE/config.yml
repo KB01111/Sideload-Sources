@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Browse the live catalog
+    url: https://kb01111.github.io/Sideload-Sources/
+    about: Search, filter and inspect every listing before opening an issue.
+  - name: Ask a question or discuss an app
+    url: https://github.com/KB01111/Sideload-Sources/discussions
+    about: Use Discussions for compatibility questions, setup help and general sideloading chat.

@@ -1,5 +1,379 @@
 {
   "groups": {
+    "delta": {
+      "name": "Delta",
+      "bundleIdentifier": "com.rileytestut.Delta",
+      "developerName": "Riley Testut",
+      "subtitle": "All-in-one retro emulator (NES/SNES/N64/GBA/DS)",
+      "localizedDescription": "Delta is the official open-source successor to GBA4iOS. Supports NES, SNES, N64, Game Boy, Game Boy Advance and Nintendo DS with controller skins, save states, cheats and AirPlay. AGPL-3.0 licensed. Direct GitHub release — no patches.",
+      "iconURL": "https://github.com/RileyTestut.png",
+      "tintColor": "5CA9E6",
+      "category": "games",
+      "primaryRepo": "RileyTestut/Delta",
+      "primaryStateKey": "RileyTestut/Delta"
+    },
+    "provenance": {
+      "name": "Provenance",
+      "bundleIdentifier": "org.provenance-emu.provenance",
+      "developerName": "Provenance Emu",
+      "subtitle": "Multi-system emulator frontend for iOS/tvOS",
+      "localizedDescription": "The most complete iOS/tvOS frontend — Atari, Bandai, NEC, Nintendo, Sega, SNK and Sony systems in one app. iCloud sync, a revamped tvOS UI and video filters. Build config: org.provenance-emu.provenance. Wiki: https://wiki.provenance-emu.com",
+      "iconURL": "https://github.com/Provenance-Emu.png",
+      "tintColor": "2B4C7E",
+      "category": "games",
+      "primaryRepo": "Provenance-Emu/Provenance",
+      "primaryStateKey": "Provenance-Emu/Provenance"
+    },
+    "provenance-alpha": {
+      "name": "Provenance Alpha",
+      "bundleIdentifier": "org.provenance-emu.provenance.alpha",
+      "developerName": "Provenance Emu",
+      "subtitle": "Preview build of the multi-system emulator frontend",
+      "localizedDescription": "PRE-RELEASE automated alpha from the Provenance develop branch. This separate bundle ID can be installed alongside stable Provenance. The NoExtensions IPA omits widgets, Spotlight, QuickLook, stickers and the Files ROM provider; import ROMs using the in-app web server. Unsigned and intended for SideStore/AltStore. Preview builds may be unstable.",
+      "iconURL": "https://github.com/Provenance-Emu.png",
+      "tintColor": "6E5CE6",
+      "category": "games",
+      "primaryRepo": "Provenance-Emu/Provenance",
+      "primaryStateKey": "Provenance-Emu/Provenance#alpha"
+    },
+    "utm": {
+      "name": "UTM",
+      "bundleIdentifier": "com.utmapp.UTM",
+      "developerName": "UTM Team (osy)",
+      "subtitle": "Virtual machines for iOS & macOS (QEMU)",
+      "localizedDescription": "Run Windows, Linux and other virtual machines on iOS. This HV build requires JIT; use UTM SE if you do not have JIT. Requires iOS 15 or later.",
+      "iconURL": "https://github.com/utmapp.png",
+      "tintColor": "FF9500",
+      "category": "utilities",
+      "primaryRepo": "utmapp/UTM",
+      "primaryStateKey": "utmapp/UTM#hv"
+    },
+    "utm-se": {
+      "name": "UTM SE",
+      "bundleIdentifier": "com.utmapp.UTM-SE",
+      "developerName": "UTM Team (osy)",
+      "subtitle": "UTM Slow Edition — no JIT required, App Store compliant",
+      "localizedDescription": "UTM Slow Edition runs virtual machines without JIT or a hypervisor. It is slower than the HV build but does not need a JIT enabler. Requires iOS 15 or later.",
+      "iconURL": "https://github.com/utmapp.png",
+      "tintColor": "FF9500",
+      "category": "utilities",
+      "primaryRepo": "utmapp/UTM",
+      "primaryStateKey": "utmapp/UTM#se"
+    },
+    "ppsspp": {
+      "name": "PPSSPP",
+      "bundleIdentifier": "org.ppsspp.ppsspp",
+      "developerName": "Henrik Rydgard",
+      "subtitle": "PSP emulator (iOS, Android, Desktop)",
+      "localizedDescription": "The premiere PSP emulator — play your PSP ISOs on iOS with Vulkan/Metal, save states, networking and cheats. GPL-2.0+. Bundle ID org.ppsspp.ppsspp verified from the IPA. Requires iOS 11 or later.",
+      "iconURL": "https://github.com/hrydgard.png",
+      "tintColor": "1ABC9C",
+      "category": "games",
+      "primaryRepo": "hrydgard/ppsspp",
+      "primaryStateKey": "hrydgard/ppsspp"
+    },
+    "pocket8": {
+      "name": "Pocket8",
+      "bundleIdentifier": "com.jevon.pocket8",
+      "developerName": "Jevon Lipsey",
+      "subtitle": "Open-source PICO-8 cartridge player for iOS",
+      "localizedDescription": "Native iOS companion/runtime for PICO-8 cartridges, with a local library, touch controls and save states. Requires cartridges you provide; compatible with SideStore/AltStore. GPL-3.0. Minimum iOS 15.0.",
+      "iconURL": "https://github.com/jevonlipsey.png",
+      "tintColor": "FF9500",
+      "category": "games",
+      "primaryRepo": "jevonlipsey/pico-ios",
+      "primaryStateKey": "jevonlipsey/pico-ios"
+    },
+    "itorrent": {
+      "name": "iTorrent",
+      "bundleIdentifier": "com.xitrix.iTorrent2",
+      "developerName": "XITRIX",
+      "subtitle": "Torrent client for iOS 16+",
+      "localizedDescription": "Native Swift torrent client with Files integration, magnet links, background downloads, RSS and a media player. MIT licensed. Bundle com.xitrix.iTorrent2. Requires iOS 16 or later.",
+      "iconURL": "https://github.com/XITRIX.png",
+      "tintColor": "34C759",
+      "category": "utilities",
+      "primaryRepo": "XITRIX/iTorrent",
+      "primaryStateKey": "XITRIX/iTorrent"
+    },
+    "feather": {
+      "name": "Feather",
+      "bundleIdentifier": "thewonderofyou.Feather",
+      "developerName": "Samara (khcrysalis)",
+      "subtitle": "On-device IPA signer & installer",
+      "localizedDescription": "Free on-device iOS app manager/installer using Apple Developer certificates — sign and install IPAs without a computer. GPL-3.0. Bundle thewonderofyou.Feather. Icon and repository via khcrysalis/Feather; IPA hosted at the official declration mirror.",
+      "iconURL": "https://github.com/khcrysalis.png",
+      "tintColor": "848EF9",
+      "category": "utilities",
+      "primaryRepo": "claration/feather",
+      "primaryStateKey": "claration/feather"
+    },
+    "livecontainer": {
+      "name": "LiveContainer",
+      "bundleIdentifier": "com.kdt.livecontainer",
+      "developerName": "LiveContainer Team",
+      "subtitle": "Run iOS apps without installing them",
+      "localizedDescription": "Run unsigned iOS apps in a container without installing them. This is the nightly preview IPA and may be less stable than a tagged release. Standalone installation requires SideStore 0.6.2+ or AltStore 2.2.1+. Requires iOS 15 or later.",
+      "iconURL": "https://github.com/LiveContainer.png",
+      "tintColor": "AF52DE",
+      "category": "utilities",
+      "primaryRepo": "LiveContainer/LiveContainer",
+      "primaryStateKey": "LiveContainer/LiveContainer"
+    },
+    "sidestore": {
+      "name": "SideStore",
+      "bundleIdentifier": "com.SideStore.SideStore",
+      "developerName": "SideStore Team",
+      "subtitle": "AltStore fork - no AltServer required",
+      "localizedDescription": "PRE-RELEASE SideStore 0.7.0-alpha. The upstream maintainers say 0.6.4 and earlier have a sign-in failure and this alpha addresses the Apple-side 503 issue. This is a preview build, so expect possible bugs. Requires iOS 15 or later.",
+      "iconURL": "https://github.com/SideStore.png",
+      "tintColor": "00C7BE",
+      "category": "utilities",
+      "primaryRepo": "SideStore/SideStore",
+      "primaryStateKey": "SideStore/SideStore"
+    },
+    "ish": {
+      "name": "iSH",
+      "bundleIdentifier": "app.ish.iSH",
+      "developerName": "ish-app (TBL)",
+      "subtitle": "Linux shell on iOS - Alpine via usermode x86 emulation",
+      "localizedDescription": "Alpine Linux shell for iOS. This is the latest official iSH IPA found, an automated pre-release build, not a stable release. It may contain development bugs. Requires iOS 11 or later.",
+      "iconURL": "https://github.com/ish-app.png",
+      "tintColor": "000000",
+      "category": "utilities",
+      "primaryRepo": "ish-app/ish",
+      "primaryStateKey": "ish-app/ish"
+    },
+    "stikdebug": {
+      "name": "StikDebug",
+      "bundleIdentifier": "com.stik.stikdebug",
+      "developerName": "StiKDebug (StikDebug)",
+      "subtitle": "On-device debugger & JIT enabler for iOS 17.4+",
+      "localizedDescription": "On-device debugger and JIT enabler for iOS 17.4+. Adds pairing-file creation and management for this device and external devices, including Apple TV. Requires iOS 17.4 or later.",
+      "iconURL": "https://github.com/StiKDebug.png",
+      "tintColor": "FF2D55",
+      "category": "developer",
+      "primaryRepo": "StikDebug/StikDebug",
+      "primaryStateKey": "StikDebug/StikDebug"
+    },
+    "roam-control": {
+      "name": "Roam Control",
+      "bundleIdentifier": "com.roamcontrol",
+      "developerName": "Sean Howarth",
+      "subtitle": "Location testing and route simulation for developers",
+      "localizedDescription": "Developer/testing utility for simulating device locations and routes. Requires iOS 27 or later, Developer Mode and LocalDevVPN. Use only on devices and services you are authorized to test, and follow each service's rules. This is an unsigned upstream IPA; sign it with SideStore or another compatible installer.",
+      "iconURL": "https://github.com/seanhowarthdev.png",
+      "tintColor": "34C759",
+      "category": "developer",
+      "primaryRepo": "seanhowarthdev/Roam-Control",
+      "primaryStateKey": "seanhowarthdev/Roam-Control"
+    },
+    "spotube": {
+      "name": "Spotube 5 (Legacy)",
+      "bundleIdentifier": "oss.krtirtho.spotube.stable",
+      "developerName": "KRTirtho (Spotube)",
+      "subtitle": "Open-source music client — legacy 5.x, iOS 14+",
+      "localizedDescription": "Legacy Spotube 5.x, the Flutter-based open-source music client that streams from YouTube Music and Piped without a Spotify premium account. Kept for older devices; current Spotube 6 requires iOS 18.2 and uses a new bundle ID. Use only with music sources you are authorized to access. GPL-3.0.",
+      "iconURL": "https://github.com/KRTirtho.png",
+      "tintColor": "1DB954",
+      "category": "music",
+      "primaryRepo": "team-spotube/spotube",
+      "primaryStateKey": "team-spotube/spotube#v5"
+    },
+    "spotube-6": {
+      "name": "Spotube 6",
+      "bundleIdentifier": "org.spotube.spotube.Spotube",
+      "developerName": "Spotube Team",
+      "subtitle": "Open-source music client — current 6.x, iOS 18.2+",
+      "localizedDescription": "Current Spotube 6.x, a Compose Multiplatform rewrite of the open-source music client. Uses a new bundle ID, so it can coexist with legacy Spotube 5. Requires iOS 18.2+. Upstream's IPA embeds app version 1.0, so this listing shows the upstream release version instead. Use only with authorized music sources. AGPL-3.0.",
+      "iconURL": "https://github.com/team-spotube.png",
+      "tintColor": "AF52DE",
+      "category": "music",
+      "primaryRepo": "team-spotube/spotube",
+      "primaryStateKey": "team-spotube/spotube#v6"
+    },
+    "twitter-mods": {
+      "name": "Twitter/X Mods (BHTwitter + NeoFreeBird)",
+      "bundleIdentifier": "com.atebits.Tweetie2",
+      "developerName": "BandarHL and NeoFreeBird contributors",
+      "subtitle": "Modified X/Twitter builds with ad blocking and downloads",
+      "localizedDescription": "One bundle ID, two community-modified X/Twitter builds. BHTwitter adds ad blocking, media downloads, interface tweaks and themes. NeoFreeBird is a newer modified X build with BHTwitter and quality-of-life modifications. Both replace the App Store X app and cannot coexist with each other. Not affiliated with X Corp.; modified clients carry account and service risks. Direct upstream GitHub releases; no repacks.",
+      "iconURL": "https://github.com/BandarHL.png",
+      "tintColor": "1DA1F2",
+      "category": "social",
+      "primaryRepo": "NeoFreeBird/app",
+      "primaryStateKey": "NeoFreeBird/app",
+      "primarySort": "version"
+    },
+    "pojavlauncher": {
+      "name": "PojavLauncher",
+      "bundleIdentifier": "net.kdt.pojavlauncher",
+      "developerName": "PojavLauncherTeam",
+      "subtitle": "Minecraft: Java Edition on iOS (Swift/ObjC + Java)",
+      "localizedDescription": "Run Minecraft Java Edition natively on iOS — full Java runtime, mod and Fabric/Forge support, touch controls and controller. GPL-3.0. The successor Amethyst-iOS is in development, but this remains the last stable sideloadable build. Requires JIT for best performance (pair with StikDebug).",
+      "iconURL": "https://github.com/PojavLauncherTeam.png",
+      "tintColor": "62B47A",
+      "category": "games",
+      "primaryRepo": "PojavLauncherTeam/PojavLauncher_iOS",
+      "primaryStateKey": "PojavLauncherTeam/PojavLauncher_iOS"
+    },
+    "lbox": {
+      "name": "LBox",
+      "bundleIdentifier": "Lolendor.LBox",
+      "developerName": "Lolendor",
+      "subtitle": "SwiftUI repo manager for LiveContainer (NEW 2025)",
+      "localizedDescription": "LBox is a native SwiftUI companion for LiveContainer — browse public sources, search and download IPAs, and install or launch apps directly on device with LiveContainer integration. MIT, fully SwiftUI. Pairs with LiveContainer + SideStore. Requires iOS 17.6 or later.",
+      "iconURL": "https://github.com/Lolendor.png",
+      "tintColor": "5856D6",
+      "category": "utilities",
+      "primaryRepo": "Lolendor/LBox",
+      "primaryStateKey": "Lolendor/LBox"
+    },
+    "apollo": {
+      "name": "Apollo (Patched)",
+      "bundleIdentifier": "com.christianselig.Apollo",
+      "developerName": "ichitaso (ApolloPatcher)",
+      "subtitle": "Reddit's Apollo — revived with custom API key (tweaked)",
+      "localizedDescription": "Apollo was sunset in 2023 — ApolloPatcher revives it by patching your own Reddit API key at runtime. This sideloaded IPA restores the classic Apollo experience. GPL-3.0, fully open patcher. You supply your own client ID/secret in settings. Requires iOS 15 or later.",
+      "iconURL": "https://github.com/ichitaso.png",
+      "tintColor": "FF4500",
+      "category": "social",
+      "primaryRepo": "ichitaso/ApolloPatcher",
+      "primaryStateKey": "ichitaso/ApolloPatcher"
+    },
+    "cowabunga": {
+      "name": "Cowabunga",
+      "bundleIdentifier": "com.leemin.Cowabunga",
+      "developerName": "leminlimez",
+      "subtitle": "iOS 14-16.1.2 MacDirtyCow toolbox — themes, tweaks, no jailbreak",
+      "localizedDescription": "Cowabunga is the legendary MacDirtyCow toolbox for iOS 14.0-15.7.1 and 16.0-16.1.2: custom themes, icon theming, status bar tweaks, dock and folder mods and more without a jailbreak. GPL-3.0. A must-have for theming on supported versions.",
+      "iconURL": "https://github.com/leminlimez.png",
+      "tintColor": "30D158",
+      "category": "utilities",
+      "primaryRepo": "leminlimez/Cowabunga",
+      "primaryStateKey": "leminlimez/Cowabunga"
+    },
+    "misaka": {
+      "name": "Misaka",
+      "bundleIdentifier": "com.straight-tamago.misakaRS",
+      "developerName": "straight-tamago",
+      "subtitle": "iOS & tvOS customisation for KFD & MDC — successor to Cowabunga",
+      "localizedDescription": "Misaka is the modern successor to Cowabunga supporting both KFD and MDC exploits for iOS and tvOS customisation: themes, tweaks, PiP, always-on display and more. MIT. The latest sideloadable build is labelled 8.2.4 Beta; broader device support than Cowabunga.",
+      "iconURL": "https://github.com/straight-tamago.png",
+      "tintColor": "BF5AF2",
+      "category": "utilities",
+      "primaryRepo": "straight-tamago/misaka",
+      "primaryStateKey": "straight-tamago/misaka"
+    },
+    "yattee": {
+      "name": "Yattee",
+      "bundleIdentifier": "stream.yattee.app",
+      "developerName": "yattee",
+      "subtitle": "Privacy YouTube frontend for iOS/tvOS/macOS (AGPL)",
+      "localizedDescription": "Privacy-focused YouTube player for iOS with Invidious/Piped support. This is a 2.0.0 beta, not a stable release; it requires iOS 18 or later and may contain bugs.",
+      "iconURL": "https://github.com/yattee.png",
+      "tintColor": "FF375F",
+      "category": "entertainment",
+      "primaryRepo": "yattee/yattee",
+      "primaryStateKey": "yattee/yattee"
+    },
+    "youtube-mods": {
+      "name": "YouProEXTRA / YTKACE",
+      "bundleIdentifier": "com.google.ios.youtube",
+      "developerName": "YouProEXTRA and YTKACE maintainers",
+      "subtitle": "Modified YouTube builds; choose a compatible version",
+      "localizedDescription": "Unofficial modified YouTube builds using the stock com.google.ios.youtube bundle ID. The newest entry is YouProEXTRA / YouTubePlus (iOS 17+); earlier versions include YTKACE builds for iOS 17+ and iOS 16. The upstream YouProEXTRA release labels its build cracked and says no subscription is required. These builds replace rather than coexist with another app using this bundle ID. Not affiliated with Google or YouTubePlus; review upstream release notes and local law before installing.",
+      "iconURL": "https://github.com/mrdrvt99.png",
+      "tintColor": "FF0000",
+      "category": "entertainment",
+      "primaryRepo": "mrdrvt99/YouProEXTRA",
+      "primaryStateKey": "mrdrvt99/YouProEXTRA",
+      "primarySort": "version"
+    },
+    "paperback": {
+      "name": "Paperback",
+      "bundleIdentifier": "dev.faizandurrani.moe.paperback.app",
+      "developerName": "Paperback-iOS",
+      "subtitle": "Manga reader — extensions, tracking & downloads",
+      "localizedDescription": "Paperback is a modern SwiftUI manga/comic reader for iOS with extension-based sources, library tracking, offline downloads and reader customisation. The go-to open-source Tachiyomi-style app for iOS. Requires iOS 13 or later.",
+      "iconURL": "https://github.com/Paperback-iOS.png",
+      "tintColor": "FF9F0A",
+      "category": "books",
+      "primaryRepo": "Paperback-iOS/app",
+      "primaryStateKey": "Paperback-iOS/app"
+    },
+    "debtoipa": {
+      "name": "DebToIPA",
+      "bundleIdentifier": "net.sourceloc.DebToIPA",
+      "developerName": "sourcelocation",
+      "subtitle": "Convert .deb tweaks to .ipa on-device (SwiftUI)",
+      "localizedDescription": "DebToIPA converts jailbreak .deb packages into sideloadable .ipa files directly on iOS — locally, no PC. GPL-3.0, SwiftUI. An essential companion for deb-based tweaks. Requires iOS 15 or later for the current build.",
+      "iconURL": "https://github.com/sourcelocation.png",
+      "tintColor": "0A84FF",
+      "category": "developer",
+      "primaryRepo": "sourcelocation/DebToIPA",
+      "primaryStateKey": "sourcelocation/DebToIPA"
+    },
+    "modmyipa": {
+      "name": "ModMyIPA",
+      "bundleIdentifier": "com.powen.ModMyIPA",
+      "developerName": "powenn",
+      "subtitle": "Duplicate any IPA — install multiple copies side-by-side",
+      "localizedDescription": "ModMyIPA lets you modify an IPA's bundle ID so you can install multiple copies of the same app side-by-side (handy for dual accounts and testing tweaked variants). Swift-based. Requires iOS 14 or later.",
+      "iconURL": "https://github.com/powenn.png",
+      "tintColor": "64D2FF",
+      "category": "utilities",
+      "primaryRepo": "powenn/ModMyIPA",
+      "primaryStateKey": "powenn/ModMyIPA"
+    },
+    "azula": {
+      "name": "Azula",
+      "bundleIdentifier": "Lilliana.AzulaApp",
+      "developerName": "Paisseon",
+      "subtitle": "Inject dylibs into IPAs on-device (SwiftUI + ElleKit)",
+      "localizedDescription": "Azula injects dynamic libraries (dylibs) into any IPA directly on iOS 14-16 and macOS 11-13 — the on-device alternative to Azule/Insert_dylib. AGPL-3.0, SwiftUI. Useful for patching modified clients. Requires iOS 14 or later.",
+      "iconURL": "https://github.com/Paisseon.png",
+      "tintColor": "5E5CE6",
+      "category": "developer",
+      "primaryRepo": "Paisseon/Azula",
+      "primaryStateKey": "Paisseon/Azula"
+    },
+    "appdb": {
+      "name": "AppDB",
+      "bundleIdentifier": "it.ned.appdb-ios",
+      "developerName": "n3d1117",
+      "subtitle": "Full client for appdb.to — sideloaded apps database",
+      "localizedDescription": "AppDB is the fully-featured iOS client for appdb.to — browse, search and install sideloaded IPAs with custom store management. Swift 5, MIT. Review the content and source you choose. Requires iOS 12 or later.",
+      "iconURL": "https://github.com/n3d1117.png",
+      "tintColor": "FF3B30",
+      "category": "utilities",
+      "primaryRepo": "n3d1117/appdb",
+      "primaryStateKey": "n3d1117/appdb"
+    },
+    "mirarr": {
+      "name": "Mirarr",
+      "bundleIdentifier": "com.example.Mirarr",
+      "developerName": "Mirarr App",
+      "subtitle": "FOSS movie & TV app — watch movies and TV shows",
+      "localizedDescription": "Open-source cross-platform movie and TV app. The official unsigned GitHub Release IPA can be signed by SideStore. Use only with media sources you are authorized to access. Requires iOS 13 or later.",
+      "iconURL": "https://github.com/mirarr-app.png",
+      "tintColor": "E50914",
+      "category": "entertainment",
+      "primaryRepo": "mirarr-app/mirarr",
+      "primaryStateKey": "mirarr-app/mirarr"
+    },
+    "aerio": {
+      "name": "AerioTV",
+      "bundleIdentifier": "app.molinete.aerio",
+      "developerName": "jonzey231",
+      "subtitle": "IPTV player for user-configured servers and playlists",
+      "localizedDescription": "GPL-3.0 iPhone, iPad and tvOS player for user-configured Dispatcharr, Xtream Codes and M3U/EPG sources, with live TV, video-on-demand, radio and recording features. The app does not include media or playlists; use only sources you are authorized to access. Requires iOS 18.0 or later.",
+      "iconURL": "https://github.com/jonzey231.png",
+      "tintColor": "007AFF",
+      "category": "entertainment",
+      "primaryRepo": "jonzey231/AerioTV",
+      "primaryStateKey": "jonzey231/AerioTV"
+    },
     "twitchmods": {
       "name": "TwitchMods",
       "bundleIdentifier": "tv.twitch",
@@ -8,17 +382,22 @@
       "localizedDescription": "A community-modified Twitch client based on the TwitchAdBlock project. The selected upstream IPA is the no-plugins build for easier signing. It adds interface and chat features and filters ads using a proxy service; proxy availability and privacy are considerations. This is an unofficial fork, not endorsed by Twitch. Compatibility follows the bundled Twitch app version, and changes may affect Twitch account or service behavior.",
       "iconURL": "https://github.com/gunnerkidBT.png",
       "tintColor": "9146FF",
-      "category": "entertainment"
+      "category": "entertainment",
+      "primaryRepo": "gunnerkidBT/TwitchAdBlock",
+      "primaryStateKey": "gunnerkidBT/TwitchAdBlock"
     },
     "discord-mods": {
       "name": "Discord Mods (Unbound / KettuTweak)",
       "bundleIdentifier": "com.hammerandchisel.discord",
       "developerName": "Unbound and KettuTweak contributors",
       "subtitle": "Choose a community-modified Discord build",
-      "localizedDescription": "Unofficial Discord client modifications sharing Discord's bundle identifier, so only one can be installed under this ID at a time. The newest listed build is Unbound and includes multiple app extensions that can consume signing App IDs. KettuTweak is an older Discord 305.1 build and may no longer be compatible with Discord's current service. These projects are not affiliated with Discord; plugins and modified clients carry compatibility, trust, and account-policy risks. Back up important app data before replacing an existing Discord installation.",
+      "localizedDescription": "Unofficial Discord client modifications sharing Discord's bundle identifier, so only one can be installed under this ID at a time. The newest listed build is Unbound and includes multiple app extensions that can consume signing App IDs. KettuTweak is an older Discord build and may no longer be compatible with Discord's current service. These projects are not affiliated with Discord; plugins and modified clients carry compatibility, trust and account-policy risks. Back up important app data before replacing an existing Discord installation.",
       "iconURL": "https://github.com/marioparaschiv.png",
       "tintColor": "5865F2",
-      "category": "social"
+      "category": "social",
+      "primaryRepo": "marioparaschiv/unbound",
+      "primaryStateKey": "marioparaschiv/unbound",
+      "primarySort": "version"
     },
     "auto-guohuiyuan-go-music-dl": {
       "name": "MusicDL",
@@ -31,7 +410,9 @@
       "category": "entertainment",
       "autoDiscovered": true,
       "discoveryStars": 6985,
-      "upstreamRepo": "guohuiyuan/go-music-dl"
+      "upstreamRepo": "guohuiyuan/go-music-dl",
+      "primaryRepo": "guohuiyuan/go-music-dl",
+      "primaryStateKey": "guohuiyuan/go-music-dl"
     },
     "auto-inukaasith-twindesk": {
       "name": "TwinDesk",
@@ -44,7 +425,9 @@
       "category": "utilities",
       "autoDiscovered": true,
       "discoveryStars": 5221,
-      "upstreamRepo": "InukaAsith/TwinDesk"
+      "upstreamRepo": "InukaAsith/TwinDesk",
+      "primaryRepo": "InukaAsith/TwinDesk",
+      "primaryStateKey": "InukaAsith/TwinDesk"
     },
     "auto-aidoku-aidoku": {
       "name": "Aidoku",
@@ -57,7 +440,9 @@
       "category": "utilities",
       "autoDiscovered": true,
       "discoveryStars": 4839,
-      "upstreamRepo": "Aidoku/Aidoku"
+      "upstreamRepo": "Aidoku/Aidoku",
+      "primaryRepo": "Aidoku/Aidoku",
+      "primaryStateKey": "Aidoku/Aidoku"
     },
     "auto-leviidev-husk": {
       "name": "Husk",
@@ -70,7 +455,9 @@
       "category": "games",
       "autoDiscovered": true,
       "discoveryStars": 3639,
-      "upstreamRepo": "Leviidev/Husk"
+      "upstreamRepo": "Leviidev/Husk",
+      "primaryRepo": "Leviidev/Husk",
+      "primaryStateKey": "Leviidev/Husk"
     },
     "auto-willfaust-madeira": {
       "name": "Madeira",
@@ -83,7 +470,9 @@
       "category": "games",
       "autoDiscovered": true,
       "discoveryStars": 3357,
-      "upstreamRepo": "willfaust/Madeira"
+      "upstreamRepo": "willfaust/Madeira",
+      "primaryRepo": "willfaust/Madeira",
+      "primaryStateKey": "willfaust/Madeira"
     },
     "auto-xanerix-guoapp": {
       "name": "GuoApp",
@@ -96,19 +485,494 @@
       "category": "utilities",
       "autoDiscovered": true,
       "discoveryStars": 4376,
-      "upstreamRepo": "Xanerix/guoapp"
+      "upstreamRepo": "Xanerix/guoapp",
+      "primaryRepo": "Xanerix/guoapp",
+      "primaryStateKey": "Xanerix/guoapp"
+    },
+    "altstore": {
+      "name": "AltStore Classic",
+      "bundleIdentifier": "com.rileytestut.AltStore",
+      "developerName": "Riley Testut / AltStore",
+      "subtitle": "Official AltStore Classic — sideload apps from your iPhone",
+      "localizedDescription": "The official AltStore Classic notarized IPA from the AltStore project. AltStore installs IPAs using a free or paid Apple developer account; some features require AltServer on a computer. This is the upstream GitHub release, not a repack. Requires iOS 17.4 or later.",
+      "iconURL": "https://github.com/altstoreio.png",
+      "tintColor": "0A84FF",
+      "category": "utilities",
+      "primaryRepo": "altstoreio/AltStore",
+      "primaryStateKey": "altstoreio/AltStore"
+    },
+    "sideinstaller": {
+      "name": "SideInstaller",
+      "bundleIdentifier": "com.frizzlem.sideinstaller",
+      "developerName": "FrizzleM",
+      "subtitle": "Install SideStore on iOS 27, fully on-device",
+      "localizedDescription": "SideInstaller sets up SideStore on iOS 27 without a computer, entirely on-device. Requires iOS 17.4 or later for the current build. Review the upstream instructions before use; this is an unsigned community IPA from the official GitHub release.",
+      "iconURL": "https://github.com/FrizzleM.png",
+      "tintColor": "00C7BE",
+      "category": "utilities",
+      "primaryRepo": "FrizzleM/SideInstaller",
+      "primaryStateKey": "FrizzleM/SideInstaller"
+    },
+    "henge": {
+      "name": "Henge",
+      "bundleIdentifier": "com.henge.app",
+      "developerName": "Leviidev",
+      "subtitle": "Run macOS on iOS and iPadOS",
+      "localizedDescription": "Henge is an experimental macOS virtualization environment for iOS and iPadOS. It requires iOS 17 or later, a supported device and significant free storage; performance and compatibility vary by device. GPL-2.0. Direct upstream GitHub release; no repack.",
+      "iconURL": "https://github.com/Leviidev.png",
+      "tintColor": "8E8E93",
+      "category": "utilities",
+      "primaryRepo": "Leviidev/Henge",
+      "primaryStateKey": "Leviidev/Henge"
+    },
+    "breeze": {
+      "name": "Breeze",
+      "bundleIdentifier": "com.zephyr.breeze",
+      "developerName": "Breeze Project",
+      "subtitle": "Flutter manga and comic reader with plugin sources",
+      "localizedDescription": "Breeze is a Flutter-based manga and comic reader with plugin-provided sources, library management, reading history and downloads. Requires iOS 15 or later. Add only sources you are authorized to use. MPL-2.0. Direct upstream GitHub release; no repack.",
+      "iconURL": "https://github.com/breeze-project-org.png",
+      "tintColor": "FF9F0A",
+      "category": "books",
+      "primaryRepo": "breeze-project-org/Breeze",
+      "primaryStateKey": "breeze-project-org/Breeze"
+    },
+    "reynard": {
+      "name": "Reynard Browser",
+      "bundleIdentifier": "com.minh-ton.Reynard",
+      "developerName": "minh-ton",
+      "subtitle": "Gecko-based browser for iOS 13+",
+      "localizedDescription": "Reynard is a Gecko-based browser for iOS with desktop-class rendering and extension support. Requires iOS 13 or later. The upstream release also includes a jailbroken variant; this catalog links the non-jailbroken Reynard.ipa. GPL-3.0. Direct upstream GitHub release; no repack.",
+      "iconURL": "https://github.com/minh-ton.png",
+      "tintColor": "30D158",
+      "category": "utilities",
+      "primaryRepo": "minh-ton/reynard-browser",
+      "primaryStateKey": "minh-ton/reynard-browser"
+    },
+    "codeapp": {
+      "name": "Code App",
+      "bundleIdentifier": "thebaselab.VS-Code",
+      "developerName": "thebaselab",
+      "subtitle": "VS Code-style editor, terminal and runtimes for iPad/iPhone",
+      "localizedDescription": "Code App is a full code editor for iOS and iPadOS with syntax highlighting, local files, Git, a terminal and language runtimes in a VS Code-like interface. Requires iOS 16 or later; the IPA is about 369 MB. MIT. Direct upstream GitHub release; no repack.",
+      "iconURL": "https://github.com/thebaselab.png",
+      "tintColor": "007ACC",
+      "category": "developer",
+      "primaryRepo": "thebaselab/codeapp",
+      "primaryStateKey": "thebaselab/codeapp"
+    },
+    "dolphin": {
+      "name": "Dolphin (Beta)",
+      "bundleIdentifier": "me.oatmealdome.DolphiniOS-njb-patreon-beta",
+      "developerName": "OatmealDome",
+      "subtitle": "GameCube and Wii emulator — non-jailbroken Patreon beta",
+      "localizedDescription": "PRE-RELEASE Dolphin for iOS, the GameCube and Wii emulator. This is the upstream non-jailbroken Patreon beta build, which may require JIT for good performance and is not a stable release. Requires iOS 14 or later. Direct upstream GitHub release; no repack.",
+      "iconURL": "https://github.com/OatmealDome.png",
+      "tintColor": "FFA500",
+      "category": "games",
+      "primaryRepo": "OatmealDome/dolphin-ios",
+      "primaryStateKey": "OatmealDome/dolphin-ios"
+    },
+    "bhinstagram": {
+      "name": "BHInstagram",
+      "bundleIdentifier": "com.burbn.instagram",
+      "developerName": "BandarHL",
+      "subtitle": "Modified Instagram with ad blocking and media downloads (tweaked)",
+      "localizedDescription": "Unofficial modified Instagram client built on a recent Instagram base. It adds ad blocking, media downloads and interface tweaks. It uses Instagram's bundle ID, so it replaces the App Store app and cannot coexist with another Instagram copy. Not affiliated with Instagram or Meta; modified clients carry account and service risks. Direct upstream GitHub release; no repack. Requires iOS 15.1 or later.",
+      "iconURL": "https://github.com/BandarHL.png",
+      "tintColor": "E1306C",
+      "category": "social",
+      "primaryRepo": "BandarHL/BHInstagram",
+      "primaryStateKey": "BandarHL/BHInstagram"
     }
   },
   "projects": [
     {
+      "repo": "RileyTestut/Delta",
+      "group": "delta",
+      "displayName": "Delta",
+      "assetGlob": "Delta_*.ipa",
+      "expectedBundleIdentifier": "com.rileytestut.Delta",
+      "releasePolicy": "latest-matching-release-ipa",
+      "description": "Delta upstream release {tag}; embedded app version {version}.",
+      "minimumIOSNote": "Read from the bundled app Info.plist."
+    },
+    {
+      "repo": "Provenance-Emu/Provenance",
+      "group": "provenance",
+      "displayName": "Provenance",
+      "assetGlob": "Provenance*.ipa",
+      "expectedBundleIdentifier": "org.provenance-emu.provenance",
+      "releasePolicy": "latest-matching-release-ipa",
+      "description": "Provenance upstream release {tag}; embedded app version {version}.",
+      "minimumIOSNote": "Read from the bundled app Info.plist.",
+      "assetExcludeGlobs": [
+        "*NoExtensions*",
+        "*tvOS*"
+      ]
+    },
+    {
+      "repo": "Provenance-Emu/Provenance",
+      "group": "provenance-alpha",
+      "displayName": "Provenance Alpha",
+      "assetGlob": "Provenance-iOS-NoExtensions.ipa",
+      "expectedBundleIdentifier": "org.provenance-emu.provenance.alpha",
+      "releasePolicy": "latest-matching-release-ipa",
+      "description": "Provenance Alpha upstream release {tag}; embedded app version {version}.",
+      "minimumIOSNote": "Read from the bundled app Info.plist.",
+      "allowPrerelease": true,
+      "tagPattern": "^alpha$",
+      "id": "Provenance-Emu/Provenance#alpha",
+      "historyLimit": 1
+    },
+    {
+      "repo": "utmapp/UTM",
+      "group": "utm",
+      "displayName": "UTM",
+      "assetGlob": "UTM*.ipa",
+      "expectedBundleIdentifier": "com.utmapp.UTM",
+      "releasePolicy": "latest-matching-release-ipa",
+      "description": "UTM upstream release {tag}; embedded app version {version}.",
+      "minimumIOSNote": "Read from the bundled app Info.plist.",
+      "assetExcludeGlobs": [
+        "UTM-SE*",
+        "UTM-Remote*",
+        "*visionOS*"
+      ],
+      "id": "utmapp/UTM#hv"
+    },
+    {
+      "repo": "utmapp/UTM",
+      "group": "utm-se",
+      "displayName": "UTM SE",
+      "assetGlob": "UTM-SE*.ipa",
+      "expectedBundleIdentifier": "com.utmapp.UTM-SE",
+      "releasePolicy": "latest-matching-release-ipa",
+      "description": "UTM SE upstream release {tag}; embedded app version {version}.",
+      "minimumIOSNote": "Read from the bundled app Info.plist.",
+      "assetExcludeGlobs": [
+        "*visionOS*"
+      ],
+      "id": "utmapp/UTM#se"
+    },
+    {
+      "repo": "hrydgard/ppsspp",
+      "group": "ppsspp",
+      "displayName": "PPSSPP",
+      "assetGlob": "PPSSPP-iOS-*.ipa",
+      "expectedBundleIdentifier": "org.ppsspp.ppsspp",
+      "releasePolicy": "latest-matching-release-ipa",
+      "description": "PPSSPP upstream release {tag}; embedded app version {version}.",
+      "minimumIOSNote": "Read from the bundled app Info.plist."
+    },
+    {
+      "repo": "jevonlipsey/pico-ios",
+      "group": "pocket8",
+      "displayName": "Pocket8",
+      "assetGlob": "pocket8.ipa",
+      "expectedBundleIdentifier": "com.jevon.pocket8",
+      "releasePolicy": "latest-matching-release-ipa",
+      "description": "Pocket8 upstream release {tag}; embedded app version {version}.",
+      "minimumIOSNote": "Read from the bundled app Info.plist."
+    },
+    {
+      "repo": "XITRIX/iTorrent",
+      "group": "itorrent",
+      "displayName": "iTorrent",
+      "assetGlob": "iTorrent.ipa",
+      "expectedBundleIdentifier": "com.xitrix.iTorrent2",
+      "releasePolicy": "latest-matching-release-ipa",
+      "description": "iTorrent upstream release {tag}; embedded app version {version}.",
+      "minimumIOSNote": "Read from the bundled app Info.plist."
+    },
+    {
+      "repo": "claration/feather",
+      "group": "feather",
+      "displayName": "Feather",
+      "assetGlob": "Feather.ipa",
+      "expectedBundleIdentifier": "thewonderofyou.Feather",
+      "releasePolicy": "latest-matching-release-ipa",
+      "description": "Feather upstream release {tag}; embedded app version {version}.",
+      "minimumIOSNote": "Read from the bundled app Info.plist."
+    },
+    {
+      "repo": "LiveContainer/LiveContainer",
+      "group": "livecontainer",
+      "displayName": "LiveContainer",
+      "assetGlob": "LiveContainer.ipa",
+      "expectedBundleIdentifier": "com.kdt.livecontainer",
+      "releasePolicy": "latest-matching-release-ipa",
+      "description": "LiveContainer upstream release {tag}; embedded app version {version}.",
+      "minimumIOSNote": "Read from the bundled app Info.plist.",
+      "allowPrerelease": true,
+      "tagPattern": "^nightly$"
+    },
+    {
+      "repo": "SideStore/SideStore",
+      "group": "sidestore",
+      "displayName": "SideStore",
+      "assetGlob": "SideStore.ipa",
+      "expectedBundleIdentifier": "com.SideStore.SideStore",
+      "releasePolicy": "latest-matching-release-ipa",
+      "description": "SideStore upstream release {tag}; embedded app version {version}.",
+      "minimumIOSNote": "Read from the bundled app Info.plist."
+    },
+    {
+      "repo": "ish-app/ish",
+      "group": "ish",
+      "displayName": "iSH",
+      "assetGlob": "iSH.ipa",
+      "expectedBundleIdentifier": "app.ish.iSH",
+      "releasePolicy": "latest-matching-release-ipa",
+      "description": "iSH upstream release {tag}; embedded app version {version}.",
+      "minimumIOSNote": "Read from the bundled app Info.plist.",
+      "allowPrerelease": true,
+      "tagPattern": "^builds/"
+    },
+    {
+      "repo": "StikDebug/StikDebug",
+      "group": "stikdebug",
+      "displayName": "StikDebug",
+      "assetGlob": "StikDebug-*.ipa",
+      "expectedBundleIdentifier": "com.stik.stikdebug",
+      "releasePolicy": "latest-matching-release-ipa",
+      "description": "StikDebug upstream release {tag}; embedded app version {version}.",
+      "minimumIOSNote": "Read from the bundled app Info.plist."
+    },
+    {
+      "repo": "seanhowarthdev/Roam-Control",
+      "group": "roam-control",
+      "displayName": "Roam Control",
+      "assetGlob": "RoamControl-*.ipa",
+      "expectedBundleIdentifier": "com.roamcontrol",
+      "releasePolicy": "latest-matching-release-ipa",
+      "description": "Roam Control upstream release {tag}; embedded app version {version}.",
+      "minimumIOSNote": "Read from the bundled app Info.plist."
+    },
+    {
+      "repo": "team-spotube/spotube",
+      "group": "spotube",
+      "displayName": "Spotube 5 (Legacy)",
+      "assetGlob": "Spotube-iOS.ipa",
+      "expectedBundleIdentifier": "oss.krtirtho.spotube.stable",
+      "releasePolicy": "latest-matching-release-ipa",
+      "description": "Spotube 5 (Legacy) upstream release {tag}; embedded app version {version}.",
+      "minimumIOSNote": "Read from the bundled app Info.plist.",
+      "tagPattern": "^v5\\.",
+      "historyLimit": 1,
+      "id": "team-spotube/spotube#v5"
+    },
+    {
+      "repo": "team-spotube/spotube",
+      "group": "spotube-6",
+      "displayName": "Spotube 6",
+      "assetGlob": "Spotube-ios.ipa",
+      "expectedBundleIdentifier": "org.spotube.spotube.Spotube",
+      "releasePolicy": "latest-matching-release-ipa",
+      "description": "Spotube 6 upstream release {tag}; embedded app version {version}.",
+      "minimumIOSNote": "Read from the bundled app Info.plist.",
+      "versionFromTag": true,
+      "historyLimit": 5,
+      "id": "team-spotube/spotube#v6"
+    },
+    {
+      "repo": "BandarHL/BHTwitter",
+      "group": "twitter-mods",
+      "displayName": "BHTwitter",
+      "assetGlob": "BHTwitter-sideloaded.ipa",
+      "expectedBundleIdentifier": "com.atebits.Tweetie2",
+      "releasePolicy": "latest-matching-release-ipa",
+      "description": "BHTwitter {tag} modified X/Twitter build; embedded app version {embeddedVersion}.",
+      "minimumIOSNote": "Read from the bundled app Info.plist.",
+      "versionFromTag": true,
+      "historyLimit": 1
+    },
+    {
+      "repo": "NeoFreeBird/app",
+      "group": "twitter-mods",
+      "displayName": "NeoFreeBird",
+      "assetGlob": "*sideloaded-X_*.ipa",
+      "expectedBundleIdentifier": "com.atebits.Tweetie2",
+      "releasePolicy": "latest-matching-release-ipa",
+      "description": "NeoFreeBird {tag} modified X/Twitter build; embedded app version {embeddedVersion}.",
+      "minimumIOSNote": "Read from the bundled app Info.plist.",
+      "versionFromTag": true,
+      "historyLimit": 1
+    },
+    {
+      "repo": "PojavLauncherTeam/PojavLauncher_iOS",
+      "group": "pojavlauncher",
+      "displayName": "PojavLauncher",
+      "assetGlob": "*.ipa",
+      "expectedBundleIdentifier": "net.kdt.pojavlauncher",
+      "releasePolicy": "latest-matching-release-ipa",
+      "description": "PojavLauncher upstream release {tag}; embedded app version {version}.",
+      "minimumIOSNote": "Read from the bundled app Info.plist."
+    },
+    {
+      "repo": "Lolendor/LBox",
+      "group": "lbox",
+      "displayName": "LBox",
+      "assetGlob": "LBox.ipa",
+      "expectedBundleIdentifier": "Lolendor.LBox",
+      "releasePolicy": "latest-matching-release-ipa",
+      "description": "LBox upstream release {tag}; embedded app version {version}.",
+      "minimumIOSNote": "Read from the bundled app Info.plist."
+    },
+    {
+      "repo": "ichitaso/ApolloPatcher",
+      "group": "apollo",
+      "displayName": "Apollo (Patched)",
+      "assetGlob": "Apollo-1.15.11_ApolloPatcher_*.ipa",
+      "expectedBundleIdentifier": "com.christianselig.Apollo",
+      "releasePolicy": "latest-matching-release-ipa",
+      "description": "ApolloPatcher {tag} for Apollo {embeddedVersion}; custom Reddit API credentials.",
+      "minimumIOSNote": "Read from the bundled app Info.plist.",
+      "assetExcludeGlobs": [
+        "*_full.ipa"
+      ],
+      "versionTemplate": "{version}-{tag_version}",
+      "historyLimit": 5
+    },
+    {
+      "repo": "leminlimez/Cowabunga",
+      "group": "cowabunga",
+      "displayName": "Cowabunga",
+      "assetGlob": "Cowabunga.ipa",
+      "expectedBundleIdentifier": "com.leemin.Cowabunga",
+      "releasePolicy": "latest-matching-release-ipa",
+      "description": "Cowabunga upstream release {tag}; embedded app version {version}.",
+      "minimumIOSNote": "Read from the bundled app Info.plist."
+    },
+    {
+      "repo": "straight-tamago/misaka",
+      "group": "misaka",
+      "displayName": "Misaka",
+      "assetGlob": "misaka-*.ipa",
+      "expectedBundleIdentifier": "com.straight-tamago.misakaRS",
+      "releasePolicy": "latest-matching-release-ipa",
+      "description": "Misaka upstream release {tag}; embedded app version {version}.",
+      "minimumIOSNote": "Read from the bundled app Info.plist."
+    },
+    {
+      "repo": "yattee/yattee",
+      "group": "yattee",
+      "displayName": "Yattee",
+      "assetGlob": "Yattee-*-iOS.ipa",
+      "expectedBundleIdentifier": "stream.yattee.app",
+      "releasePolicy": "latest-matching-release-ipa",
+      "description": "Yattee upstream release {tag}; embedded app version {version}.",
+      "minimumIOSNote": "Read from the bundled app Info.plist.",
+      "allowPrerelease": true,
+      "versionFromTag": true,
+      "historyLimit": 3
+    },
+    {
+      "repo": "mrdrvt99/YouProEXTRA",
+      "group": "youtube-mods",
+      "displayName": "YouProEXTRA",
+      "assetGlob": "YouTubePlus_*.ipa",
+      "expectedBundleIdentifier": "com.google.ios.youtube",
+      "releasePolicy": "latest-matching-release-ipa",
+      "description": "YouProEXTRA / YouTubePlus {tag} on YouTube {version}.",
+      "minimumIOSNote": "Read from the bundled app Info.plist.",
+      "historyLimit": 5,
+      "tagPattern": "^ytl-ipa",
+      "releaseSort": "version"
+    },
+    {
+      "repo": "itzzace/ytkace",
+      "group": "youtube-mods",
+      "displayName": "YTKACE",
+      "assetGlob": "YTKACE_*_YouTube_21.*.ipa",
+      "expectedBundleIdentifier": "com.google.ios.youtube",
+      "releasePolicy": "latest-matching-release-ipa",
+      "description": "YTKACE {tag} on YouTube {embeddedVersion}.",
+      "minimumIOSNote": "Read from the bundled app Info.plist.",
+      "versionFromTag": true,
+      "historyLimit": 3,
+      "releaseSort": "version"
+    },
+    {
+      "repo": "Paperback-iOS/app",
+      "group": "paperback",
+      "displayName": "Paperback",
+      "assetGlob": "Paperback.ipa",
+      "expectedBundleIdentifier": "dev.faizandurrani.moe.paperback.app",
+      "releasePolicy": "latest-matching-release-ipa",
+      "description": "Paperback upstream release {tag}; embedded app version {version}.",
+      "minimumIOSNote": "Read from the bundled app Info.plist."
+    },
+    {
+      "repo": "sourcelocation/DebToIPA",
+      "group": "debtoipa",
+      "displayName": "DebToIPA",
+      "assetGlob": "DebToIPA-*.ipa",
+      "expectedBundleIdentifier": "net.sourceloc.DebToIPA",
+      "releasePolicy": "latest-matching-release-ipa",
+      "description": "DebToIPA upstream release {tag}; embedded app version {version}.",
+      "minimumIOSNote": "Read from the bundled app Info.plist."
+    },
+    {
+      "repo": "powenn/ModMyIPA",
+      "group": "modmyipa",
+      "displayName": "ModMyIPA",
+      "assetGlob": "ModMyIPA-*.ipa",
+      "expectedBundleIdentifier": "com.powen.ModMyIPA",
+      "releasePolicy": "latest-matching-release-ipa",
+      "description": "ModMyIPA upstream release {tag}; embedded app version {version}.",
+      "minimumIOSNote": "Read from the bundled app Info.plist."
+    },
+    {
+      "repo": "Paisseon/Azula",
+      "group": "azula",
+      "displayName": "Azula",
+      "assetGlob": "Azula.ipa",
+      "expectedBundleIdentifier": "Lilliana.AzulaApp",
+      "releasePolicy": "latest-matching-release-ipa",
+      "description": "Azula upstream release {tag}; embedded app version {version}.",
+      "minimumIOSNote": "Read from the bundled app Info.plist."
+    },
+    {
+      "repo": "n3d1117/appdb",
+      "group": "appdb",
+      "displayName": "AppDB",
+      "assetGlob": "appdb-*.ipa",
+      "expectedBundleIdentifier": "it.ned.appdb-ios",
+      "releasePolicy": "latest-matching-release-ipa",
+      "description": "AppDB upstream release {tag}; embedded app version {version}.",
+      "minimumIOSNote": "Read from the bundled app Info.plist."
+    },
+    {
+      "repo": "mirarr-app/mirarr",
+      "group": "mirarr",
+      "displayName": "Mirarr",
+      "assetGlob": "mirarr.ipa",
+      "expectedBundleIdentifier": "com.example.Mirarr",
+      "releasePolicy": "latest-matching-release-ipa",
+      "description": "Mirarr upstream release {tag}; embedded app version {version}.",
+      "minimumIOSNote": "Read from the bundled app Info.plist."
+    },
+    {
+      "repo": "jonzey231/AerioTV",
+      "group": "aerio",
+      "displayName": "AerioTV",
+      "assetGlob": "Aerio_iOS_*.ipa",
+      "expectedBundleIdentifier": "app.molinete.aerio",
+      "releasePolicy": "latest-matching-release-ipa",
+      "description": "AerioTV upstream release {tag}; embedded app version {version}.",
+      "minimumIOSNote": "Read from the bundled app Info.plist."
+    },
+    {
       "repo": "gunnerkidBT/TwitchAdBlock",
       "group": "twitchmods",
       "displayName": "TwitchMods",
-      "assetGlob": "*-noplugins.ipa",
+      "assetGlob": "*-no-plugins.ipa",
       "expectedBundleIdentifier": "tv.twitch",
-      "releasePolicy": "latest-stable-with-matching-ipa",
-      "description": "TwitchAdBlock fork {tag}; bundled Twitch {version}. No-plugins IPA. Filtering uses a proxy; review the upstream project and privacy implications before installing.",
-      "minimumIOSNote": "Read from the bundled app Info.plist."
+      "releasePolicy": "latest-matching-release-ipa",
+      "description": "TwitchAdBlock fork {tag}; bundled Twitch {version}. No-plugins IPA.",
+      "minimumIOSNote": "Read from the bundled app Info.plist.",
+      "historyLimit": 3
     },
     {
       "repo": "marioparaschiv/unbound",
@@ -116,9 +980,10 @@
       "displayName": "Unbound",
       "assetGlob": "Unbound.ipa",
       "expectedBundleIdentifier": "com.hammerandchisel.discord",
-      "releasePolicy": "latest-stable-with-matching-ipa",
-      "description": "Unbound official IPA, Discord {version}, upstream release {tag}. The current inspected build contains five app extensions; free signing may use multiple App IDs. Discord updates can break compatibility.",
-      "minimumIOSNote": "Read from the bundled app Info.plist."
+      "releasePolicy": "latest-matching-release-ipa",
+      "description": "Unbound official IPA, Discord {version}, upstream release {tag}.",
+      "minimumIOSNote": "Read from the bundled app Info.plist.",
+      "historyLimit": 5
     },
     {
       "repo": "C0C0B01/KettuTweak",
@@ -126,9 +991,10 @@
       "displayName": "KettuTweak",
       "assetGlob": "KettuTweak.ipa",
       "expectedBundleIdentifier": "com.hammerandchisel.discord",
-      "releasePolicy": "latest-stable-with-matching-ipa",
-      "description": "KettuTweak official IPA, Discord {version}, upstream release {tag}. This project currently provides an older Discord build; it may not work with the current Discord service.",
-      "minimumIOSNote": "Read from the bundled app Info.plist."
+      "releasePolicy": "latest-matching-release-ipa",
+      "description": "KettuTweak official IPA, Discord {version}, upstream release {tag}.",
+      "minimumIOSNote": "Read from the bundled app Info.plist.",
+      "historyLimit": 1
     },
     {
       "repo": "guohuiyuan/go-music-dl",
@@ -140,7 +1006,9 @@
       "expectedBundleIdentifier": "com.guohuiyuan.musicdl",
       "releasePolicy": "latest-stable-single-ipa-within-45-days",
       "description": "Automatically tracked IPA from guohuiyuan/go-music-dl, upstream release {tag} (embedded app version {version}).",
-      "minimumIOSNote": "Read from the bundled app Info.plist."
+      "minimumIOSNote": "Read from the bundled app Info.plist.",
+      "historyLimit": 10,
+      "allowPrerelease": false
     },
     {
       "repo": "InukaAsith/TwinDesk",
@@ -152,7 +1020,9 @@
       "expectedBundleIdentifier": "com.twindesk.ios",
       "releasePolicy": "latest-stable-single-ipa-within-45-days",
       "description": "Automatically tracked IPA from InukaAsith/TwinDesk, upstream release {tag} (embedded app version {version}).",
-      "minimumIOSNote": "Read from the bundled app Info.plist."
+      "minimumIOSNote": "Read from the bundled app Info.plist.",
+      "historyLimit": 1,
+      "allowPrerelease": false
     },
     {
       "repo": "Aidoku/Aidoku",
@@ -164,7 +1034,9 @@
       "expectedBundleIdentifier": "app.aidoku.Aidoku",
       "releasePolicy": "latest-stable-single-ipa-within-45-days",
       "description": "Automatically tracked IPA from Aidoku/Aidoku, upstream release {tag} (embedded app version {version}).",
-      "minimumIOSNote": "Read from the bundled app Info.plist."
+      "minimumIOSNote": "Read from the bundled app Info.plist.",
+      "historyLimit": 10,
+      "allowPrerelease": false
     },
     {
       "repo": "Leviidev/Husk",
@@ -176,7 +1048,9 @@
       "expectedBundleIdentifier": "com.husk.app",
       "releasePolicy": "latest-stable-single-ipa-within-45-days",
       "description": "Automatically tracked IPA from Leviidev/Husk, upstream release {tag} (embedded app version {version}).",
-      "minimumIOSNote": "Read from the bundled app Info.plist."
+      "minimumIOSNote": "Read from the bundled app Info.plist.",
+      "historyLimit": 10,
+      "allowPrerelease": false
     },
     {
       "repo": "willfaust/Madeira",
@@ -188,7 +1062,9 @@
       "expectedBundleIdentifier": "com.willfaust.madeora",
       "releasePolicy": "latest-stable-single-ipa-within-45-days",
       "description": "Automatically tracked IPA from willfaust/Madeira, upstream release {tag} (embedded app version {version}).",
-      "minimumIOSNote": "Read from the bundled app Info.plist."
+      "minimumIOSNote": "Read from the bundled app Info.plist.",
+      "historyLimit": 10,
+      "allowPrerelease": false
     },
     {
       "repo": "Xanerix/guoapp",
@@ -200,7 +1076,99 @@
       "expectedBundleIdentifier": "com.yingshib.xg",
       "releasePolicy": "latest-stable-single-ipa-within-45-days",
       "description": "Automatically tracked IPA from Xanerix/guoapp, upstream release {tag} (embedded app version {version}).",
-      "minimumIOSNote": "Read from the bundled app Info.plist."
+      "minimumIOSNote": "Read from the bundled app Info.plist.",
+      "historyLimit": 1,
+      "allowPrerelease": false
+    },
+    {
+      "repo": "altstoreio/AltStore",
+      "group": "altstore",
+      "displayName": "AltStore Classic",
+      "assetGlob": "AltStore_Classic_Notarized_*.ipa",
+      "expectedBundleIdentifier": "com.rileytestut.AltStore",
+      "releasePolicy": "latest-matching-release-ipa",
+      "description": "AltStore Classic upstream release {tag}; embedded app version {version}.",
+      "minimumIOSNote": "Read from the bundled app Info.plist.",
+      "historyLimit": 3
+    },
+    {
+      "repo": "FrizzleM/SideInstaller",
+      "group": "sideinstaller",
+      "displayName": "SideInstaller",
+      "assetGlob": "SideInstaller.ipa",
+      "expectedBundleIdentifier": "com.frizzlem.sideinstaller",
+      "releasePolicy": "latest-matching-release-ipa",
+      "description": "SideInstaller upstream release {tag}; embedded app version {version}.",
+      "minimumIOSNote": "Read from the bundled app Info.plist.",
+      "historyLimit": 3
+    },
+    {
+      "repo": "Leviidev/Henge",
+      "group": "henge",
+      "displayName": "Henge",
+      "assetGlob": "Henge.ipa",
+      "expectedBundleIdentifier": "com.henge.app",
+      "releasePolicy": "latest-matching-release-ipa",
+      "description": "Henge upstream release {tag}; embedded app version {version}.",
+      "minimumIOSNote": "Read from the bundled app Info.plist.",
+      "historyLimit": 5
+    },
+    {
+      "repo": "breeze-project-org/Breeze",
+      "group": "breeze",
+      "displayName": "Breeze",
+      "assetGlob": "Breeze-iOS-*.ipa",
+      "expectedBundleIdentifier": "com.zephyr.breeze",
+      "releasePolicy": "latest-matching-release-ipa",
+      "description": "Breeze upstream release {tag}; embedded app version {version}.",
+      "minimumIOSNote": "Read from the bundled app Info.plist.",
+      "historyLimit": 5
+    },
+    {
+      "repo": "minh-ton/reynard-browser",
+      "group": "reynard",
+      "displayName": "Reynard Browser",
+      "assetGlob": "Reynard.ipa",
+      "expectedBundleIdentifier": "com.minh-ton.Reynard",
+      "releasePolicy": "latest-matching-release-ipa",
+      "description": "Reynard Browser upstream release {tag}; embedded app version {version}.",
+      "minimumIOSNote": "Read from the bundled app Info.plist.",
+      "historyLimit": 5
+    },
+    {
+      "repo": "thebaselab/codeapp",
+      "group": "codeapp",
+      "displayName": "Code App",
+      "assetGlob": "Code.ipa",
+      "expectedBundleIdentifier": "thebaselab.VS-Code",
+      "releasePolicy": "latest-matching-release-ipa",
+      "description": "Code App upstream release {tag}; embedded app version {version}.",
+      "minimumIOSNote": "Read from the bundled app Info.plist.",
+      "historyLimit": 3
+    },
+    {
+      "repo": "OatmealDome/dolphin-ios",
+      "group": "dolphin",
+      "displayName": "Dolphin (Beta)",
+      "assetGlob": "Non-Jailbroken.ipa",
+      "expectedBundleIdentifier": "me.oatmealdome.DolphiniOS-njb-patreon-beta",
+      "releasePolicy": "latest-matching-release-ipa",
+      "description": "Dolphin (Beta) upstream release {tag}; embedded app version {version}.",
+      "minimumIOSNote": "Read from the bundled app Info.plist.",
+      "allowPrerelease": true,
+      "historyLimit": 3
+    },
+    {
+      "repo": "BandarHL/BHInstagram",
+      "group": "bhinstagram",
+      "displayName": "BHInstagram",
+      "assetGlob": "bhinsta_sideloaded.ipa",
+      "expectedBundleIdentifier": "com.burbn.instagram",
+      "releasePolicy": "latest-matching-release-ipa",
+      "description": "BHInstagram upstream release {tag}; embedded app version {version}.",
+      "minimumIOSNote": "Read from the bundled app Info.plist.",
+      "versionFromTag": true,
+      "historyLimit": 1
     }
   ]
 }

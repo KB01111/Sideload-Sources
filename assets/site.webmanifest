@@ -1,0 +1,21 @@
+{
+  "name": "Kevin's GitHub Sideload Source",
+  "short_name": "GitHub Sideload",
+  "description": "47 sideloadable iOS apps. Every IPA links directly to its upstream GitHub Release.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#070b14",
+  "theme_color": "#0A84FF",
+  "icons": [
+    {
+      "src": "apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

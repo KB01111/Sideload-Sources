@@ -1,8 +1,13 @@
-name: Update tweaked app catalog entries
+name: Update catalog entries
 
 on:
   schedule:
     - cron: "17 */6 * * *"
+  push:
+    paths:
+      - ".github/tweaked-apps.json"
+      - "scripts/update_tweaked_apps.py"
+      - "scripts/catalog_docs.py"
   workflow_dispatch:
 
 permissions:
@@ -15,21 +20,21 @@ concurrency:
 jobs:
   update-catalog:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
     steps:
       - name: Check out main
         uses: actions/checkout@v4
         with:
           ref: main
 
-      - name: Discover and validate upstream IPA releases
+      - name: Refresh tracked upstream IPA releases
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: python3 scripts/update_tweaked_apps.py
 
-      - name: Validate source JSON and whitespace
+      - name: Validate catalog and whitespace
         run: |
-          python3 -m json.tool source.json > /dev/null
+          python3 scripts/validate_catalog.py
           git diff --check
 
       - name: Publish catalog changes
@@ -40,6 +45,7 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add source.json .github/tweaked-apps-state.json
-          git commit -m "Auto-update tweaked app catalog releases"
+          git add source.json .github/tweaked-apps-state.json README.md
+          git commit -m "Auto-update catalog releases"
+          git pull --rebase origin main
           git push origin HEAD:main

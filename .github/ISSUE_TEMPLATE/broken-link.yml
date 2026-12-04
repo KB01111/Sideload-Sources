@@ -1,0 +1,49 @@
+name: Report a broken listing
+description: Report a dead IPA link, wrong version, bundle ID or minimum iOS requirement
+title: "[Broken listing] "
+body:
+  - type: input
+    id: app
+    attributes:
+      label: App name
+      placeholder: e.g. Delta
+    validations:
+      required: true
+
+  - type: input
+    id: source-url
+    attributes:
+      label: Source URL from source.json
+      placeholder: https://github.com/owner/repo/releases/download/...
+    validations:
+      required: true
+
+  - type: dropdown
+    id: problem
+    attributes:
+      label: What is wrong?
+      options:
+        - The IPA download returns 404 or another error
+        - The version in the catalog is wrong
+        - The bundle identifier is wrong
+        - The minimum iOS version is wrong
+        - The app is no longer maintained or should be removed
+        - Something else
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: What did you expect, and what happened? Include the upstream release page if it has moved.
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I checked that the upstream repository or release still exists.
+          required: true

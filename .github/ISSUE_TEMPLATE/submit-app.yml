@@ -1,0 +1,89 @@
+name: Submit an app
+description: Suggest an iOS app that publishes its own IPA on GitHub Releases
+title: "[App] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve the catalog. Please check that the app publishes an **unsigned IPA in its own upstream GitHub Release**. TestFlight-only apps, App Store-only apps and third-party mirrors are out of scope.
+
+  - type: input
+    id: app-name
+    attributes:
+      label: App name
+      placeholder: e.g. Delta
+    validations:
+      required: true
+
+  - type: input
+    id: repo
+    attributes:
+      label: Upstream GitHub repository
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+
+  - type: input
+    id: release
+    attributes:
+      label: Release page
+      placeholder: https://github.com/owner/repo/releases/tag/v1.0.0
+    validations:
+      required: true
+
+  - type: input
+    id: ipa
+    attributes:
+      label: Exact IPA asset URL
+      placeholder: https://github.com/owner/repo/releases/download/v1.0.0/App.ipa
+    validations:
+      required: true
+
+  - type: input
+    id: bundle
+    attributes:
+      label: Bundle identifier (if known)
+      placeholder: com.example.app
+
+  - type: input
+    id: min-ios
+    attributes:
+      label: Minimum iOS version (if known)
+      placeholder: "15.0"
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - Games & emulators
+        - Utilities
+        - Developer tools
+        - Entertainment
+        - Music
+        - Social
+        - Books & reading
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: What does it do?
+      description: A short description, plus any JIT, signing, bundle-ID or region requirements.
+      placeholder: A short description of the app and anything users should know before installing.
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: confirmations
+    attributes:
+      label: Confirmations
+      options:
+        - label: The IPA is published by the app's own upstream GitHub Release, not a third-party mirror.
+          required: true
+        - label: The submission does not contain pirated, cracked or paid-feature-circumvention content.
+          required: true
+        - label: I understand that inclusion is not a security audit or endorsement.
+          required: true

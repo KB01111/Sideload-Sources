@@ -8,7 +8,6 @@ from __future__ import annotations
 
 import argparse
 import base64
-import html
 import json
 import re
 import urllib.error
@@ -18,14 +17,13 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 
+import catalog_docs
 import update_tweaked_apps as updater
 
 ROOT = Path(__file__).resolve().parents[1]
 CONFIG_PATH = ROOT / ".github" / "tweaked-apps.json"
 STATE_PATH = ROOT / ".github" / "tweaked-apps-state.json"
 SOURCE_PATH = ROOT / "source.json"
-README_PATH = ROOT / "README.md"
-INDEX_PATH = ROOT / "index.html"
 
 MIN_STARS = 100
 MAX_PUSH_AGE_DAYS = 60
@@ -267,65 +265,13 @@ def build_group_and_project(repo: dict[str, Any], release: dict[str, Any], asset
     record = updater.version_record(project, release, asset, info)
     record["size"] = int(asset["size"])
     record["localizedDescription"] += " Automatically discovered; review upstream before installing."
+    group["primaryRepo"] = full_name
+    group["primaryStateKey"] = full_name
     return group, project, record
 
 
-def sync_count_and_docs(source: dict[str, Any], config: dict[str, Any]) -> None:
-    count = len(source.get("apps", []))
-    if README_PATH.exists():
-        text = README_PATH.read_text(encoding="utf-8")
-        text = re.sub(r"contains \*\*\d+ entries\*\*", f"contains **{count} entries**", text, count=1)
-        projects = [p for p in config.get("projects", []) if p.get("autoDiscovered")]
-        groups = config.get("groups", {})
-        apps_by_bundle = {app.get("bundleIdentifier"): app for app in source.get("apps", [])}
-        rows = []
-        for project in projects:
-            group = groups.get(project.get("group"), {})
-            app = apps_by_bundle.get(group.get("bundleIdentifier"))
-            if not app:
-                continue
-            repo = project["repo"]
-            name = clean_text(group.get("name", app.get("name", "")), 64).replace("|", "\\|")
-            bundle = html.escape(str(group.get("bundleIdentifier", "")), quote=False)
-            rows.append(
-                f"| {name} | `{bundle}` | Auto-updated | [Upstream project](https://github.com/{repo}); "
-                f"{int(group.get('discoveryStars', 0)):,} GitHub stars at discovery (not a rating); see the live source feed for the current version. Not security-audited. "
-                f"<!-- auto-discovered:{repo.lower()} -->"
-            )
-        lines = text.splitlines()
-        lines = [line for line in lines if "<!-- auto-discovered:" not in line]
-        if rows:
-            header = next((i for i, line in enumerate(lines) if line.startswith("| App | Bundle ID | Version | Description |")), None)
-            if header is not None:
-                insert_at = header + 2
-                while insert_at < len(lines) and lines[insert_at].startswith("|"):
-                    insert_at += 1
-                lines[insert_at:insert_at] = rows
-        README_PATH.write_text("\n".join(lines).rstrip() + "\n", encoding="utf-8")
-    if INDEX_PATH.exists():
-        text = INDEX_PATH.read_text(encoding="utf-8")
-        text = re.sub(r"\b\d+ SideStore/AltStore entries", f"{count} SideStore/AltStore entries", text, count=1)
-        groups = config.get("groups", {})
-        projects = [p for p in config.get("projects", []) if p.get("autoDiscovered")]
-        apps_by_bundle = {app.get("bundleIdentifier"): app for app in source.get("apps", [])}
-        names = []
-        for project in projects:
-            group = groups.get(project.get("group"), {})
-            app = apps_by_bundle.get(group.get("bundleIdentifier"))
-            if app:
-                name = html.escape(clean_text(group.get("name", app.get("name", "")), 64))
-                names.append(f"{name} ({int(group.get('discoveryStars', 0)):,} stars at discovery)")
-        auto_line = (
-            "<li><strong>Automatically discovered and tracked:</strong> "
-            + (", ".join(names) if names else "none yet")
-            + " (current versions are in source.json; discovery signals are not a security endorsement).</li>"
-        )
-        auto_re = re.compile(r"<li><strong>Automatically discovered and tracked:</strong>.*?</li>")
-        if auto_re.search(text):
-            text = auto_re.sub(auto_line, text, count=1)
-        else:
-            text = text.replace("<li><strong>System customization:</strong>", auto_line + "\n<li><strong>System customization:</strong>", 1)
-        INDEX_PATH.write_text(text, encoding="utf-8")
+def sync_count_and_docs(source: dict[str, Any]) -> None:
+    catalog_docs.sync_all(source)
 
 
 def add_candidate(repo_search: dict[str, Any], repo: dict[str, Any], release: dict[str, Any], asset: dict[str, Any], info: dict[str, Any], config: dict[str, Any], source: dict[str, Any], state: dict[str, Any], now: datetime) -> str:
@@ -337,7 +283,7 @@ def add_candidate(repo_search: dict[str, Any], repo: dict[str, Any], release: di
     group, project, record = build_group_and_project(repo, release, asset, info, group_key)
     config["groups"][group_key] = group
     config.setdefault("projects", []).append(project)
-    updater.refresh_group(source, group, [(project, record)])
+    updater.refresh_group(source, group, [(project, record)], state)
     state.setdefault("projects", {})[full_name] = {
         "releaseId": release["id"],
         "tag": release["tag_name"],
@@ -455,7 +401,7 @@ def main() -> int:
         count=1,
     )
     source["description"] = description.replace("Curated SideStore/AltStore source", "SideStore/AltStore source")
-    sync_count_and_docs(source, config)
+    sync_count_and_docs(source)
     write_json(CONFIG_PATH, config)
     write_json(STATE_PATH, state)
     write_json(SOURCE_PATH, source)

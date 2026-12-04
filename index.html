@@ -2,46 +2,740 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"/>
-<meta name="viewport" content="width=device-width,initial-scale=1"/>
-<title>Kevin's GitHub Sideload Source</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+<title>Kevin's GitHub Sideload Source — 47 apps, every IPA from GitHub Releases</title>
+<meta name="description" content="A SideStore and AltStore source with 47 sideloadable iOS apps. Every IPA links directly to the developer's own GitHub Release. Emulators, open-source apps, tweaked clients and developer tools — auto-updated every six hours."/>
+<meta name="keywords" content="SideStore source, AltStore source, sideload iOS, IPA, GitHub Releases, iOS emulators, open source iOS apps, sideloading"/>
+<meta name="author" content="KB01111"/>
+<meta name="theme-color" content="#0A84FF"/>
+<link rel="canonical" href="https://kb01111.github.io/Sideload-Sources/"/>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml"/>
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png"/>
+<link rel="manifest" href="assets/site.webmanifest"/>
+
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="Kevin's GitHub Sideload Source"/>
+<meta property="og:title" content="Kevin's GitHub Sideload Source"/>
+<meta property="og:description" content="47 sideloadable iOS apps. Every IPA comes directly from its upstream GitHub Release. Auto-updated every six hours."/>
+<meta property="og:url" content="https://kb01111.github.io/Sideload-Sources/"/>
+<meta property="og:image" content="https://kb01111.github.io/Sideload-Sources/assets/og-image.png"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Kevin's GitHub Sideload Source"/>
+<meta name="twitter:description" content="47 sideloadable iOS apps. Every IPA comes directly from its upstream GitHub Release."/>
+<meta name="twitter:image" content="https://kb01111.github.io/Sideload-Sources/assets/og-image.png"/>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Kevin's GitHub Sideload Source",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "iOS, iPadOS",
+  "description": "A SideStore and AltStore source with 47 sideloadable iOS apps. Every IPA links directly to the developer's own GitHub Release.",
+  "url": "https://kb01111.github.io/Sideload-Sources/",
+  "downloadUrl": "https://kb01111.github.io/Sideload-Sources/source.json",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+}
+</script>
+
 <style>
-body{font-family:ui-sans-system,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;max-width:760px;margin:40px auto;padding:0 20px;color:#111;line-height:1.6}
-code,pre{background:#f4f4f5;padding:2px 6px;border-radius:6px;word-break:break-all}
-pre{padding:14px;overflow:auto}
-a{color:#0A84FF}
-.card{border:1px solid #e4e4e7;border-radius:12px;padding:16px;margin:16px 0}
-.btn{display:inline-block;background:#0A84FF;color:#fff;padding:10px 16px;border-radius:10px;text-decoration:none;font-weight:600}
-.small{color:#71717a;font-size:13px}
+:root{
+  color-scheme:light;
+  --bg:#f5f7fb;
+  --bg-2:#eef2f9;
+  --panel:#ffffff;
+  --panel-2:#f8fafc;
+  --text:#0b1220;
+  --muted:#5b667a;
+  --border:#e2e8f0;
+  --border-strong:#cbd5e1;
+  --accent:#0a84ff;
+  --accent-2:#6d5efc;
+  --accent-3:#00c7be;
+  --green:#22c55e;
+  --amber:#f59e0b;
+  --red:#ef4444;
+  --shadow:0 18px 50px rgba(15,23,42,.10);
+  --shadow-sm:0 6px 18px rgba(15,23,42,.07);
+  --radius:20px;
+  --radius-sm:14px;
+  --max:1180px;
+  --header:rgba(245,247,251,.82);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    color-scheme:dark;
+    --bg:#070b14;
+    --bg-2:#0b1220;
+    --panel:#0f1726;
+    --panel-2:#111c2f;
+    --text:#f1f5f9;
+    --muted:#9aa8bd;
+    --border:#1e2a3d;
+    --border-strong:#2b3a51;
+    --accent:#4da3ff;
+    --accent-2:#9a8cff;
+    --accent-3:#2dd4bf;
+    --shadow:0 24px 60px rgba(0,0,0,.45);
+    --shadow-sm:0 8px 24px rgba(0,0,0,.35);
+    --header:rgba(7,11,20,.82);
+  }
+}
+[data-theme="light"]{color-scheme:light;--bg:#f5f7fb;--bg-2:#eef2f9;--panel:#fff;--panel-2:#f8fafc;--text:#0b1220;--muted:#5b667a;--border:#e2e8f0;--border-strong:#cbd5e1;--header:rgba(245,247,251,.82);--shadow:0 18px 50px rgba(15,23,42,.10);--shadow-sm:0 6px 18px rgba(15,23,42,.07)}
+[data-theme="dark"]{color-scheme:dark;--bg:#070b14;--bg-2:#0b1220;--panel:#0f1726;--panel-2:#111c2f;--text:#f1f5f9;--muted:#9aa8bd;--border:#1e2a3d;--border-strong:#2b3a51;--accent:#4da3ff;--accent-2:#9a8cff;--accent-3:#2dd4bf;--header:rgba(7,11,20,.82);--shadow:0 24px 60px rgba(0,0,0,.45);--shadow-sm:0 8px 24px rgba(0,0,0,.35)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  color:var(--text);
+  background:
+    radial-gradient(1100px 600px at 8% -10%, color-mix(in srgb, var(--accent) 16%, transparent), transparent 60%),
+    radial-gradient(900px 500px at 100% 0%, color-mix(in srgb, var(--accent-2) 14%, transparent), transparent 60%),
+    linear-gradient(180deg, var(--bg) 0%, var(--bg-2) 100%);
+  background-attachment:fixed;
+  line-height:1.55;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+button,input,select{font:inherit}
+img{max-width:100%}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 22px}
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:var(--header);
+  backdrop-filter:blur(18px) saturate(180%);
+  -webkit-backdrop-filter:blur(18px) saturate(180%);
+  border-bottom:1px solid color-mix(in srgb, var(--border) 80%, transparent);
+}
+.header-inner{display:flex;align-items:center;gap:18px;height:68px;max-width:var(--max);margin:0 auto;padding:0 22px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--text);font-weight:750;letter-spacing:-.02em}
+.brand:hover{text-decoration:none}
+.brand-mark{
+  width:32px;height:32px;border-radius:9px;display:grid;place-items:center;color:#fff;font-weight:800;font-size:15px;
+  background:linear-gradient(135deg,var(--accent),var(--accent-2));
+  box-shadow:0 8px 20px color-mix(in srgb, var(--accent) 32%, transparent);
+}
+.header-nav{display:flex;align-items:center;gap:4px;margin-left:auto}
+.header-nav a{color:var(--muted);font-size:14px;font-weight:600;padding:8px 11px;border-radius:9px}
+.header-nav a:hover{color:var(--text);background:var(--panel-2);text-decoration:none}
+.theme-btn{width:38px;height:38px;border-radius:10px;border:1px solid var(--border);background:var(--panel);color:var(--text);cursor:pointer;display:grid;place-items:center;font-size:17px}
+.theme-btn:hover{border-color:var(--border-strong)}
+.hero{padding:74px 0 34px}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:48px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:750;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);background:var(--panel);border:1px solid var(--border);padding:7px 11px;border-radius:999px;box-shadow:var(--shadow-sm)}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 0 4px color-mix(in srgb, var(--green) 18%, transparent)}
+h1{font-size:clamp(42px,5.4vw,70px);line-height:1.02;letter-spacing:-.045em;margin:20px 0 18px;font-weight:820}
+.gradient{background:linear-gradient(110deg,var(--accent),var(--accent-2) 55%,var(--accent-3));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{font-size:clamp(17px,1.7vw,20px);color:var(--muted);max-width:600px;margin:0 0 26px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:12px;padding:12px 17px;font-weight:720;font-size:14px;border:1px solid transparent;cursor:pointer;transition:transform .16s ease, box-shadow .16s ease, background .16s ease, border-color .16s ease;white-space:nowrap}
+.btn:hover{text-decoration:none;transform:translateY(-1px)}
+.btn:active{transform:translateY(0)}
+.btn.primary{background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#fff;box-shadow:0 10px 26px color-mix(in srgb, var(--accent) 30%, transparent)}
+.btn.secondary{background:var(--text);color:var(--bg)}
+.btn.ghost{background:var(--panel);color:var(--text);border-color:var(--border)}
+.btn.ghost:hover{border-color:var(--border-strong)}
+.btn.small{padding:9px 12px;font-size:12.5px;border-radius:9px}
+.source-box{display:flex;align-items:center;gap:8px;background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:7px 7px 7px 13px;max-width:640px;box-shadow:var(--shadow-sm)}
+.source-box code{font-size:12.5px;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:1;background:transparent;padding:0}
+.source-box .copy{border:0;background:var(--panel-2);color:var(--text);border-radius:8px;padding:7px 10px;font-size:12px;font-weight:700;cursor:pointer}
+.source-box .copy:hover{background:color-mix(in srgb, var(--accent) 12%, var(--panel-2))}
+.phone{
+  position:relative;width:min(320px,100%);margin:0 auto;border-radius:42px;padding:12px;background:linear-gradient(160deg,#1c2433,#070b14);border:1px solid #2b3a51;box-shadow:0 40px 80px rgba(0,0,0,.45), inset 0 0 0 1px rgba(255,255,255,.06);
+}
+.phone::before{content:"";position:absolute;top:14px;left:50%;transform:translateX(-50%);width:96px;height:22px;border-radius:0 0 14px 14px;background:#070b14;z-index:2}
+.phone-screen{background:linear-gradient(180deg,#f8fbff,#eef4ff);border-radius:32px;overflow:hidden;min-height:430px;color:#0b1220;padding:44px 14px 16px;position:relative}
+.phone-top{display:flex;justify-content:space-between;align-items:center;font-size:11px;font-weight:800;letter-spacing:.04em;color:#64748b;padding:0 4px 14px}
+.phone-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px 8px}
+.phone-app{display:flex;flex-direction:column;align-items:center;gap:5px;min-width:0}
+.phone-icon{width:52px;height:52px;border-radius:14px;background:#fff;box-shadow:0 5px 14px rgba(15,23,42,.14);overflow:hidden;display:grid;place-items:center;font-weight:800;font-size:18px;color:#fff}
+.phone-icon img{width:100%;height:100%;object-fit:cover;display:block}
+.phone-app span{font-size:9.5px;font-weight:650;color:#334155;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.phone-dock{margin-top:26px;padding:10px;border-radius:20px;background:rgba(255,255,255,.62);backdrop-filter:blur(10px);display:flex;justify-content:center;gap:14px}
+.phone-dock .phone-icon{width:46px;height:46px;border-radius:13px}
+.hero-note{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:16px;color:var(--muted);font-size:12px}
+.hero-note strong{color:var(--text)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:22px 0 10px}
+.stat{background:var(--panel);border:1px solid var(--border);border-radius:16px;padding:16px 18px;box-shadow:var(--shadow-sm)}
+.stat strong{display:block;font-size:24px;letter-spacing:-.03em;line-height:1.1}
+.stat span{font-size:12px;color:var(--muted);font-weight:650}
+.section{padding:44px 0}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:18px}
+.section-head h2, .section > h2{font-size:clamp(26px,3vw,38px);letter-spacing:-.035em;margin:0 0 6px;line-height:1.1}
+.section-head p, .section-sub{color:var(--muted);margin:0;font-size:15px}
+.featured-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.featured-card{display:flex;flex-direction:column;gap:12px;background:var(--panel);border:1px solid var(--border);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow-sm);transition:transform .18s ease, box-shadow .18s ease, border-color .18s ease}
+.featured-card:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:color-mix(in srgb, var(--accent) 35%, var(--border))}
+.featured-head{display:flex;align-items:center;gap:12px;min-width:0}
+.icon-wrap{position:relative;width:54px;height:54px;border-radius:15px;overflow:hidden;background:linear-gradient(135deg,var(--accent),var(--accent-2));flex:0 0 auto;display:grid;place-items:center;color:#fff;font-weight:800;font-size:20px;box-shadow:0 6px 16px rgba(15,23,42,.16)}
+.icon-wrap img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.featured-card h3{margin:0;font-size:16px;letter-spacing:-.015em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.featured-card .dev{margin:1px 0 0;color:var(--muted);font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.featured-card p.sub{margin:0;color:var(--muted);font-size:13px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:40px}
+.featured-meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
+.pill{display:inline-flex;align-items:center;gap:5px;font-size:11px;font-weight:700;color:var(--muted);background:var(--panel-2);border:1px solid var(--border);padding:4px 8px;border-radius:999px;white-space:nowrap}
+.pill.preview{color:#b45309;background:color-mix(in srgb, var(--amber) 14%, var(--panel));border-color:color-mix(in srgb, var(--amber) 30%, var(--border))}
+@media (prefers-color-scheme:dark){.pill.preview{color:#fbbf24}}
+[data-theme="light"] .pill.preview{color:#b45309}
+[data-theme="dark"] .pill.preview{color:#fbbf24}
+.controls{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:14px 0 12px}
+.search{flex:1;min-width:240px;display:flex;align-items:center;gap:9px;background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:0 12px;height:44px;box-shadow:var(--shadow-sm)}
+.search svg{flex:0 0 auto;color:var(--muted)}
+.search input{border:0;outline:0;background:transparent;color:var(--text);width:100%;height:100%;font-size:14px}
+.search input::placeholder{color:var(--muted)}
+select{height:44px;border-radius:12px;border:1px solid var(--border);background:var(--panel);color:var(--text);padding:0 12px;font-size:13px;font-weight:650;box-shadow:var(--shadow-sm);cursor:pointer}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:4px 0 18px}
+.chip{border:1px solid var(--border);background:var(--panel);color:var(--muted);border-radius:999px;padding:7px 11px;font-size:12px;font-weight:700;cursor:pointer;transition:all .15s ease}
+.chip:hover{border-color:var(--border-strong);color:var(--text)}
+.chip.active{background:var(--text);color:var(--bg);border-color:var(--text)}
+.chip .count{opacity:.6;margin-left:4px}
+.app-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px}
+.app-card{display:flex;flex-direction:column;gap:11px;background:var(--panel);border:1px solid var(--border);border-radius:var(--radius-sm);padding:16px;box-shadow:var(--shadow-sm);transition:transform .16s ease, box-shadow .16s ease, border-color .16s ease}
+.app-card:hover{transform:translateY(-2px);box-shadow:var(--shadow);border-color:color-mix(in srgb, var(--accent) 30%, var(--border))}
+.app-card .icon-wrap{width:46px;height:46px;border-radius:12px;font-size:17px}
+.app-head{display:flex;align-items:center;gap:11px;min-width:0}
+.app-head-text{min-width:0;flex:1}
+.app-head h3{margin:0;font-size:14.5px;letter-spacing:-.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.app-head .dev{margin:1px 0 0;color:var(--muted);font-size:11.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.app-card p.subtitle{margin:0;color:var(--muted);font-size:12.5px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:36px}
+.meta{display:flex;flex-wrap:wrap;gap:5px}
+.card-actions{display:flex;gap:7px;margin-top:auto;padding-top:2px}
+.card-actions .btn{flex:1}
+.empty{padding:36px;text-align:center;color:var(--muted);background:var(--panel);border:1px dashed var(--border-strong);border-radius:var(--radius)}
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px;margin-top:18px}
+.feature{background:var(--panel);border:1px solid var(--border);border-radius:16px;padding:18px;box-shadow:var(--shadow-sm)}
+.feature .mini{width:36px;height:36px;border-radius:10px;display:grid;place-items:center;background:color-mix(in srgb, var(--accent) 12%, var(--panel-2));color:var(--accent);font-weight:800;margin-bottom:10px}
+.feature h3{margin:0 0 5px;font-size:15px;letter-spacing:-.01em}
+.feature p{margin:0;color:var(--muted);font-size:13px}
+.steps{list-style:none;counter-reset:step;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;padding:0;margin:18px 0 0}
+.steps li{counter-increment:step;background:var(--panel);border:1px solid var(--border);border-radius:16px;padding:18px;box-shadow:var(--shadow-sm)}
+.steps li::before{content:counter(step);display:grid;place-items:center;width:28px;height:28px;border-radius:9px;background:var(--text);color:var(--bg);font-size:13px;font-weight:800;margin-bottom:10px}
+.steps h3{margin:0 0 4px;font-size:14.5px}
+.steps p{margin:0;color:var(--muted);font-size:13px}
+.faq{display:grid;gap:9px;margin-top:16px}
+details{background:var(--panel);border:1px solid var(--border);border-radius:13px;padding:14px 16px;box-shadow:var(--shadow-sm)}
+details[open]{border-color:color-mix(in srgb, var(--accent) 30%, var(--border))}
+summary{cursor:pointer;font-weight:700;font-size:14px;list-style:none;display:flex;justify-content:space-between;gap:12px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--muted);font-size:18px;line-height:1}
+details[open] summary::after{content:"−"}
+details p{margin:9px 0 0;color:var(--muted);font-size:13.5px}
+.cta{text-align:center;background:linear-gradient(135deg,color-mix(in srgb, var(--accent) 12%, var(--panel)),color-mix(in srgb, var(--accent-2) 12%, var(--panel)));border:1px solid color-mix(in srgb, var(--accent) 25%, var(--border));border-radius:24px;padding:42px 22px;margin:30px 0 10px;box-shadow:var(--shadow)}
+.cta h2{margin:0 0 8px;font-size:clamp(24px,3vw,34px);letter-spacing:-.035em}
+.cta p{margin:0 auto 18px;color:var(--muted);max-width:600px}
+footer{border-top:1px solid var(--border);margin-top:34px;padding:30px 0 36px;color:var(--muted);font-size:12.5px}
+.footer-grid{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:start}
+.footer-links{display:flex;gap:14px;flex-wrap:wrap}
+.footer-links a{color:var(--muted);font-weight:600}
+.footer-links a:hover{color:var(--text)}
+.disclaimer{max-width:680px;margin:14px 0 0;line-height:1.6}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media (max-width:900px){
+  .hero{padding-top:48px}
+  .hero-grid{grid-template-columns:1fr;gap:34px}
+  .hero-visual{order:-1}
+  .phone{width:min(300px,86vw)}
+  .phone-screen{min-height:400px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .header-nav a.hide-mobile{display:none}
+}
+@media (max-width:560px){
+  .header-inner{height:60px;padding:0 16px}
+  .wrap{padding:0 16px}
+  .brand span.brand-text{display:none}
+  h1{font-size:40px}
+  .hero-actions .btn{flex:1}
+  .source-box{flex-direction:column;align-items:stretch}
+  .source-box code{white-space:normal;word-break:break-all;padding:4px 0}
+  .app-grid{grid-template-columns:1fr}
+  .section{padding:34px 0}
+  .section-head{flex-direction:column;align-items:start;gap:6px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.001ms!important;transition-duration:.001ms!important}
+}
 </style>
 </head>
 <body>
-<h1>Kevin's GitHub Sideload Source</h1>
-<p class="small">39 SideStore/AltStore entries. Packages link directly to first-party GitHub Release assets. A separate daily scan looks for popular, recently active iOS projects with stable IPA releases; discovery is a heuristic, not a safety endorsement. Alpha, beta, nightly and automated daily builds are labelled as previews.</p>
-<div class="card">
-<h2 style="margin-top:0">Add to SideStore or AltStore</h2>
-<p>Open this page on your iPhone, tap a button, or copy the source URL manually:</p>
-<p><a class="btn" href="sidestore://source?url=https://kb01111.github.io/Sideload-Sources/source.json">Add to SideStore</a>
-<a class="btn" style="background:#111;margin-left:8px" href="altstore://source?url=https://kb01111.github.io/Sideload-Sources/source.json">Add to AltStore</a></p>
-<pre>https://kb01111.github.io/Sideload-Sources/source.json</pre>
-<p class="small">SideStore: Settings &gt; Sources &gt; Add Source. AltStore: Sources tab &gt; +.</p>
-</div>
-<div class="card">
-<h2 style="margin-top:0">What's inside</h2>
-<ul>
-<li><strong>Emulators and games:</strong> Delta, Provenance, Provenance Alpha (preview), UTM / UTM SE, PPSSPP, Pocket8, PojavLauncher.</li>
-<li><strong>Signing and developer tools:</strong> Feather, LiveContainer, SideStore, StikDebug, LBox, DebToIPA, ModMyIPA, Azula, Roam Control.</li>
-<li><strong>Media and reading:</strong> iTorrent, Spotube, Spotube 6 Beta (preview), BHTwitter, Apollo Patched, YouProEXTRA / YTKACE (modified YouTube), TwitchMods, Discord Mods (Unbound / KettuTweak), Yattee (beta), Paperback, AppDB, AerioTV, Mirarr.</li>
-<li><strong>System customization:</strong> iSH, Cowabunga and Misaka.</li>
-<li><strong>Automatically discovered and tracked:</strong> MusicDL (6,985 stars at discovery), TwinDesk (5,221 stars at discovery), Aidoku (4,839 stars at discovery), Husk (3,639 stars at discovery), Madeira (3,357 stars at discovery), GuoApp (4,376 stars at discovery) (current versions are in source.json; discovery signals are not a security endorsement).</li>
-</ul>
-<p class="small">Preview builds have their status and minimum iOS version noted in the catalog. The YouTube listing now defaults to YouProEXTRA (iOS 17+) and retains YTKACE builds for iOS 17+ and iOS 16. TwitchMods and Discord Mods are tracked by a scheduled GitHub Action; review each modification's compatibility, privacy, and account-policy caveats before installing. The daily discovery workflow requires a recent stable release with one IPA, checks its embedded app metadata, and adds at most two apps per run; it does not malware-scan packages.</p>
-<p><a href="source.json">View source.json</a> &middot; <a href="README.md">Catalog and compatibility notes</a> &middot; <a href="https://github.com/KB01111/Sideload-Sources">GitHub repository</a></p>
-</div>
-<div class="card" style="background:#fff7ed;border-color:#fed7aa">
-<h3 style="margin-top:0">Preview-build notes</h3>
-<p>SideStore 0.7.0-alpha is listed because its maintainers say it fixes the 503 sign-in problem affecting 0.6.4 and earlier. iSH build 813, LiveContainer nightly, Spotube 6 Beta, Yattee 2 Beta and Provenance Alpha are preview builds and may be less stable than tagged stable releases.</p>
-<p class="small">Provenance Alpha has a separate bundle ID from stable Provenance. Spotube 6 Beta also has a new bundle ID and requires iOS 18.2 or later. Review the app descriptions in the source before installation.</p>
-</div>
-<p class="small">The existing release updater checks tracked projects every six hours; a separate workflow scans GitHub once a day for new eligible apps. Refresh Sources in SideStore/AltStore and tap Update when offered; app installation is not automatic. All app packages link to upstream GitHub releases.</p>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#top" aria-label="Kevin's GitHub Sideload Source home">
+      <span class="brand-mark">K</span>
+      <span class="brand-text">GitHub Sideload</span>
+    </a>
+    <nav class="header-nav" aria-label="Primary">
+      <a href="#catalog">Catalog</a>
+      <a class="hide-mobile" href="#why">Why this source</a>
+      <a class="hide-mobile" href="#how">How it works</a>
+      <a href="https://github.com/KB01111/Sideload-Sources" target="_blank" rel="noopener">GitHub ↗</a>
+    </nav>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Toggle color theme" title="Toggle theme">◐</button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero wrap">
+    <div class="hero-grid">
+      <div>
+        <span class="eyebrow"><span class="dot"></span> Auto-updated every 6 hours</span>
+        <h1>The <span class="gradient">GitHub-native</span> sideload source.</h1>
+        <p class="lead"><strong id="heroAppCount">47</strong> sideloadable iOS apps. Every IPA links directly to the developer's own GitHub Release — no repacks, no mystery mirrors, no account required to browse.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="sidestore://source?url=https://kb01111.github.io/Sideload-Sources/source.json">Add to SideStore</a>
+          <a class="btn secondary" href="altstore://source?url=https://kb01111.github.io/Sideload-Sources/source.json">Add to AltStore</a>
+          <a class="btn ghost" href="#catalog">Browse catalog</a>
+        </div>
+        <div class="source-box">
+          <code id="sourceUrl">https://kb01111.github.io/Sideload-Sources/source.json</code>
+          <button class="copy" id="copySource" type="button">Copy source URL</button>
+        </div>
+        <div class="hero-note"><span class="dot"></span> Emulators, open-source apps, tweaked clients and dev tools. <strong>Preview builds labelled.</strong></div>
+      </div>
+      <div class="hero-visual">
+        <div class="phone" aria-hidden="true">
+          <div class="phone-screen">
+            <div class="phone-top"><span>9:41</span><span>GitHub Sideload</span><span>100%</span></div>
+            <div class="phone-grid" id="phoneGrid"></div>
+            <div class="phone-dock" id="phoneDock"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="stats" aria-label="Catalog statistics">
+      <div class="stat"><strong id="statApps">47</strong><span>apps in the catalog</span></div>
+      <div class="stat"><strong id="statCategories">7</strong><span>categories</span></div>
+      <div class="stat"><strong id="statUpdated">—</strong><span>latest upstream update</span></div>
+      <div class="stat"><strong>6h</strong><span>automatic refresh cycle</span></div>
+    </div>
+  </section>
+
+  <section class="section wrap" id="featured">
+    <div class="section-head">
+      <div>
+        <h2>Featured apps</h2>
+        <p class="section-sub">A quick start — the full catalog is below.</p>
+      </div>
+      <a class="btn ghost small" href="https://github.com/KB01111/Sideload-Sources" target="_blank" rel="noopener">View on GitHub ↗</a>
+    </div>
+    <div class="featured-grid" id="featuredGrid"></div>
+  </section>
+
+  <section class="section wrap" id="catalog">
+    <div class="section-head">
+      <div>
+        <h2>Catalog</h2>
+        <p class="section-sub" id="resultCount" aria-live="polite">Loading the catalog…</p>
+      </div>
+      <a class="btn ghost small" href="source.json" target="_blank" rel="noopener">Raw source.json ↗</a>
+    </div>
+    <div class="controls">
+      <label class="search">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <input id="search" type="search" placeholder="Search apps, developers, categories…" autocomplete="off" aria-label="Search the catalog"/>
+      </label>
+      <select id="sort" aria-label="Sort apps">
+        <option value="featured">Sort: Featured</option>
+        <option value="name">Sort: Name</option>
+        <option value="recent">Sort: Recently updated</option>
+        <option value="ios">Sort: Minimum iOS</option>
+      </select>
+    </div>
+    <div class="chips" id="categories" aria-label="Filter by category"></div>
+    <div class="app-grid" id="appGrid"></div>
+    <div class="empty" id="emptyState" hidden>No apps match that search. Try a different name or category.</div>
+    <noscript><p class="empty">This catalog is rendered from <a href="source.json">source.json</a>. Enable JavaScript for search and filtering, or open the JSON directly.</p></noscript>
+  </section>
+
+  <section class="section wrap" id="why">
+    <h2>Why this source</h2>
+    <p class="section-sub">Built around provenance, not repacks.</p>
+    <div class="feature-grid">
+      <div class="feature"><div class="mini">↗</div><h3>First-party packages</h3><p>Every download URL points at the upstream project's own GitHub Release asset. This repo never hosts or rebuilds an IPA.</p></div>
+      <div class="feature"><div class="mini">✓</div><h3>Metadata from the IPA</h3><p>Bundle ID, app version and minimum iOS are read from each package's <code>Info.plist</code>, not guessed from a tag.</p></div>
+      <div class="feature"><div class="mini">⟳</div><h3>Everything is tracked</h3><p>All 47 listings are covered by the scheduled updater. A new upstream asset updates the catalog automatically.</p></div>
+      <div class="feature"><div class="mini">◐</div><h3>Previews are labelled</h3><p>Alpha, beta, nightly and automated builds are clearly marked so you know what you are installing.</p></div>
+      <div class="feature"><div class="mini">⌘</div><h3>Readable source</h3><p><code>source.json</code> is plain JSON, the updater is Python, and every update is a public commit you can inspect.</p></div>
+      <div class="feature"><div class="mini">★</div><h3>Community-maintained</h3><p>Found a broken link or a great open-source app? Submit it. The discovery workflow also scans GitHub daily.</p></div>
+    </div>
+  </section>
+
+  <section class="section wrap" id="how">
+    <h2>How it works</h2>
+    <p class="section-sub">From upstream release to your iPhone, without a middleman.</p>
+    <ol class="steps">
+      <li><h3>Track</h3><p>The updater checks each project's GitHub Releases every six hours and selects the configured stable or preview channel.</p></li>
+      <li><h3>Verify</h3><p>It reads the IPA's zip directory and <code>Info.plist</code>, then checks the bundle ID, version and minimum iOS requirement.</p></li>
+      <li><h3>Publish</h3><p>The catalog and README are committed automatically. SideStore/AltStore refresh the source and offer an Update when the app version changes.</p></li>
+    </ol>
+  </section>
+
+  <section class="section wrap">
+    <h2>Questions</h2>
+    <div class="faq">
+      <details><summary>Does this repo host the IPAs?</summary><p>No. Every <code>downloadURL</code> points to the upstream project's GitHub Release asset. This repo hosts the catalog metadata, the updater and this site.</p></details>
+      <details><summary>Why does an update not appear in SideStore?</summary><p>SideStore/AltStore compare the source version with the installed app's version. Some upstreams rebuild an IPA without changing <code>CFBundleShortVersionString</code>. In that case the catalog is refreshed, but you may need to reinstall that build manually. The news feed notes this when it happens.</p></details>
+      <details><summary>Are these apps safe?</summary><p>Inclusion means the package came from the upstream project's own GitHub Release and passed metadata checks. It is not a malware scan or endorsement. Modified clients and emulators carry additional compatibility, account and legal considerations — review the upstream project before installing.</p></details>
+      <details><summary>Can two modified apps with the same bundle ID coexist?</summary><p>No. Listings that reuse a stock bundle ID (YouTube, Twitch, Discord, X/Twitter, Instagram) replace the App Store copy and cannot coexist with another copy of that app. The catalog groups those variants under one listing.</p></details>
+      <details><summary>How do I submit an app?</summary><p>Open a <a href="https://github.com/KB01111/Sideload-Sources/issues/new?template=submit-app.yml">submit-app issue</a> with the upstream repository, release page and IPA asset. Apps must publish a first-party IPA on GitHub Releases; TestFlight-only and third-party mirrors are out of scope.</p></details>
+    </div>
+  </section>
+
+  <section class="cta wrap">
+    <h2>Useful? Star the repo.</h2>
+    <p>It helps other people find a sideload source that links to the source.</p>
+    <a class="btn primary" href="https://github.com/KB01111/Sideload-Sources/stargazers" target="_blank" rel="noopener">★ Star on GitHub</a>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <strong style="color:var(--text)">Kevin's GitHub Sideload Source</strong>
+        <p class="disclaimer">Not affiliated with Apple, SideStore, AltStore or any app vendor. App packages remain the property of their upstream authors and are governed by their own licenses. Sideloading is your choice; review each upstream project before installing.</p>
+      </div>
+      <div class="footer-links">
+        <a href="source.json">source.json</a>
+        <a href="README.md">README</a>
+        <a href="https://github.com/KB01111/Sideload-Sources">GitHub</a>
+        <a href="https://github.com/KB01111/Sideload-Sources/issues/new?template=submit-app.yml">Submit an app</a>
+      </div>
+    </div>
+    <p style="margin:16px 0 0">© <span id="year"></span> KB01111 · Catalog tooling and docs under the MIT License.</p>
+  </div>
+</footer>
+
+<script>
+(() => {
+  "use strict";
+
+  const SOURCE_URL = "source.json";
+  const PRE_RELEASE = /pre-release/i;
+  const CATEGORY_META = {
+    games: { label: "Games & emulators", short: "Games", icon: "🎮" },
+    utilities: { label: "Utilities", short: "Utilities", icon: "🧰" },
+    developer: { label: "Developer tools", short: "Developer", icon: "⌘" },
+    entertainment: { label: "Entertainment", short: "Entertainment", icon: "▶" },
+    music: { label: "Music", short: "Music", icon: "♫" },
+    social: { label: "Social", short: "Social", icon: "◎" },
+    books: { label: "Books & reading", short: "Books", icon: "▤" },
+    other: { label: "Other", short: "Other", icon: "•" }
+  };
+
+  const state = {
+    apps: [],
+    featured: [],
+    activeCategory: "all",
+    query: "",
+    sort: "featured"
+  };
+
+  const $ = (id) => document.getElementById(id);
+
+  function escapeHtml(value) {
+    return String(value ?? "").replace(/[&<>"']/g, (ch) => ({
+      "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+    }[ch]));
+  }
+
+  function safeUrl(value) {
+    try {
+      const url = new URL(String(value), window.location.href);
+      return url.protocol === "https:" ? url.href : "";
+    } catch {
+      return "";
+    }
+  }
+
+  function formatBytes(bytes) {
+    const value = Number(bytes);
+    if (!Number.isFinite(value) || value <= 0) return "";
+    const units = ["B", "KB", "MB", "GB"];
+    let size = value;
+    let unit = 0;
+    while (size >= 1024 && unit < units.length - 1) { size /= 1024; unit += 1; }
+    return `${size >= 10 || unit === 0 ? Math.round(size) : size.toFixed(1)} ${units[unit]}`;
+  }
+
+  function formatDate(value) {
+    if (!value) return "—";
+    const date = new Date(value);
+    if (Number.isNaN(date.getTime())) return "—";
+    return date.toLocaleDateString(undefined, { month: "short", day: "numeric", year: "numeric" });
+  }
+
+  function categoryMeta(category) {
+    return CATEGORY_META[category] || CATEGORY_META.other;
+  }
+
+  function isPreview(app) {
+    return PRE_RELEASE.test(`${app.versionDescription || ""} ${app.localizedDescription || ""}`);
+  }
+
+  function releaseUrl(app) {
+    const download = String(app.downloadURL || "");
+    const match = download.match(/^https:\/\/github\.com\/([^/]+)\/([^/]+)\/releases\/download\//);
+    return match ? `https://github.com/${match[1]}/${match[2]}/releases` : "";
+  }
+
+  function appIcon(app, sizeClass = "") {
+    const name = String(app.name || "?");
+    const letter = escapeHtml(name.trim().charAt(0).toUpperCase() || "?");
+    const icon = safeUrl(app.iconURL);
+    const img = icon ? `<img src="${escapeHtml(icon)}" alt="" loading="lazy" onerror="this.remove()">` : "";
+    return `<div class="icon-wrap ${sizeClass}"><span>${letter}</span>${img}</div>`;
+  }
+
+  function pill(text, extra = "") {
+    return `<span class="pill ${extra}">${escapeHtml(text)}</span>`;
+  }
+
+  function featuredCard(app) {
+    const release = safeUrl(releaseUrl(app));
+    const download = safeUrl(app.downloadURL);
+    return `
+      <article class="featured-card">
+        <div class="featured-head">
+          ${appIcon(app)}
+          <div style="min-width:0">
+            <h3>${escapeHtml(app.name)}</h3>
+            <p class="dev">${escapeHtml(app.developerName || "Unknown developer")}</p>
+          </div>
+        </div>
+        <p class="sub">${escapeHtml(app.subtitle || app.localizedDescription || "")}</p>
+        <div class="featured-meta">
+          ${pill(`v${app.version || "?"}`)}
+          ${pill(`iOS ${app.minOSVersion || "?"}+`)}
+          ${app.size ? pill(formatBytes(app.size)) : ""}
+          ${isPreview(app) ? pill("Preview", "preview") : ""}
+        </div>
+        <div class="card-actions">
+          ${download ? `<a class="btn small primary" href="${escapeHtml(download)}">Download IPA</a>` : ""}
+          ${release ? `<a class="btn small ghost" href="${escapeHtml(release)}" target="_blank" rel="noopener">Release notes ↗</a>` : ""}
+        </div>
+      </article>`;
+  }
+
+  function appCard(app) {
+    const release = safeUrl(releaseUrl(app));
+    const download = safeUrl(app.downloadURL);
+    const meta = categoryMeta(app.category);
+    return `
+      <article class="app-card">
+        <div class="app-head">
+          ${appIcon(app)}
+          <div class="app-head-text">
+            <h3>${escapeHtml(app.name)}</h3>
+            <p class="dev">${escapeHtml(app.developerName || "Unknown developer")}</p>
+          </div>
+        </div>
+        <p class="subtitle">${escapeHtml(app.subtitle || app.localizedDescription || "")}</p>
+        <div class="meta">
+          ${pill(`v${app.version || "?"}`)}
+          ${pill(`iOS ${app.minOSVersion || "?"}+`)}
+          ${app.size ? pill(formatBytes(app.size)) : ""}
+          ${pill(meta.short)}
+          ${isPreview(app) ? pill("Preview", "preview") : ""}
+        </div>
+        <div class="card-actions">
+          ${download ? `<a class="btn small primary" href="${escapeHtml(download)}">Download IPA</a>` : ""}
+          ${release ? `<a class="btn small ghost" href="${escapeHtml(release)}" target="_blank" rel="noopener">Release ↗</a>` : ""}
+        </div>
+      </article>`;
+  }
+
+  function renderPhone() {
+    const grid = $("phoneGrid");
+    const dock = $("phoneDock");
+    if (!grid || !dock) return;
+    const apps = state.featured.length ? state.featured : state.apps.slice(0, 8);
+    const tile = (app) => `
+      <div class="phone-app">
+        <div class="phone-icon">${safeUrl(app.iconURL) ? `<img src="${escapeHtml(safeUrl(app.iconURL))}" alt="" loading="lazy" onerror="this.remove()">` : ""}<span>${escapeHtml(String(app.name || "?").charAt(0))}</span></div>
+        <span>${escapeHtml(app.name || "")}</span>
+      </div>`;
+    const visible = apps.slice(0, 8);
+    grid.innerHTML = visible.map(tile).join("");
+    const visibleIds = new Set(visible.map((app) => app.bundleIdentifier));
+    const dockApps = state.apps.filter((app) => !visibleIds.has(app.bundleIdentifier)).slice(0, 4);
+    dock.innerHTML = dockApps.map(tile).join("");
+  }
+
+  function renderFeatured() {
+    const grid = $("featuredGrid");
+    if (!grid) return;
+    const apps = state.featured.length ? state.featured : state.apps.slice(0, 4);
+    grid.innerHTML = apps.map(featuredCard).join("");
+  }
+
+  function renderCategories() {
+    const container = $("categories");
+    if (!container) return;
+    const counts = new Map();
+    for (const app of state.apps) {
+      const key = CATEGORY_META[app.category] ? app.category : "other";
+      counts.set(key, (counts.get(key) || 0) + 1);
+    }
+    const order = ["all", ...Object.keys(CATEGORY_META).filter((key) => counts.has(key))];
+    container.innerHTML = order.map((key) => {
+      const active = state.activeCategory === key ? " active" : "";
+      const label = key === "all" ? "All" : categoryMeta(key).short;
+      const count = key === "all" ? state.apps.length : counts.get(key);
+      return `<button class="chip${active}" type="button" data-category="${escapeHtml(key)}">${escapeHtml(label)}<span class="count">${count}</span></button>`;
+    }).join("");
+    container.querySelectorAll("[data-category]").forEach((button) => {
+      button.addEventListener("click", () => {
+        state.activeCategory = button.dataset.category || "all";
+        renderCategories();
+        renderApps();
+      });
+    });
+  }
+
+  function sortApps(apps) {
+    const featuredIndex = new Map(state.featured.map((app, index) => [app.bundleIdentifier, index]));
+    const copy = [...apps];
+    if (state.sort === "name") {
+      copy.sort((a, b) => String(a.name).localeCompare(String(b.name)));
+    } else if (state.sort === "recent") {
+      copy.sort((a, b) => String(b.versionDate || "").localeCompare(String(a.versionDate || "")));
+    } else if (state.sort === "ios") {
+      copy.sort((a, b) => Number.parseFloat(a.minOSVersion || "99") - Number.parseFloat(b.minOSVersion || "99"));
+    } else {
+      copy.sort((a, b) => {
+        const ai = featuredIndex.has(a.bundleIdentifier) ? featuredIndex.get(a.bundleIdentifier) : 999;
+        const bi = featuredIndex.has(b.bundleIdentifier) ? featuredIndex.get(b.bundleIdentifier) : 999;
+        return ai - bi || String(a.name).localeCompare(String(b.name));
+      });
+    }
+    return copy;
+  }
+
+  function renderApps() {
+    const grid = $("appGrid");
+    const empty = $("emptyState");
+    const count = $("resultCount");
+    if (!grid) return;
+    const query = state.query.trim().toLowerCase();
+    const filtered = state.apps.filter((app) => {
+      const category = CATEGORY_META[app.category] ? app.category : "other";
+      if (state.activeCategory !== "all" && category !== state.activeCategory) return false;
+      if (!query) return true;
+      return [app.name, app.developerName, app.subtitle, app.localizedDescription, app.category]
+        .some((value) => String(value || "").toLowerCase().includes(query));
+    });
+    const sorted = sortApps(filtered);
+    grid.innerHTML = sorted.map(appCard).join("");
+    if (empty) empty.hidden = sorted.length !== 0;
+    if (count) {
+      count.textContent = sorted.length === state.apps.length
+        ? `${state.apps.length} apps · every package links to its upstream GitHub Release`
+        : `${sorted.length} of ${state.apps.length} apps match`;
+    }
+  }
+
+  function renderStats() {
+    const apps = state.apps;
+    const categories = new Set(apps.map((app) => CATEGORY_META[app.category] ? app.category : "other"));
+    const latest = apps.map((app) => app.versionDate).filter(Boolean).sort().pop();
+    $("statApps").textContent = String(apps.length);
+    $("heroAppCount").textContent = String(apps.length);
+    $("statCategories").textContent = String(categories.size);
+    $("statUpdated").textContent = latest ? formatDate(latest) : "—";
+    document.title = `Kevin's GitHub Sideload Source — ${apps.length} apps, every IPA from GitHub Releases`;
+    const meta = document.querySelector('meta[name="description"]');
+    if (meta) meta.setAttribute("content", `A SideStore and AltStore source with ${apps.length} sideloadable iOS apps. Every IPA links directly to the developer's own GitHub Release.`);
+  }
+
+  function setupControls() {
+    const search = $("search");
+    const sort = $("sort");
+    if (search) {
+      search.addEventListener("input", () => {
+        state.query = search.value || "";
+        renderApps();
+      });
+    }
+    if (sort) {
+      sort.addEventListener("change", () => {
+        state.sort = sort.value;
+        renderApps();
+      });
+    }
+    const copy = $("copySource");
+    if (copy) {
+      copy.addEventListener("click", async () => {
+        const value = $("sourceUrl")?.textContent || "https://kb01111.github.io/Sideload-Sources/source.json";
+        try {
+          await navigator.clipboard.writeText(value);
+          copy.textContent = "Copied";
+          setTimeout(() => { copy.textContent = "Copy source URL"; }, 1600);
+        } catch {
+          window.prompt("Copy the source URL:", value);
+        }
+      });
+    }
+    $("year").textContent = String(new Date().getFullYear());
+  }
+
+  function setupTheme() {
+    const button = $("themeToggle");
+    const root = document.documentElement;
+    let saved = null;
+    try { saved = localStorage.getItem("sideload-theme"); } catch {}
+    if (saved === "light" || saved === "dark") root.dataset.theme = saved;
+    if (button) {
+      button.addEventListener("click", () => {
+        const current = root.dataset.theme || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+        const next = current === "dark" ? "light" : "dark";
+        root.dataset.theme = next;
+        try { localStorage.setItem("sideload-theme", next); } catch {}
+        button.textContent = next === "dark" ? "☀" : "◐";
+      });
+      button.textContent = (root.dataset.theme || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light")) === "dark" ? "☀" : "◐";
+    }
+  }
+
+  async function init() {
+    setupTheme();
+    setupControls();
+    try {
+      const response = await fetch(SOURCE_URL, { cache: "no-store" });
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      const data = await response.json();
+      const apps = Array.isArray(data.apps) ? data.apps : [];
+      state.apps = apps;
+      const featuredIds = Array.isArray(data.featuredApps) ? data.featuredApps : [];
+      state.featured = featuredIds.map((id) => apps.find((app) => app.bundleIdentifier === id)).filter(Boolean);
+      renderPhone();
+      renderFeatured();
+      renderCategories();
+      renderApps();
+      renderStats();
+    } catch (error) {
+      const count = $("resultCount");
+      if (count) count.innerHTML = `Could not load <code>source.json</code> in this browser. <a href="source.json">Open the raw source</a> or add <code>https://kb01111.github.io/Sideload-Sources/source.json</code> directly in SideStore.`;
+      const grid = $("appGrid");
+      if (grid) grid.innerHTML = "";
+      const empty = $("emptyState");
+      if (empty) {
+        empty.hidden = false;
+        empty.innerHTML = `The catalog could not be loaded (${escapeHtml(error.message || "unknown error")}). <a href="source.json">Open source.json</a>.`;
+      }
+    }
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", init, { once: true });
+  } else {
+    init();
+  }
+})();
+</script>
 </body>
 </html>

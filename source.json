@@ -1,17 +1,19 @@
 {
-  "name": "Kevin's Legit GitHub Sideload",
+  "name": "Kevin's GitHub Sideload Source",
   "identifier": "com.kevin.legit-github-sideload",
-  "subtitle": "Open-source + tweaked IPAs — every IPA from GitHub Releases",
-  "description": "SideStore/AltStore source — 39 direct upstream GitHub Release IPAs. The latest relevant release IPA is listed; alpha, beta, nightly and automated daily builds are clearly labelled as previews. No repacked downloads. Add via SideStore: Settings > Sources > Add Source > https://kb01111.github.io/Sideload-Sources/source.json",
+  "subtitle": "47 direct GitHub Release IPAs — emulators, tweaked apps and dev tools, auto-updated",
+  "description": "SideStore/AltStore source with 47 direct upstream GitHub Release IPAs. Emulators, open-source apps, modified clients and developer tools — every package links to its original GitHub release, with no repacks. Alpha, beta and nightly builds are labelled previews. All listings are checked by a scheduled updater. Add via SideStore: Settings > Sources > Add Source > https://kb01111.github.io/Sideload-Sources/source.json",
   "iconURL": "https://github.com/KB01111.png",
-  "website": "https://github.com/KB01111/Sideload-Sources",
+  "website": "https://kb01111.github.io/Sideload-Sources/",
   "sourceURL": "https://kb01111.github.io/Sideload-Sources/source.json",
   "tintColor": "0A84FF",
   "featuredApps": [
     "com.rileytestut.Delta",
     "org.provenance-emu.provenance",
     "com.utmapp.UTM",
-    "org.ppsspp.ppsspp-free"
+    "org.ppsspp.ppsspp",
+    "com.rileytestut.AltStore",
+    "thebaselab.VS-Code"
   ],
   "apps": [
     {
@@ -26,16 +28,16 @@
       "size": 87734964,
       "version": "1.6",
       "versionDate": "2024-07-11T01:08:23Z",
-      "versionDescription": "iPad support, brand new icon, melonDS 0.9.5, menu-button gestures. See https://github.com/RileyTestut/Delta/releases/tag/v1.6",
-      "downloadURL": "https://github.com/RileyTestut/Delta/releases/download/v1.6/Delta_1_6.ipa",
+      "versionDescription": "Delta upstream release v1.6; embedded app version 1.6. Requires iOS 14.0 or later.",
+      "downloadURL": "https://github.com/rileytestut/Delta/releases/download/v1.6/Delta_1_6.ipa",
       "minOSVersion": "14.0",
       "versions": [
         {
           "version": "1.6",
           "date": "2024-07-11T01:08:23Z",
           "size": 87734964,
-          "downloadURL": "https://github.com/RileyTestut/Delta/releases/download/v1.6/Delta_1_6.ipa",
-          "localizedDescription": "iPad support, Handoff, melonDS 0.9.5, menu gestures. Full notes: https://github.com/RileyTestut/Delta/releases/tag/v1.6",
+          "downloadURL": "https://github.com/rileytestut/Delta/releases/download/v1.6/Delta_1_6.ipa",
+          "localizedDescription": "Delta upstream release v1.6; embedded app version 1.6. Requires iOS 14.0 or later.",
           "minOSVersion": "14.0"
         }
       ],
@@ -50,50 +52,55 @@
       "bundleIdentifier": "org.provenance-emu.provenance",
       "developerName": "Provenance Emu",
       "subtitle": "Multi-system emulator frontend for iOS/tvOS",
-      "localizedDescription": "The most complete iOS/tvOS frontend - Atari, Bandai, NEC, Nintendo, Sega, SNK and Sony systems via one app. Supports 3.3.0 with iCloud sync, revamped tvOS UI, video filters. Build config: org.provenance-emu.provenance. Wiki: https://wiki.provenance-emu.com",
+      "localizedDescription": "The most complete iOS/tvOS frontend — Atari, Bandai, NEC, Nintendo, Sega, SNK and Sony systems in one app. iCloud sync, a revamped tvOS UI and video filters. Build config: org.provenance-emu.provenance. Wiki: https://wiki.provenance-emu.com",
       "iconURL": "https://github.com/Provenance-Emu.png",
       "tintColor": "2B4C7E",
       "category": "games",
       "size": 1076407494,
       "version": "3.3.0",
       "versionDate": "2026-03-14T02:17:44Z",
-      "versionDescription": "Biggest release in 4 months: iCloud sync, tvOS redesign, video filters + core stability. https://github.com/Provenance-Emu/Provenance/releases/tag/3.3.0",
+      "versionDescription": "Provenance upstream release 3.3.0; embedded app version 3.3.0. Requires iOS 16.0 or later.",
       "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/3.3.0/Provenance-3.3.0-iOS.ipa",
-      "minOSVersion": "15.0",
+      "minOSVersion": "16.0",
       "versions": [
         {
           "version": "3.3.0",
           "date": "2026-03-14T02:17:44Z",
           "size": 1076407494,
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/3.3.0/Provenance-3.3.0-iOS.ipa",
-          "localizedDescription": "iCloud sync, new tvOS interface, video filters. See release notes on GitHub.",
-          "minOSVersion": "15.0"
+          "localizedDescription": "Provenance upstream release 3.3.0; embedded app version 3.3.0. Requires iOS 16.0 or later.",
+          "minOSVersion": "16.0"
         }
-      ]
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": []
+      },
+      "screenshots": []
     },
     {
       "name": "Provenance Alpha",
-      "bundleIdentifier": "com.provenance-emu.provenance.alpha",
+      "bundleIdentifier": "org.provenance-emu.provenance.alpha",
       "developerName": "Provenance Emu",
       "subtitle": "Preview build of the multi-system emulator frontend",
-      "localizedDescription": "PRE-RELEASE automated alpha from the Provenance develop branch, built 2026-11-02 (commit b6069a2). This separate bundle ID can be installed alongside stable Provenance. The NoExtensions IPA omits widgets, Spotlight, QuickLook, stickers and the Files ROM provider; import ROMs using the in-app web server. Unsigned and intended for SideStore/AltStore. Preview builds may be unstable.",
+      "localizedDescription": "PRE-RELEASE automated alpha from the Provenance develop branch. This separate bundle ID can be installed alongside stable Provenance. The NoExtensions IPA omits widgets, Spotlight, QuickLook, stickers and the Files ROM provider; import ROMs using the in-app web server. Unsigned and intended for SideStore/AltStore. Preview builds may be unstable.",
       "iconURL": "https://github.com/Provenance-Emu.png",
       "tintColor": "6E5CE6",
       "category": "games",
-      "size": 780937406,
-      "version": "alpha",
-      "versionDate": "2026-11-02T02:43:16Z",
-      "versionDescription": "PRE-RELEASE Provenance Alpha from develop, commit b6069a2 (2026-11-02). Separate bundle ID; NoExtensions IPA. Release: https://github.com/Provenance-Emu/Provenance/releases/tag/alpha",
+      "size": 790090535,
+      "version": "3.4.0",
+      "versionDate": "2026-12-03T19:12:48Z",
+      "versionDescription": "Provenance Alpha upstream release alpha; embedded app version 3.4.0. Requires iOS 17.0 or later.",
       "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-      "minOSVersion": "15.0",
+      "minOSVersion": "17.0",
       "versions": [
         {
-          "version": "alpha",
-          "date": "2026-11-02T02:43:16Z",
-          "size": 780937406,
+          "version": "3.4.0",
+          "date": "2026-12-03T19:12:48Z",
+          "size": 790090535,
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-          "localizedDescription": "PRE-RELEASE automated alpha from the Provenance develop branch, built 2026-11-02 (commit b6069a2). This separate bundle ID can be installed alongside stable Provenance. The NoExtensions IPA omits widgets, Spotlight, QuickLook, stickers and the Files ROM provider; import ROMs using the in-app web server. Unsigned and intended for SideStore/AltStore. Preview builds may be unstable.",
-          "minOSVersion": "15.0"
+          "localizedDescription": "Provenance Alpha upstream release alpha; embedded app version 3.4.0. Requires iOS 17.0 or later.",
+          "minOSVersion": "17.0"
         }
       ],
       "appPermissions": {
@@ -107,17 +114,25 @@
       "bundleIdentifier": "com.utmapp.UTM",
       "developerName": "UTM Team (osy)",
       "subtitle": "Virtual machines for iOS & macOS (QEMU)",
-      "localizedDescription": "Run Windows, Linux and other virtual machines on iOS. UTM 5.0.8 requires iOS 15 or later and adds improved touch controls and snapshots. This HV build requires JIT; use UTM SE if you do not have JIT.",
+      "localizedDescription": "Run Windows, Linux and other virtual machines on iOS. This HV build requires JIT; use UTM SE if you do not have JIT. Requires iOS 15 or later.",
       "iconURL": "https://github.com/utmapp.png",
       "tintColor": "FF9500",
       "category": "utilities",
-      "size": 150556413,
-      "version": "5.0.8",
-      "versionDate": "2026-10-17T02:44:56Z",
-      "versionDescription": "UTM v5.0.8 (2026-10-17). Stable upstream IPA. Release notes: https://github.com/utmapp/UTM/releases/tag/v5.0.8",
-      "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.8/UTM.ipa",
+      "size": 150730267,
+      "version": "5.0.9",
+      "versionDate": "2026-11-18T10:10:57Z",
+      "versionDescription": "UTM upstream release v5.0.9-2; embedded app version 5.0.9. Requires iOS 15.0 or later.",
+      "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM-HV.ipa",
       "minOSVersion": "15.0",
       "versions": [
+        {
+          "version": "5.0.9",
+          "date": "2026-11-18T10:10:57Z",
+          "size": 150730267,
+          "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM-HV.ipa",
+          "localizedDescription": "UTM upstream release v5.0.9-2; embedded app version 5.0.9. Requires iOS 15.0 or later.",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "5.0.8",
           "date": "2026-10-17T02:44:56Z",
@@ -126,24 +141,37 @@
           "localizedDescription": "Run Windows, Linux and other virtual machines on iOS. UTM 5.0.8 requires iOS 15 or later and adds improved touch controls and snapshots. This HV build requires JIT; use UTM SE if you do not have JIT.",
           "minOSVersion": "15.0"
         }
-      ]
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": []
+      },
+      "screenshots": []
     },
     {
       "name": "UTM SE",
       "bundleIdentifier": "com.utmapp.UTM-SE",
       "developerName": "UTM Team (osy)",
       "subtitle": "UTM Slow Edition — no JIT required, App Store compliant",
-      "localizedDescription": "UTM Slow Edition runs virtual machines without JIT or a hypervisor. UTM SE 5.0.8 requires iOS 15 or later; it is slower than the HV build but does not need a JIT enabler.",
+      "localizedDescription": "UTM Slow Edition runs virtual machines without JIT or a hypervisor. It is slower than the HV build but does not need a JIT enabler. Requires iOS 15 or later.",
       "iconURL": "https://github.com/utmapp.png",
       "tintColor": "FF9500",
       "category": "utilities",
-      "size": 237108214,
-      "version": "5.0.8",
-      "versionDate": "2026-10-17T02:44:56Z",
-      "versionDescription": "UTM SE v5.0.8 (2026-10-17). Stable no-JIT IPA. Release notes: https://github.com/utmapp/UTM/releases/tag/v5.0.8",
-      "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.8/UTM-SE.ipa",
+      "size": 237418770,
+      "version": "5.0.9",
+      "versionDate": "2026-11-18T10:11:45Z",
+      "versionDescription": "UTM SE upstream release v5.0.9-2; embedded app version 5.0.9. Requires iOS 15.0 or later.",
+      "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM-SE.ipa",
       "minOSVersion": "15.0",
       "versions": [
+        {
+          "version": "5.0.9",
+          "date": "2026-11-18T10:11:45Z",
+          "size": 237418770,
+          "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM-SE.ipa",
+          "localizedDescription": "UTM SE upstream release v5.0.9-2; embedded app version 5.0.9. Requires iOS 15.0 or later.",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "5.0.8",
           "date": "2026-10-17T02:44:56Z",
@@ -152,33 +180,43 @@
           "localizedDescription": "UTM Slow Edition runs virtual machines without JIT or a hypervisor. UTM SE 5.0.8 requires iOS 15 or later; it is slower than the HV build but does not need a JIT enabler.",
           "minOSVersion": "15.0"
         }
-      ]
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": []
+      },
+      "screenshots": []
     },
     {
       "name": "PPSSPP",
-      "bundleIdentifier": "org.ppsspp.ppsspp-free",
+      "bundleIdentifier": "org.ppsspp.ppsspp",
       "developerName": "Henrik Rydgard",
       "subtitle": "PSP emulator (iOS, Android, Desktop)",
-      "localizedDescription": "The premiere PSP emulator - play your PSP ISOs on iOS with Vulkan/Metal, save states, networking and cheats. GPL-2.0+. Bundle ID org.ppsspp.ppsspp-free verified from ios/PPSSPP-Info.plist. 1.20.4 is latest iOS IPA.",
+      "localizedDescription": "The premiere PSP emulator — play your PSP ISOs on iOS with Vulkan/Metal, save states, networking and cheats. GPL-2.0+. Bundle ID org.ppsspp.ppsspp verified from the IPA. Requires iOS 11 or later.",
       "iconURL": "https://github.com/hrydgard.png",
       "tintColor": "1ABC9C",
       "category": "games",
       "size": 31124277,
       "version": "1.20.4",
-      "versionDate": "2026-05-16T12:35:08Z",
-      "versionDescription": "https://github.com/hrydgard/ppsspp/releases/tag/v1.20.4",
+      "versionDate": "2026-05-16T12:42:59Z",
+      "versionDescription": "PPSSPP upstream release v1.20.4; embedded app version 1.20.4. Requires iOS 11.0 or later.",
       "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v1.20.4/PPSSPP-iOS-v1.20.4.ipa",
-      "minOSVersion": "12.0",
+      "minOSVersion": "11.0",
       "versions": [
         {
           "version": "1.20.4",
-          "date": "2026-05-16T12:35:08Z",
+          "date": "2026-05-16T12:42:59Z",
           "size": 31124277,
           "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v1.20.4/PPSSPP-iOS-v1.20.4.ipa",
-          "localizedDescription": "Latest stable PPSSPP for iOS.",
-          "minOSVersion": "12.0"
+          "localizedDescription": "PPSSPP upstream release v1.20.4; embedded app version 1.20.4. Requires iOS 11.0 or later.",
+          "minOSVersion": "11.0"
         }
-      ]
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": []
+      },
+      "screenshots": []
     },
     {
       "name": "Pocket8",
@@ -192,7 +230,7 @@
       "size": 19479747,
       "version": "1.6.2",
       "versionDate": "2026-01-22T23:33:34Z",
-      "versionDescription": "Pocket8 v1.6.2 (2026-01-22), fixes the BBS button on iOS. Release: https://github.com/jevonlipsey/pico-ios/releases/tag/v1.6.2",
+      "versionDescription": "Pocket8 upstream release v1.6.2; embedded app version 1.6.2. Requires iOS 15.0 or later.",
       "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v1.6.2/pocket8.ipa",
       "minOSVersion": "15.0",
       "versions": [
@@ -201,7 +239,7 @@
           "date": "2026-01-22T23:33:34Z",
           "size": 19479747,
           "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v1.6.2/pocket8.ipa",
-          "localizedDescription": "Native iOS companion/runtime for PICO-8 cartridges, with a local library, touch controls and save states. Requires cartridges you provide; compatible with SideStore/AltStore. GPL-3.0. Minimum iOS 15.0.",
+          "localizedDescription": "Pocket8 upstream release v1.6.2; embedded app version 1.6.2. Requires iOS 15.0 or later.",
           "minOSVersion": "15.0"
         }
       ],
@@ -216,17 +254,25 @@
       "bundleIdentifier": "com.xitrix.iTorrent2",
       "developerName": "XITRIX",
       "subtitle": "Torrent client for iOS 16+",
-      "localizedDescription": "Native Swift torrent client with Files integration, magnet links, background downloads, RSS and media player. MIT licensed. Bundle com.xitrix.iTorrent2 (APPLICATION_ID). Active development, 3.1k stars.",
+      "localizedDescription": "Native Swift torrent client with Files integration, magnet links, background downloads, RSS and a media player. MIT licensed. Bundle com.xitrix.iTorrent2. Requires iOS 16 or later.",
       "iconURL": "https://github.com/XITRIX.png",
       "tintColor": "34C759",
       "category": "utilities",
-      "size": 24288935,
-      "version": "2.2.0",
-      "versionDate": "2026-07-19T09:59:41Z",
-      "versionDescription": "iTorrent 2.2.0-1 - latest GitHub IPA. https://github.com/XITRIX/iTorrent/releases/tag/v2.2.0-1",
-      "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.2.0-1/iTorrent.ipa",
+      "size": 25073464,
+      "version": "2.3.0",
+      "versionDate": "2026-12-01T13:25:01Z",
+      "versionDescription": "iTorrent upstream release v2.3.0-1; embedded app version 2.3.0. Requires iOS 16.0 or later.",
+      "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.3.0-1/iTorrent.ipa",
       "minOSVersion": "16.0",
       "versions": [
+        {
+          "version": "2.3.0",
+          "date": "2026-12-01T13:25:01Z",
+          "size": 25073464,
+          "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.3.0-1/iTorrent.ipa",
+          "localizedDescription": "iTorrent upstream release v2.3.0-1; embedded app version 2.3.0. Requires iOS 16.0 or later.",
+          "minOSVersion": "16.0"
+        },
         {
           "version": "2.2.0",
           "date": "2026-07-19T09:59:41Z",
@@ -235,50 +281,68 @@
           "localizedDescription": "Torrent client for iOS 16+ with background downloading.",
           "minOSVersion": "16.0"
         }
-      ]
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": []
+      },
+      "screenshots": []
     },
     {
       "name": "Feather",
       "bundleIdentifier": "thewonderofyou.Feather",
       "developerName": "Samara (khcrysalis)",
       "subtitle": "On-device IPA signer & installer",
-      "localizedDescription": "Free on-device iOS app manager/installer using Apple Developer certificates - sign and install IPAs without a computer. GPL-3.0. Bundle thewonderofyou.Feather. Icon and repo via khcrysalis/Feather, IPA hosted at declration/Feather (official mirror).",
+      "localizedDescription": "Free on-device iOS app manager/installer using Apple Developer certificates — sign and install IPAs without a computer. GPL-3.0. Bundle thewonderofyou.Feather. Icon and repository via khcrysalis/Feather; IPA hosted at the official declration mirror.",
       "iconURL": "https://github.com/khcrysalis.png",
       "tintColor": "848EF9",
       "category": "utilities",
       "size": 14241853,
       "version": "2.9.0",
       "versionDate": "2026-07-05T02:11:53Z",
-      "versionDescription": "Feather 2.9.0 - https://github.com/khcrysalis/Feather releases (IPA via declration mirror)",
-      "downloadURL": "https://github.com/claration/Feather/releases/download/v2.9.0/Feather.ipa",
-      "minOSVersion": "14.0",
+      "versionDescription": "Feather upstream release v2.9.0; embedded app version 2.9.0. Requires iOS 16.0 or later.",
+      "downloadURL": "https://github.com/claration/feather/releases/download/v2.9.0/Feather.ipa",
+      "minOSVersion": "16.0",
       "versions": [
         {
           "version": "2.9.0",
           "date": "2026-07-05T02:11:53Z",
           "size": 14241853,
-          "downloadURL": "https://github.com/claration/Feather/releases/download/v2.9.0/Feather.ipa",
-          "localizedDescription": "On-device signing - import certs and install IPAs directly on iPhone.",
-          "minOSVersion": "14.0"
+          "downloadURL": "https://github.com/claration/feather/releases/download/v2.9.0/Feather.ipa",
+          "localizedDescription": "Feather upstream release v2.9.0; embedded app version 2.9.0. Requires iOS 16.0 or later.",
+          "minOSVersion": "16.0"
         }
-      ]
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": []
+      },
+      "screenshots": []
     },
     {
       "name": "LiveContainer",
       "bundleIdentifier": "com.kdt.livecontainer",
       "developerName": "LiveContainer Team",
       "subtitle": "Run iOS apps without installing them",
-      "localizedDescription": "Run unsigned iOS apps in a container without installing them. This is the nightly preview IPA, version 3.8.11, and may be less stable than a tagged release. Standalone installation requires SideStore 0.6.2+ or AltStore 2.2.1+. Requires iOS 15 or later.",
+      "localizedDescription": "Run unsigned iOS apps in a container without installing them. This is the nightly preview IPA and may be less stable than a tagged release. Standalone installation requires SideStore 0.6.2+ or AltStore 2.2.1+. Requires iOS 15 or later.",
       "iconURL": "https://github.com/LiveContainer.png",
       "tintColor": "AF52DE",
       "category": "utilities",
-      "size": 4744959,
-      "version": "3.8.11",
-      "versionDate": "2026-10-17T08:31:56Z",
-      "versionDescription": "PRE-RELEASE nightly IPA, app version 3.8.11 (2026-10-17). Standalone installation requires SideStore 0.6.2+ or AltStore 2.2.1+. Release: https://github.com/LiveContainer/LiveContainer/releases/tag/nightly",
+      "size": 5042963,
+      "version": "3.8.14",
+      "versionDate": "2026-11-27T08:54:38Z",
+      "versionDescription": "LiveContainer upstream release nightly; embedded app version 3.8.14. Requires iOS 15.0 or later.",
       "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
       "minOSVersion": "15.0",
       "versions": [
+        {
+          "version": "3.8.14",
+          "date": "2026-11-27T08:54:38Z",
+          "size": 5042963,
+          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
+          "localizedDescription": "LiveContainer upstream release nightly; embedded app version 3.8.14. Requires iOS 15.0 or later.",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "3.8.11",
           "date": "2026-10-17T08:31:56Z",
@@ -287,7 +351,12 @@
           "localizedDescription": "Run unsigned iOS apps in a container without installing them. This is the nightly preview IPA, version 3.8.11, and may be less stable than a tagged release. Standalone installation requires SideStore 0.6.2+ or AltStore 2.2.1+. Requires iOS 15 or later.",
           "minOSVersion": "15.0"
         }
-      ]
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": []
+      },
+      "screenshots": []
     },
     {
       "name": "SideStore",
@@ -301,7 +370,7 @@
       "size": 27770821,
       "version": "0.7.0-20260911.328+6032424a",
       "versionDate": "2026-09-15T11:12:49Z",
-      "versionDescription": "PRE-RELEASE 0.7.0-alpha (build 20260911.328, published 2026-09-15). The maintainers say this build fixes the 503 sign-in failure affecting 0.6.4 and earlier. Release notes: https://github.com/SideStore/SideStore/releases/tag/0.7.0-alpha",
+      "versionDescription": "SideStore upstream release 0.7.0-alpha; embedded app version 0.7.0-20260911.328+6032424a. Requires iOS 15.0 or later.",
       "downloadURL": "https://github.com/SideStore/SideStore/releases/download/0.7.0-alpha/SideStore.ipa",
       "minOSVersion": "15.0",
       "versions": [
@@ -310,53 +379,71 @@
           "date": "2026-09-15T11:12:49Z",
           "size": 27770821,
           "downloadURL": "https://github.com/SideStore/SideStore/releases/download/0.7.0-alpha/SideStore.ipa",
-          "localizedDescription": "PRE-RELEASE SideStore 0.7.0-alpha. The upstream maintainers say 0.6.4 and earlier have a sign-in failure and this alpha addresses the Apple-side 503 issue. This is a preview build, so expect possible bugs. Requires iOS 15 or later.",
+          "localizedDescription": "SideStore upstream release 0.7.0-alpha; embedded app version 0.7.0-20260911.328+6032424a. Requires iOS 15.0 or later.",
           "minOSVersion": "15.0"
         }
-      ]
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": []
+      },
+      "screenshots": []
     },
     {
       "name": "iSH",
       "bundleIdentifier": "app.ish.iSH",
       "developerName": "ish-app (TBL)",
       "subtitle": "Linux shell on iOS - Alpine via usermode x86 emulation",
-      "localizedDescription": "Alpine Linux shell for iOS. This is the latest official iSH IPA found, an automated pre-release build 813 (app version 1.3.3), not a stable release. It may contain development bugs.",
+      "localizedDescription": "Alpine Linux shell for iOS. This is the latest official iSH IPA found, an automated pre-release build, not a stable release. It may contain development bugs. Requires iOS 11 or later.",
       "iconURL": "https://github.com/ish-app.png",
       "tintColor": "000000",
       "category": "utilities",
       "size": 4602446,
       "version": "1.3.3",
-      "versionDate": "2026-08-22T06:20:14Z",
-      "versionDescription": "PRE-RELEASE automated daily build 813 (2026-08-22), app version 1.3.3. Release: https://github.com/ish-app/ish/releases/tag/builds/813",
+      "versionDate": "2026-08-22T06:20:16Z",
+      "versionDescription": "iSH upstream release builds/813; embedded app version 1.3.3. Requires iOS 11.0 or later.",
       "downloadURL": "https://github.com/ish-app/ish/releases/download/builds/813/iSH.ipa",
       "minOSVersion": "11.0",
       "versions": [
         {
           "version": "1.3.3",
-          "date": "2026-08-22T06:20:14Z",
+          "date": "2026-08-22T06:20:16Z",
           "size": 4602446,
           "downloadURL": "https://github.com/ish-app/ish/releases/download/builds/813/iSH.ipa",
-          "localizedDescription": "Alpine Linux shell for iOS. This is the latest official iSH IPA found, an automated pre-release build 813 (app version 1.3.3), not a stable release. It may contain development bugs.",
+          "localizedDescription": "iSH upstream release builds/813; embedded app version 1.3.3. Requires iOS 11.0 or later.",
           "minOSVersion": "11.0"
         }
-      ]
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": []
+      },
+      "screenshots": []
     },
     {
       "name": "StikDebug",
       "bundleIdentifier": "com.stik.stikdebug",
       "developerName": "StiKDebug (StikDebug)",
       "subtitle": "On-device debugger & JIT enabler for iOS 17.4+",
-      "localizedDescription": "On-device debugger and JIT enabler for iOS 17.4+. Version 3.2.0 adds pairing-file creation and management for this device and external devices, including Apple TV.",
+      "localizedDescription": "On-device debugger and JIT enabler for iOS 17.4+. Adds pairing-file creation and management for this device and external devices, including Apple TV. Requires iOS 17.4 or later.",
       "iconURL": "https://github.com/StiKDebug.png",
       "tintColor": "FF2D55",
       "category": "developer",
-      "size": 16818331,
-      "version": "3.2.0",
-      "versionDate": "2026-10-30T03:02:00Z",
-      "versionDescription": "StikDebug 3.2.0 (2026-10-30). Adds on-device pairing-file creation and management. Release: https://github.com/StiKDebug/StikDebug/releases/tag/3.2.0",
-      "downloadURL": "https://github.com/StiKDebug/StikDebug/releases/download/3.2.0/StikDebug-3.2.0.ipa",
+      "size": 16924687,
+      "version": "3.2.2",
+      "versionDate": "2026-11-08T22:07:37Z",
+      "versionDescription": "StikDebug upstream release 3.2.2; embedded app version 3.2.2. Requires iOS 17.4 or later.",
+      "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.2.2/StikDebug-3.2.2.ipa",
       "minOSVersion": "17.4",
       "versions": [
+        {
+          "version": "3.2.2",
+          "date": "2026-11-08T22:07:37Z",
+          "size": 16924687,
+          "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.2.2/StikDebug-3.2.2.ipa",
+          "localizedDescription": "StikDebug upstream release 3.2.2; embedded app version 3.2.2. Requires iOS 17.4 or later.",
+          "minOSVersion": "17.4"
+        },
         {
           "version": "3.2.0",
           "date": "2026-10-30T03:02:00Z",
@@ -365,7 +452,12 @@
           "localizedDescription": "On-device debugger and JIT enabler for iOS 17.4+. Version 3.2.0 adds pairing-file creation and management for this device and external devices, including Apple TV.",
           "minOSVersion": "17.4"
         }
-      ]
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": []
+      },
+      "screenshots": []
     },
     {
       "name": "Roam Control",
@@ -378,17 +470,17 @@
       "category": "developer",
       "size": 4627321,
       "version": "0.9.9",
-      "versionDate": "2026-10-20T19:33:03Z",
-      "versionDescription": "Roam Control 0.9.9 build 105 (2026-10-20). Requires iOS 27+, Developer Mode and LocalDevVPN. Release: https://github.com/seanhowarthdev/Roam-Control/releases/tag/v0.9.9",
+      "versionDate": "2026-11-25T10:26:52Z",
+      "versionDescription": "Roam Control upstream release v0.9.9; embedded app version 0.9.9. Requires iOS 27.0 or later.",
       "downloadURL": "https://github.com/seanhowarthdev/Roam-Control/releases/download/v0.9.9/RoamControl-0.9.9-Build105.ipa",
       "minOSVersion": "27.0",
       "versions": [
         {
           "version": "0.9.9",
-          "date": "2026-10-20T19:33:03Z",
+          "date": "2026-11-25T10:26:52Z",
           "size": 4627321,
           "downloadURL": "https://github.com/seanhowarthdev/Roam-Control/releases/download/v0.9.9/RoamControl-0.9.9-Build105.ipa",
-          "localizedDescription": "Developer/testing utility for simulating device locations and routes. Requires iOS 27 or later, Developer Mode and LocalDevVPN. Use only on devices and services you are authorized to test, and follow each service's rules. This is an unsigned upstream IPA; sign it with SideStore or another compatible installer.",
+          "localizedDescription": "Roam Control upstream release v0.9.9; embedded app version 0.9.9. Requires iOS 27.0 or later.",
           "minOSVersion": "27.0"
         }
       ],
@@ -399,47 +491,60 @@
       "screenshots": []
     },
     {
-      "name": "Spotube",
-      "bundleIdentifier": "oss.krtirtho.spotube",
+      "name": "Spotube 5 (Legacy)",
+      "bundleIdentifier": "oss.krtirtho.spotube.stable",
       "developerName": "KRTirtho (Spotube)",
-      "subtitle": "Open-source Spotify client — no premium needed (SwiftUI/Flutter)",
-      "localizedDescription": "Spotube is a lightweight, privacy-friendly Spotify frontend that streams from YouTube Music / Piped — no Spotify premium required. SwiftUI/Flutter codebase, GPL-3.0 friendly, 48k+ stars. This iOS IPA is the official GitHub Release (Spotube-iOS.ipa). Newest value pick for 2026.",
+      "subtitle": "Open-source music client — legacy 5.x, iOS 14+",
+      "localizedDescription": "Legacy Spotube 5.x, the Flutter-based open-source music client that streams from YouTube Music and Piped without a Spotify premium account. Kept for older devices; current Spotube 6 requires iOS 18.2 and uses a new bundle ID. Use only with music sources you are authorized to access. GPL-3.0.",
       "iconURL": "https://github.com/KRTirtho.png",
       "tintColor": "1DB954",
       "category": "music",
       "size": 34853093,
       "version": "5.1.2",
-      "versionDate": "2026-06-05T05:10:18Z",
-      "versionDescription": "Spotube v5.1.2 — open-source music streaming. https://github.com/KRTirtho/spotube/releases/tag/v5.1.2",
-      "downloadURL": "https://github.com/KRTirtho/spotube/releases/download/v5.1.2/Spotube-iOS.ipa",
+      "versionDate": "2026-06-05T05:10:46Z",
+      "versionDescription": "Spotube 5 (Legacy) upstream release v5.1.2; embedded app version 5.1.2. Requires iOS 14.0 or later.",
+      "downloadURL": "https://github.com/team-spotube/spotube/releases/download/v5.1.2/Spotube-iOS.ipa",
       "minOSVersion": "14.0",
       "versions": [
         {
           "version": "5.1.2",
-          "date": "2026-06-05T05:10:18Z",
+          "date": "2026-06-05T05:10:46Z",
           "size": 34853093,
-          "downloadURL": "https://github.com/KRTirtho/spotube/releases/download/v5.1.2/Spotube-iOS.ipa",
-          "localizedDescription": "Open-source Spotify client with YouTube/Piped backend. No account needed.",
+          "downloadURL": "https://github.com/team-spotube/spotube/releases/download/v5.1.2/Spotube-iOS.ipa",
+          "localizedDescription": "Spotube 5 (Legacy) upstream release v5.1.2; embedded app version 5.1.2. Requires iOS 14.0 or later.",
           "minOSVersion": "14.0"
         }
-      ]
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": []
+      },
+      "screenshots": []
     },
     {
-      "name": "Spotube 6 Beta",
+      "name": "Spotube 6",
       "bundleIdentifier": "org.spotube.spotube.Spotube",
       "developerName": "Spotube Team",
-      "subtitle": "Compose Multiplatform preview of the open music client",
-      "localizedDescription": "PRE-RELEASE Spotube 6.0.0 beta.0, a major migration from Flutter to Compose Multiplatform. This preview uses a new bundle ID, so it is listed separately from stable Spotube 5.1.2. Requires iOS 18.2 or later. Use only with music sources you are authorized to access.",
+      "subtitle": "Open-source music client — current 6.x, iOS 18.2+",
+      "localizedDescription": "Current Spotube 6.x, a Compose Multiplatform rewrite of the open-source music client. Uses a new bundle ID, so it can coexist with legacy Spotube 5. Requires iOS 18.2+. Upstream's IPA embeds app version 1.0, so this listing shows the upstream release version instead. Use only with authorized music sources. AGPL-3.0.",
       "iconURL": "https://github.com/team-spotube.png",
       "tintColor": "AF52DE",
       "category": "music",
-      "size": 30157790,
-      "version": "6.0.0-beta.0",
-      "versionDate": "2026-10-30T12:01:45Z",
-      "versionDescription": "PRE-RELEASE Spotube 6.0.0 beta.0 (2026-10-30). New Compose Multiplatform build and bundle ID. Requires iOS 18.2+. Release: https://github.com/team-spotube/spotube/releases/tag/v6.0.0-beta.0",
-      "downloadURL": "https://github.com/team-spotube/spotube/releases/download/v6.0.0-beta.0/Spotube-ios.ipa",
+      "size": 46848748,
+      "version": "6.1.0",
+      "versionDate": "2026-12-01T08:58:44Z",
+      "versionDescription": "Spotube 6 upstream release v6.1.0; embedded app version 6.1.0. Requires iOS 18.2 or later.",
+      "downloadURL": "https://github.com/team-spotube/spotube/releases/download/v6.1.0/Spotube-ios.ipa",
       "minOSVersion": "18.2",
       "versions": [
+        {
+          "version": "6.1.0",
+          "date": "2026-12-01T08:58:44Z",
+          "size": 46848748,
+          "downloadURL": "https://github.com/team-spotube/spotube/releases/download/v6.1.0/Spotube-ios.ipa",
+          "localizedDescription": "Spotube 6 upstream release v6.1.0; embedded app version 6.1.0. Requires iOS 18.2 or later.",
+          "minOSVersion": "18.2"
+        },
         {
           "version": "6.0.0-beta.0",
           "date": "2026-10-30T12:01:45Z",
@@ -456,99 +561,130 @@
       "screenshots": []
     },
     {
-      "name": "BHTwitter",
+      "name": "Twitter/X Mods (BHTwitter + NeoFreeBird)",
       "bundleIdentifier": "com.atebits.Tweetie2",
-      "developerName": "BandarHL",
-      "subtitle": "Tweaked Twitter/X — ad block, download, premium unlock (tweaked)",
-      "localizedDescription": "BHTwitter is the most complete Twitter/X tweak: block ads & promoted tweets, download videos/images, hide trends, unlock premium features and custom themes. Injected into a decrypted Twitter IPA — sideloaded variant keeps original bundle com.atebits.Tweetie2 so it replaces the App Store app. Also available as BHTwitter-trollstore.tipa. v4.4 (2025-05-13).",
+      "developerName": "BandarHL and NeoFreeBird contributors",
+      "subtitle": "Modified X/Twitter builds with ad blocking and downloads",
+      "localizedDescription": "One bundle ID, two community-modified X/Twitter builds. BHTwitter adds ad blocking, media downloads, interface tweaks and themes. NeoFreeBird is a newer modified X build with BHTwitter and quality-of-life modifications. Both replace the App Store X app and cannot coexist with each other. Not affiliated with X Corp.; modified clients carry account and service risks. Direct upstream GitHub releases; no repacks.",
       "iconURL": "https://github.com/BandarHL.png",
       "tintColor": "1DA1F2",
       "category": "social",
-      "size": 167001383,
-      "version": "4.4",
-      "versionDate": "2025-05-13T20:33:01Z",
-      "versionDescription": "BHTwitter 4.4 sideloaded. https://github.com/BandarHL/BHTwitter/releases/tag/4.4 — also has trollstore.tipa + debs.",
-      "downloadURL": "https://github.com/BandarHL/BHTwitter/releases/download/4.4/BHTwitter-sideloaded.ipa",
-      "minOSVersion": "14.0",
+      "size": 296052296,
+      "version": "7.4.0",
+      "versionDate": "2026-11-30T17:48:50Z",
+      "versionDescription": "NeoFreeBird v7.4.0 modified X/Twitter build; embedded app version 12.46.1. Requires iOS 15.0 or later.",
+      "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.4.0/NeoFreeBird-sideloaded-X_7.4.0_12.46.1.ipa",
+      "minOSVersion": "15.0",
       "versions": [
+        {
+          "version": "7.4.0",
+          "date": "2026-11-30T17:48:50Z",
+          "size": 296052296,
+          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.4.0/NeoFreeBird-sideloaded-X_7.4.0_12.46.1.ipa",
+          "localizedDescription": "NeoFreeBird v7.4.0 modified X/Twitter build; embedded app version 12.46.1. Requires iOS 15.0 or later.",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "4.4",
           "date": "2025-05-13T20:33:01Z",
           "size": 167001383,
           "downloadURL": "https://github.com/BandarHL/BHTwitter/releases/download/4.4/BHTwitter-sideloaded.ipa",
-          "localizedDescription": "Tweaked Twitter with ad-block, media downloads and premium unlock.",
-          "minOSVersion": "14.0"
+          "localizedDescription": "BHTwitter 4.4 modified X/Twitter build; embedded app version 10.97.1. Requires iOS 15.0 or later.",
+          "minOSVersion": "15.0"
         }
-      ]
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": []
+      },
+      "screenshots": []
     },
     {
       "name": "PojavLauncher",
       "bundleIdentifier": "net.kdt.pojavlauncher",
       "developerName": "PojavLauncherTeam",
       "subtitle": "Minecraft: Java Edition on iOS (Swift/ObjC + Java)",
-      "localizedDescription": "Run Minecraft Java Edition natively on iOS — full Java runtime, mod & Fabric/Forge support, touch controls and controller. GPL-3.0. Successor Amethyst-iOS is in dev, but this 2.2 IPA (2023-05-06) remains the last stable sideloadable build and still brings unique value. Requires JIT for best performance (pair with StikDebug).",
+      "localizedDescription": "Run Minecraft Java Edition natively on iOS — full Java runtime, mod and Fabric/Forge support, touch controls and controller. GPL-3.0. The successor Amethyst-iOS is in development, but this remains the last stable sideloadable build. Requires JIT for best performance (pair with StikDebug).",
       "iconURL": "https://github.com/PojavLauncherTeam.png",
       "tintColor": "62B47A",
       "category": "games",
       "size": 108175347,
       "version": "2.2",
       "versionDate": "2023-05-06T20:56:25Z",
-      "versionDescription": "PojavLauncher iOS v2.2 — Minecraft Java on iOS. https://github.com/PojavLauncherTeam/PojavLauncher_iOS/releases/tag/v2.2",
+      "versionDescription": "PojavLauncher upstream release v2.2; embedded app version 2.2. Requires iOS 12.2 or later.",
       "downloadURL": "https://github.com/PojavLauncherTeam/PojavLauncher_iOS/releases/download/v2.2/net.kdt.pojavlauncher-2.2-ios.ipa",
-      "minOSVersion": "14.0",
+      "minOSVersion": "12.2",
       "versions": [
         {
           "version": "2.2",
           "date": "2023-05-06T20:56:25Z",
           "size": 108175347,
           "downloadURL": "https://github.com/PojavLauncherTeam/PojavLauncher_iOS/releases/download/v2.2/net.kdt.pojavlauncher-2.2-ios.ipa",
-          "localizedDescription": "Minecraft Java Edition launcher for iOS — mods, shaders, multiplayer.",
-          "minOSVersion": "14.0"
+          "localizedDescription": "PojavLauncher upstream release v2.2; embedded app version 2.2. Requires iOS 12.2 or later.",
+          "minOSVersion": "12.2"
         }
-      ]
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": []
+      },
+      "screenshots": []
     },
     {
       "name": "LBox",
       "bundleIdentifier": "Lolendor.LBox",
       "developerName": "Lolendor",
       "subtitle": "SwiftUI repo manager for LiveContainer (NEW 2025)",
-      "localizedDescription": "LBox is a native SwiftUI companion for LiveContainer — browse public sources, search and download IPAs, and install/launch apps directly on device with seamless LiveContainer integration. MIT, fully SwiftUI, newest value app on the source (v1.2 — 2025-12-08). Perfect pairing with LiveContainer + SideStore.",
+      "localizedDescription": "LBox is a native SwiftUI companion for LiveContainer — browse public sources, search and download IPAs, and install or launch apps directly on device with LiveContainer integration. MIT, fully SwiftUI. Pairs with LiveContainer + SideStore. Requires iOS 17.6 or later.",
       "iconURL": "https://github.com/Lolendor.png",
       "tintColor": "5856D6",
       "category": "utilities",
       "size": 614768,
       "version": "1.2",
-      "versionDate": "2025-12-08T02:13:43Z",
-      "versionDescription": "LBox v1.2 — SwiftUI LiveContainer source browser. https://github.com/Lolendor/LBox/releases/tag/v1.2",
+      "versionDate": "2025-12-08T02:44:20Z",
+      "versionDescription": "LBox upstream release v1.2; embedded app version 1.2. Requires iOS 17.6 or later.",
       "downloadURL": "https://github.com/Lolendor/LBox/releases/download/v1.2/LBox.ipa",
-      "minOSVersion": "15.0",
+      "minOSVersion": "17.6",
       "versions": [
         {
           "version": "1.2",
-          "date": "2025-12-08T02:13:43Z",
+          "date": "2025-12-08T02:44:20Z",
           "size": 614768,
           "downloadURL": "https://github.com/Lolendor/LBox/releases/download/v1.2/LBox.ipa",
-          "localizedDescription": "SwiftUI repository manager for LiveContainer — browse, download and launch IPAs.",
-          "minOSVersion": "15.0"
+          "localizedDescription": "LBox upstream release v1.2; embedded app version 1.2. Requires iOS 17.6 or later.",
+          "minOSVersion": "17.6"
         }
-      ]
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": []
+      },
+      "screenshots": []
     },
     {
       "name": "Apollo (Patched)",
       "bundleIdentifier": "com.christianselig.Apollo",
       "developerName": "ichitaso (ApolloPatcher)",
       "subtitle": "Reddit's Apollo — revived with custom API key (tweaked)",
-      "localizedDescription": "Apollo was sunset in 2023 — ApolloPatcher revives it by patching your own Reddit API key at runtime. This sideloaded IPA (Apollo 1.15.11 patched with 0.1.0) restores the best Reddit client on iOS. GPL-3.0, fully open patcher. You supply your own client ID/secret in settings. For fans of the classic Apollo experience.",
+      "localizedDescription": "Apollo was sunset in 2023 — ApolloPatcher revives it by patching your own Reddit API key at runtime. This sideloaded IPA restores the classic Apollo experience. GPL-3.0, fully open patcher. You supply your own client ID/secret in settings. Requires iOS 15 or later.",
       "iconURL": "https://github.com/ichitaso.png",
       "tintColor": "FF4500",
       "category": "social",
-      "size": 111555956,
-      "version": "1.15.11-0.1.0",
-      "versionDate": "2026-02-18T11:15:37Z",
-      "versionDescription": "ApolloPatched v0.1.0 — Apollo 1.15.11 with custom API key support. https://github.com/ichitaso/ApolloPatcher/releases/tag/v0.1.0",
-      "downloadURL": "https://github.com/ichitaso/ApolloPatcher/releases/download/v0.1.0/Apollo-1.15.11_ApolloPatcher_0.1.0.ipa",
-      "minOSVersion": "14.0",
+      "size": 71040706,
+      "version": "1.15.11-0.1.3",
+      "versionDate": "2026-11-17T03:39:12Z",
+      "versionDescription": "ApolloPatcher v0.1.3 for Apollo 1.15.11; custom Reddit API credentials. Requires iOS 15.0 or later.",
+      "downloadURL": "https://github.com/ichitaso/ApolloPatcher/releases/download/v0.1.3/Apollo-1.15.11_ApolloPatcher_0.1.3.ipa",
+      "minOSVersion": "15.0",
       "versions": [
+        {
+          "version": "1.15.11-0.1.3",
+          "date": "2026-11-17T03:39:12Z",
+          "size": 71040706,
+          "downloadURL": "https://github.com/ichitaso/ApolloPatcher/releases/download/v0.1.3/Apollo-1.15.11_ApolloPatcher_0.1.3.ipa",
+          "localizedDescription": "ApolloPatcher v0.1.3 for Apollo 1.15.11; custom Reddit API credentials. Requires iOS 15.0 or later.",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "1.15.11-0.1.0",
           "date": "2026-02-18T11:15:37Z",
@@ -557,21 +693,26 @@
           "localizedDescription": "Revived Apollo with configurable Reddit API key — bring your own credentials.",
           "minOSVersion": "14.0"
         }
-      ]
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": []
+      },
+      "screenshots": []
     },
     {
       "name": "Cowabunga",
       "bundleIdentifier": "com.leemin.Cowabunga",
       "developerName": "leminlimez",
       "subtitle": "iOS 14-16.1.2 MacDirtyCow toolbox — themes, tweaks, no jailbreak",
-      "localizedDescription": "Cowabunga is the legendary MacDirtyCow toolbox for iOS 14.0-15.7.1 & 16.0-16.1.2: custom themes, icon theming, status bar tweaks, dock & folder mods and more without a jailbreak. GPL-3.0. v10.3.2 is the last stable IPA before KFD. A must-have for theming on supported versions.",
+      "localizedDescription": "Cowabunga is the legendary MacDirtyCow toolbox for iOS 14.0-15.7.1 and 16.0-16.1.2: custom themes, icon theming, status bar tweaks, dock and folder mods and more without a jailbreak. GPL-3.0. A must-have for theming on supported versions.",
       "iconURL": "https://github.com/leminlimez.png",
       "tintColor": "30D158",
       "category": "utilities",
       "size": 16288960,
       "version": "10.3.2",
       "versionDate": "2023-05-29T20:49:25Z",
-      "versionDescription": "Cowabunga v10.3.2 — MacDirtyCow toolbox. https://github.com/leminlimez/Cowabunga/releases/tag/v10.3.2",
+      "versionDescription": "Cowabunga upstream release v10.3.2; embedded app version 10.3.2. Requires iOS 14.0 or later.",
       "downloadURL": "https://github.com/leminlimez/Cowabunga/releases/download/v10.3.2/Cowabunga.ipa",
       "minOSVersion": "14.0",
       "versions": [
@@ -580,27 +721,40 @@
           "date": "2023-05-29T20:49:25Z",
           "size": 16288960,
           "downloadURL": "https://github.com/leminlimez/Cowabunga/releases/download/v10.3.2/Cowabunga.ipa",
-          "localizedDescription": "MacDirtyCow toolbox for iOS 14-16.1.2 — theming & system tweaks without jailbreak.",
+          "localizedDescription": "Cowabunga upstream release v10.3.2; embedded app version 10.3.2. Requires iOS 14.0 or later.",
           "minOSVersion": "14.0"
         }
-      ]
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": []
+      },
+      "screenshots": []
     },
     {
       "name": "Misaka",
-      "bundleIdentifier": "com.straighttamago.misaka",
+      "bundleIdentifier": "com.straight-tamago.misakaRS",
       "developerName": "straight-tamago",
       "subtitle": "iOS & tvOS customisation for KFD & MDC — successor to Cowabunga",
-      "localizedDescription": "Misaka is the modern successor to Cowabunga supporting both KFD (kfd) and MDC exploits for iOS & tvOS customisation: themes, tweaks, PiP, always-on-display and more. MIT, 2.7k stars. v8.2.4 (2024-01-20) is the latest stable sideloadable IPA — broader device support than Cowabunga.",
+      "localizedDescription": "Misaka is the modern successor to Cowabunga supporting both KFD and MDC exploits for iOS and tvOS customisation: themes, tweaks, PiP, always-on display and more. MIT. The latest sideloadable build is labelled 8.2.4 Beta; broader device support than Cowabunga.",
       "iconURL": "https://github.com/straight-tamago.png",
       "tintColor": "BF5AF2",
       "category": "utilities",
       "size": 30742697,
-      "version": "8.2.4",
+      "version": "8.2.4 Beta",
       "versionDate": "2024-01-20T04:49:47Z",
-      "versionDescription": "Misaka v8.2.4 — KFD & MDC customisation. https://github.com/straight-tamago/misaka/releases/tag/8.2.4",
+      "versionDescription": "Misaka upstream release 8.2.4; embedded app version 8.2.4 Beta. Requires iOS 15.0 or later.",
       "downloadURL": "https://github.com/straight-tamago/misaka/releases/download/8.2.4/misaka-v8.2.4.ipa",
       "minOSVersion": "15.0",
       "versions": [
+        {
+          "version": "8.2.4 Beta",
+          "date": "2024-01-20T04:49:47Z",
+          "size": 30742697,
+          "downloadURL": "https://github.com/straight-tamago/misaka/releases/download/8.2.4/misaka-v8.2.4.ipa",
+          "localizedDescription": "Misaka upstream release 8.2.4; embedded app version 8.2.4 Beta. Requires iOS 15.0 or later.",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "8.2.4",
           "date": "2024-01-20T04:49:47Z",
@@ -609,57 +763,82 @@
           "localizedDescription": "KFD & MDC customisation tool — themes, tweaks for iOS/tvOS.",
           "minOSVersion": "15.0"
         }
-      ]
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": []
+      },
+      "screenshots": []
     },
     {
       "name": "Yattee",
       "bundleIdentifier": "stream.yattee.app",
       "developerName": "yattee",
       "subtitle": "Privacy YouTube frontend for iOS/tvOS/macOS (AGPL)",
-      "localizedDescription": "Privacy-focused YouTube player for iOS with Invidious/Piped support. This is the 2.0.0 beta, not a stable release; it requires iOS 18 or later and may contain bugs.",
+      "localizedDescription": "Privacy-focused YouTube player for iOS with Invidious/Piped support. This is a 2.0.0 beta, not a stable release; it requires iOS 18 or later and may contain bugs.",
       "iconURL": "https://github.com/yattee.png",
       "tintColor": "FF375F",
       "category": "entertainment",
       "size": 39795855,
       "version": "2.0.0-beta.278",
-      "versionDate": "2026-10-31T19:49:09Z",
-      "versionDescription": "PRE-RELEASE Yattee 2.0.0 beta build 278 (2026-10-31). Requires iOS 18 or later. Release: https://github.com/yattee/yattee/releases/tag/2.0.0-beta.278",
+      "versionDate": "2026-10-31T19:49:13Z",
+      "versionDescription": "Yattee upstream release 2.0.0-beta.278; embedded app version 2.0.0-beta.278. Requires iOS 18.0 or later.",
       "downloadURL": "https://github.com/yattee/yattee/releases/download/2.0.0-beta.278/Yattee-2.0.0-iOS.ipa",
       "minOSVersion": "18.0",
       "versions": [
         {
           "version": "2.0.0-beta.278",
-          "date": "2026-10-31T19:49:09Z",
+          "date": "2026-10-31T19:49:13Z",
           "size": 39795855,
           "downloadURL": "https://github.com/yattee/yattee/releases/download/2.0.0-beta.278/Yattee-2.0.0-iOS.ipa",
-          "localizedDescription": "Privacy-focused YouTube player for iOS with Invidious/Piped support. This is the 2.0.0 beta, not a stable release; it requires iOS 18 or later and may contain bugs.",
+          "localizedDescription": "Yattee upstream release 2.0.0-beta.278; embedded app version 2.0.0-beta.278. Requires iOS 18.0 or later.",
           "minOSVersion": "18.0"
         }
-      ]
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": []
+      },
+      "screenshots": []
     },
     {
       "name": "YouProEXTRA / YTKACE",
       "bundleIdentifier": "com.google.ios.youtube",
       "developerName": "YouProEXTRA and YTKACE maintainers",
       "subtitle": "Modified YouTube builds; choose a compatible version",
-      "localizedDescription": "Unofficial modified YouTube builds using the stock com.google.ios.youtube bundle ID. The latest entry is YouProEXTRA / YouTubePlus 6.0-b2 on YouTube 21.43.5 (iOS 17+). Its upstream release explicitly labels it cracked and says no subscription is required. Earlier versions include YTKACE 1.1.4 for iOS 17+ and iOS 16. These builds replace rather than coexist with another app using this bundle ID. They are not affiliated with Google or YouTubePlus; review upstream release notes and local law before installing.",
+      "localizedDescription": "Unofficial modified YouTube builds using the stock com.google.ios.youtube bundle ID. The newest entry is YouProEXTRA / YouTubePlus (iOS 17+); earlier versions include YTKACE builds for iOS 17+ and iOS 16. The upstream YouProEXTRA release labels its build cracked and says no subscription is required. These builds replace rather than coexist with another app using this bundle ID. Not affiliated with Google or YouTubePlus; review upstream release notes and local law before installing.",
       "iconURL": "https://github.com/mrdrvt99.png",
       "tintColor": "FF0000",
       "category": "entertainment",
-      "size": 150260037,
-      "version": "21.43.5",
-      "versionDate": "2026-10-27T21:13:57Z",
-      "versionDescription": "YouProEXTRA / YouTubePlus 6.0-b2, YouTube base 21.43.5 (2026-10-27). Marked cracked by the upstream uploader; claims no subscription is required. Requires iOS 17+. Release: https://github.com/mrdrvt99/YouProEXTRA/releases/tag/ytl-ipa6",
-      "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa6/YouTubePlus_21.43.5_6.0b2.ipa",
+      "size": 154843952,
+      "version": "21.47.6",
+      "versionDate": "2026-12-02T20:50:50Z",
+      "versionDescription": "YouProEXTRA / YouTubePlus ytl-ipa7 on YouTube 21.47.6. Requires iOS 17.0 or later.",
+      "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa7/YouTubePlus_21.47.6_6.0.1.ipa",
       "minOSVersion": "17.0",
       "versions": [
         {
-          "version": "21.43.5",
-          "buildVersion": "21.43.5",
-          "date": "2026-10-27T21:13:57Z",
-          "size": 150260037,
-          "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa6/YouTubePlus_21.43.5_6.0b2.ipa",
-          "localizedDescription": "YouProEXTRA / YouTubePlus 6.0-b2 on YouTube 21.43.5. The upstream release labels this build cracked and says no subscription is required; this is an unofficial community build. Requires iOS 17 or later.",
+          "version": "21.47.6",
+          "date": "2026-12-02T20:50:50Z",
+          "size": 154843952,
+          "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa7/YouTubePlus_21.47.6_6.0.1.ipa",
+          "localizedDescription": "YouProEXTRA / YouTubePlus ytl-ipa7 on YouTube 21.47.6. Requires iOS 17.0 or later.",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "20.21.6",
+          "date": "2026-12-02T20:56:32Z",
+          "size": 124943168,
+          "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa5/YouTubePlus_20.21.6_6.0.1.ipa",
+          "localizedDescription": "YouProEXTRA / YouTubePlus ytl-ipa5 on YouTube 20.21.6. Requires iOS 15.0 or later.",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.2.0",
+          "date": "2026-12-02T17:35:52Z",
+          "size": 143520669,
+          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.2.0/YTKACE_1.2.0_YouTube_21.47.6.ipa",
+          "localizedDescription": "YTKACE v1.2.0 on YouTube 21.47.6. Requires iOS 17.0 or later.",
           "minOSVersion": "17.0"
         },
         {
@@ -689,20 +868,28 @@
     },
     {
       "name": "Paperback",
-      "bundleIdentifier": "com.paperback.ios",
+      "bundleIdentifier": "dev.faizandurrani.moe.paperback.app",
       "developerName": "Paperback-iOS",
       "subtitle": "Manga reader — extensions, tracking & downloads",
-      "localizedDescription": "Paperback is a modern, SwiftUI manga/comic reader for iOS with extension-based sources, library tracking, offline downloads and reader customisation. 775 stars, active 2025-05-20 release. The go-to open-source Tachiyomi-style app for iOS. v0.8.11-r2 is the latest sideloadable IPA.",
+      "localizedDescription": "Paperback is a modern SwiftUI manga/comic reader for iOS with extension-based sources, library tracking, offline downloads and reader customisation. The go-to open-source Tachiyomi-style app for iOS. Requires iOS 13 or later.",
       "iconURL": "https://github.com/Paperback-iOS.png",
       "tintColor": "FF9F0A",
       "category": "books",
       "size": 13597210,
-      "version": "0.8.11-r2",
+      "version": "0.8.11",
       "versionDate": "2025-05-20T13:56:35Z",
-      "versionDescription": "Paperback v0.8.11-r2. https://github.com/Paperback-iOS/app/releases/tag/v0.8.11-r2",
+      "versionDescription": "Paperback upstream release v0.8.11-r2; embedded app version 0.8.11. Requires iOS 13.0 or later.",
       "downloadURL": "https://github.com/Paperback-iOS/app/releases/download/v0.8.11-r2/Paperback.ipa",
-      "minOSVersion": "15.0",
+      "minOSVersion": "13.0",
       "versions": [
+        {
+          "version": "0.8.11",
+          "date": "2025-05-20T13:56:35Z",
+          "size": 13597210,
+          "downloadURL": "https://github.com/Paperback-iOS/app/releases/download/v0.8.11-r2/Paperback.ipa",
+          "localizedDescription": "Paperback upstream release v0.8.11-r2; embedded app version 0.8.11. Requires iOS 13.0 or later.",
+          "minOSVersion": "13.0"
+        },
         {
           "version": "0.8.11-r2",
           "date": "2025-05-20T13:56:35Z",
@@ -711,24 +898,37 @@
           "localizedDescription": "Manga reader with extensions — track, download and read offline.",
           "minOSVersion": "15.0"
         }
-      ]
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": []
+      },
+      "screenshots": []
     },
     {
       "name": "DebToIPA",
       "bundleIdentifier": "net.sourceloc.DebToIPA",
       "developerName": "sourcelocation",
       "subtitle": "Convert .deb tweaks to .ipa on-device (SwiftUI)",
-      "localizedDescription": "DebToIPA converts jailbreak .deb packages into sideloadable .ipa files directly on iOS — locally, no PC. GPL-3.0, SwiftUI, essential companion for BHTwitter/Apollo and any deb-based tweak. v1.1.1 is the latest Release IPA.",
+      "localizedDescription": "DebToIPA converts jailbreak .deb packages into sideloadable .ipa files directly on iOS — locally, no PC. GPL-3.0, SwiftUI. An essential companion for deb-based tweaks. Requires iOS 15 or later for the current build.",
       "iconURL": "https://github.com/sourcelocation.png",
       "tintColor": "0A84FF",
       "category": "developer",
       "size": 1238055,
-      "version": "1.1.1",
+      "version": "1.0.2",
       "versionDate": "2022-10-18T21:37:30Z",
-      "versionDescription": "DebToIPA v1.1.1 — convert .deb to .ipa on device. https://github.com/sourcelocation/DebToIPA/releases/tag/1.1.1",
+      "versionDescription": "DebToIPA upstream release 1.1.1; embedded app version 1.0.2. Requires iOS 15.0 or later.",
       "downloadURL": "https://github.com/sourcelocation/DebToIPA/releases/download/1.1.1/DebToIPA-1.1.1.ipa",
-      "minOSVersion": "13.0",
+      "minOSVersion": "15.0",
       "versions": [
+        {
+          "version": "1.0.2",
+          "date": "2022-10-18T21:37:30Z",
+          "size": 1238055,
+          "downloadURL": "https://github.com/sourcelocation/DebToIPA/releases/download/1.1.1/DebToIPA-1.1.1.ipa",
+          "localizedDescription": "DebToIPA upstream release 1.1.1; embedded app version 1.0.2. Requires iOS 15.0 or later.",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "1.1.1",
           "date": "2022-10-18T21:37:30Z",
@@ -737,24 +937,37 @@
           "localizedDescription": "Convert .deb to .ipa on-device — tweak installer helper.",
           "minOSVersion": "13.0"
         }
-      ]
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": []
+      },
+      "screenshots": []
     },
     {
       "name": "ModMyIPA",
       "bundleIdentifier": "com.powen.ModMyIPA",
       "developerName": "powenn",
       "subtitle": "Duplicate any IPA — install multiple copies side-by-side",
-      "localizedDescription": "ModMyIPA lets you modify an IPA's bundle ID so you can install multiple copies of the same app side-by-side (handy for dual accounts, testing tweaked variants). Swift-based, 539 stars. v1.0.2 latest Release IPA.",
+      "localizedDescription": "ModMyIPA lets you modify an IPA's bundle ID so you can install multiple copies of the same app side-by-side (handy for dual accounts and testing tweaked variants). Swift-based. Requires iOS 14 or later.",
       "iconURL": "https://github.com/powenn.png",
       "tintColor": "64D2FF",
       "category": "utilities",
       "size": 2447058,
-      "version": "1.0.2",
+      "version": "1.0",
       "versionDate": "2022-10-26T07:34:08Z",
-      "versionDescription": "ModMyIPA v1.0.2 — duplicate IPAs with new bundle IDs. https://github.com/powenn/ModMyIPA/releases/tag/1.0.2",
+      "versionDescription": "ModMyIPA upstream release 1.0.2; embedded app version 1.0. Requires iOS 14.0 or later.",
       "downloadURL": "https://github.com/powenn/ModMyIPA/releases/download/1.0.2/ModMyIPA-1.0.2.ipa",
-      "minOSVersion": "13.0",
+      "minOSVersion": "14.0",
       "versions": [
+        {
+          "version": "1.0",
+          "date": "2022-10-26T07:34:08Z",
+          "size": 2447058,
+          "downloadURL": "https://github.com/powenn/ModMyIPA/releases/download/1.0.2/ModMyIPA-1.0.2.ipa",
+          "localizedDescription": "ModMyIPA upstream release 1.0.2; embedded app version 1.0. Requires iOS 14.0 or later.",
+          "minOSVersion": "14.0"
+        },
         {
           "version": "1.0.2",
           "date": "2022-10-26T07:34:08Z",
@@ -763,24 +976,37 @@
           "localizedDescription": "Modify IPA bundle ID to install duplicates of any app.",
           "minOSVersion": "13.0"
         }
-      ]
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": []
+      },
+      "screenshots": []
     },
     {
       "name": "Azula",
-      "bundleIdentifier": "com.paisseon.Azula",
+      "bundleIdentifier": "Lilliana.AzulaApp",
       "developerName": "Paisseon",
       "subtitle": "Inject dylibs into IPAs on-device (SwiftUI + ElleKit)",
-      "localizedDescription": "Azula injects dynamic libraries (dylibs) into any IPA directly on iOS 14-16 / macOS 11-13 — the on-device alternative to Azule/Insert_dylib. AGPL-3.0, SwiftUI, handy for patching BHTwitter, Apollo, etc. v1.0.1 latest Release IPA (also has macOS dmg).",
+      "localizedDescription": "Azula injects dynamic libraries (dylibs) into any IPA directly on iOS 14-16 and macOS 11-13 — the on-device alternative to Azule/Insert_dylib. AGPL-3.0, SwiftUI. Useful for patching modified clients. Requires iOS 14 or later.",
       "iconURL": "https://github.com/Paisseon.png",
       "tintColor": "5E5CE6",
       "category": "developer",
       "size": 1532047,
-      "version": "1.0.1",
+      "version": "1.0",
       "versionDate": "2023-03-16T20:43:47Z",
-      "versionDescription": "Azula v1.0.1 — inject dylibs into IPAs on device. https://github.com/Paisseon/Azula/releases/tag/v1.0.1",
+      "versionDescription": "Azula upstream release v1.0.1; embedded app version 1.0. Requires iOS 14.0 or later.",
       "downloadURL": "https://github.com/Paisseon/Azula/releases/download/v1.0.1/Azula.ipa",
       "minOSVersion": "14.0",
       "versions": [
+        {
+          "version": "1.0",
+          "date": "2023-03-16T20:43:47Z",
+          "size": 1532047,
+          "downloadURL": "https://github.com/Paisseon/Azula/releases/download/v1.0.1/Azula.ipa",
+          "localizedDescription": "Azula upstream release v1.0.1; embedded app version 1.0. Requires iOS 14.0 or later.",
+          "minOSVersion": "14.0"
+        },
         {
           "version": "1.0.1",
           "date": "2023-03-16T20:43:47Z",
@@ -789,21 +1015,26 @@
           "localizedDescription": "Inject dylibs into IPAs on-device — tweak patcher.",
           "minOSVersion": "14.0"
         }
-      ]
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": []
+      },
+      "screenshots": []
     },
     {
       "name": "AppDB",
       "bundleIdentifier": "it.ned.appdb-ios",
       "developerName": "n3d1117",
       "subtitle": "Full client for appdb.to — sideloaded apps database",
-      "localizedDescription": "AppDB is the fully-featured iOS client for appdb.to — browse, search, crack and install thousands of sideloaded IPAs with custom store management. Swift 5, MIT, 351 stars. v1.1.6 is the latest Release IPA (stev3fvcks build). Your portal to the wider sideloading ecosystem.",
+      "localizedDescription": "AppDB is the fully-featured iOS client for appdb.to — browse, search and install sideloaded IPAs with custom store management. Swift 5, MIT. Review the content and source you choose. Requires iOS 12 or later.",
       "iconURL": "https://github.com/n3d1117.png",
       "tintColor": "FF3B30",
       "category": "utilities",
       "size": 23229778,
       "version": "1.1.6",
       "versionDate": "2023-08-24T09:47:30Z",
-      "versionDescription": "AppDB v1.1.6 — full appdb.to client. https://github.com/n3d1117/appdb/releases/tag/v1.1.6",
+      "versionDescription": "AppDB upstream release v1.1.6; embedded app version 1.1.6. Requires iOS 12.0 or later.",
       "downloadURL": "https://github.com/n3d1117/appdb/releases/download/v1.1.6/appdb-v1.1.6-stev3fvcks.ipa",
       "minOSVersion": "12.0",
       "versions": [
@@ -812,27 +1043,40 @@
           "date": "2023-08-24T09:47:30Z",
           "size": 23229778,
           "downloadURL": "https://github.com/n3d1117/appdb/releases/download/v1.1.6/appdb-v1.1.6-stev3fvcks.ipa",
-          "localizedDescription": "Full-featured appdb.to client — browse and install cracked IPAs.",
+          "localizedDescription": "AppDB upstream release v1.1.6; embedded app version 1.1.6. Requires iOS 12.0 or later.",
           "minOSVersion": "12.0"
         }
-      ]
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": []
+      },
+      "screenshots": []
     },
     {
       "name": "Mirarr",
       "bundleIdentifier": "com.example.Mirarr",
       "developerName": "Mirarr App",
       "subtitle": "FOSS movie & TV app — watch movies and TV shows",
-      "localizedDescription": "Open-source cross-platform movie and TV app. Mirarr 3.3.3 is the official unsigned GitHub Release IPA and can be signed by SideStore. Use only with media sources you are authorized to access.",
+      "localizedDescription": "Open-source cross-platform movie and TV app. The official unsigned GitHub Release IPA can be signed by SideStore. Use only with media sources you are authorized to access. Requires iOS 13 or later.",
       "iconURL": "https://github.com/mirarr-app.png",
       "tintColor": "E50914",
       "category": "entertainment",
-      "size": 11800313,
-      "version": "3.3.3",
-      "versionDate": "2026-09-11T08:30:12Z",
-      "versionDescription": "Mirarr 3.3.3 (2026-09-11). Fixes profile/discover text readability and Omarchy theme paths. Release: https://github.com/mirarr-app/mirarr/releases/tag/3.3.3",
-      "downloadURL": "https://github.com/mirarr-app/mirarr/releases/download/3.3.3/mirarr.ipa",
+      "size": 11733270,
+      "version": "3.3.5",
+      "versionDate": "2026-12-02T06:49:37Z",
+      "versionDescription": "Mirarr upstream release 3.3.5; embedded app version 3.3.5. Requires iOS 13.0 or later.",
+      "downloadURL": "https://github.com/mirarr-app/mirarr/releases/download/3.3.5/mirarr.ipa",
       "minOSVersion": "13.0",
       "versions": [
+        {
+          "version": "3.3.5",
+          "date": "2026-12-02T06:49:37Z",
+          "size": 11733270,
+          "downloadURL": "https://github.com/mirarr-app/mirarr/releases/download/3.3.5/mirarr.ipa",
+          "localizedDescription": "Mirarr upstream release 3.3.5; embedded app version 3.3.5. Requires iOS 13.0 or later.",
+          "minOSVersion": "13.0"
+        },
         {
           "version": "3.3.3",
           "date": "2026-09-11T08:30:12Z",
@@ -841,7 +1085,12 @@
           "localizedDescription": "Open-source cross-platform movie and TV app. Mirarr 3.3.3 is the official unsigned GitHub Release IPA and can be signed by SideStore. Use only with media sources you are authorized to access.",
           "minOSVersion": "13.0"
         }
-      ]
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": []
+      },
+      "screenshots": []
     },
     {
       "name": "AerioTV",
@@ -852,13 +1101,21 @@
       "iconURL": "https://github.com/jonzey231.png",
       "tintColor": "007AFF",
       "category": "entertainment",
-      "size": 22052718,
-      "version": "1.8.44",
-      "versionDate": "2026-10-16T19:29:33Z",
-      "versionDescription": "AerioTV 1.8.44 (2026-10-16). Official iOS IPA. Release: https://github.com/jonzey231/AerioTV/releases/tag/v1.8.44",
-      "downloadURL": "https://github.com/jonzey231/AerioTV/releases/download/v1.8.44/Aerio_iOS_1.8.44.ipa",
+      "size": 24910598,
+      "version": "1.8.45",
+      "versionDate": "2026-11-16T15:34:03Z",
+      "versionDescription": "AerioTV upstream release v1.8.45; embedded app version 1.8.45. Requires iOS 18.0 or later.",
+      "downloadURL": "https://github.com/jonzey231/AerioTV/releases/download/v1.8.45/Aerio_iOS_1.8.45.ipa",
       "minOSVersion": "18.0",
       "versions": [
+        {
+          "version": "1.8.45",
+          "date": "2026-11-16T15:34:03Z",
+          "size": 24910598,
+          "downloadURL": "https://github.com/jonzey231/AerioTV/releases/download/v1.8.45/Aerio_iOS_1.8.45.ipa",
+          "localizedDescription": "AerioTV upstream release v1.8.45; embedded app version 1.8.45. Requires iOS 18.0 or later.",
+          "minOSVersion": "18.0"
+        },
         {
           "version": "1.8.44",
           "date": "2026-10-16T19:29:33Z",
@@ -888,13 +1145,21 @@
         "privacy": []
       },
       "screenshots": [],
-      "version": "31.9",
-      "versionDate": "2026-11-13T01:07:57Z",
-      "versionDescription": "TwitchAdBlock fork v31.9-0.1.19; bundled Twitch 31.9. No-plugins IPA. Filtering uses a proxy; review the upstream project and privacy implications before installing. Requires iOS 16.4 or later.",
-      "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v31.9-0.1.19/tv.twitch-31.9-TwitchAdBlock-0.1.19-noplugins.ipa",
-      "size": 184560365,
+      "version": "32.3",
+      "versionDate": "2026-12-03T17:04:08Z",
+      "versionDescription": "TwitchAdBlock fork v32.3-0.1.30; bundled Twitch 32.3. No-plugins IPA. Requires iOS 16.4 or later.",
+      "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.3-0.1.30/tv.twitch-32.3-TwitchAdBlock-0.1.30-no-plugins.ipa",
+      "size": 187014852,
       "minOSVersion": "16.4",
       "versions": [
+        {
+          "version": "32.3",
+          "date": "2026-12-03T17:04:08Z",
+          "size": 187014852,
+          "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.3-0.1.30/tv.twitch-32.3-TwitchAdBlock-0.1.30-no-plugins.ipa",
+          "localizedDescription": "TwitchAdBlock fork v32.3-0.1.30; bundled Twitch 32.3. No-plugins IPA. Requires iOS 16.4 or later.",
+          "minOSVersion": "16.4"
+        },
         {
           "version": "31.9",
           "date": "2026-11-13T01:07:57Z",
@@ -918,7 +1183,7 @@
       "bundleIdentifier": "com.hammerandchisel.discord",
       "developerName": "Unbound and KettuTweak contributors",
       "subtitle": "Choose a community-modified Discord build",
-      "localizedDescription": "Unofficial Discord client modifications sharing Discord's bundle identifier, so only one can be installed under this ID at a time. The newest listed build is Unbound and includes multiple app extensions that can consume signing App IDs. KettuTweak is an older Discord 305.1 build and may no longer be compatible with Discord's current service. These projects are not affiliated with Discord; plugins and modified clients carry compatibility, trust, and account-policy risks. Back up important app data before replacing an existing Discord installation.",
+      "localizedDescription": "Unofficial Discord client modifications sharing Discord's bundle identifier, so only one can be installed under this ID at a time. The newest listed build is Unbound and includes multiple app extensions that can consume signing App IDs. KettuTweak is an older Discord build and may no longer be compatible with Discord's current service. These projects are not affiliated with Discord; plugins and modified clients carry compatibility, trust and account-policy risks. Back up important app data before replacing an existing Discord installation.",
       "iconURL": "https://github.com/marioparaschiv.png",
       "tintColor": "5865F2",
       "category": "social",
@@ -1061,43 +1326,19 @@
         "privacy": []
       },
       "screenshots": [],
-      "version": "3.3.2",
-      "versionDate": "2026-12-03T16:10:29Z",
-      "versionDescription": "Automatically tracked IPA from InukaAsith/TwinDesk, upstream release v3.3.2 (embedded app version 3.3.2). Requires iOS 16.0 or later.",
-      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.2/TwinDesk.ipa",
-      "size": 4315771,
+      "version": "3.3.3",
+      "versionDate": "2026-12-04T01:47:23Z",
+      "versionDescription": "Automatically tracked IPA from InukaAsith/TwinDesk, upstream release v3.3.3 (embedded app version 3.3.3). Requires iOS 16.0 or later.",
+      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.3/TwinDesk.ipa",
+      "size": 4315769,
       "minOSVersion": "16.0",
       "versions": [
         {
-          "version": "3.3.2",
-          "date": "2026-12-03T16:10:29Z",
-          "size": 4315771,
-          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.2/TwinDesk.ipa",
-          "localizedDescription": "Automatically tracked IPA from InukaAsith/TwinDesk, upstream release v3.3.2 (embedded app version 3.3.2). Requires iOS 16.0 or later.",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.3.1",
-          "date": "2026-12-03T01:37:06Z",
-          "size": 4283611,
-          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.1/TwinDesk.ipa",
-          "localizedDescription": "Automatically tracked IPA from InukaAsith/TwinDesk, upstream release v3.3.1 (embedded app version 3.3.1). Requires iOS 16.0 or later.",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.3.0",
-          "date": "2026-12-02T15:37:31Z",
-          "size": 4283609,
-          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.0/TwinDesk.ipa",
-          "localizedDescription": "Automatically tracked IPA from InukaAsith/TwinDesk, upstream release v3.3.0 (embedded app version 3.3.0). Requires iOS 16.0 or later.",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.2.1",
-          "date": "2026-11-15T04:43:39Z",
-          "size": 3706522,
-          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.2.1/TwinDesk.ipa",
-          "localizedDescription": "Automatically tracked IPA from InukaAsith/TwinDesk, upstream release v3.2.1 (embedded app version 3.2.1). Requires iOS 16.0 or later. Automatically discovered; review upstream before installing.",
+          "version": "3.3.3",
+          "date": "2026-12-04T01:47:23Z",
+          "size": 4315769,
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.3/TwinDesk.ipa",
+          "localizedDescription": "Automatically tracked IPA from InukaAsith/TwinDesk, upstream release v3.3.3 (embedded app version 3.3.3). Requires iOS 16.0 or later.",
           "minOSVersion": "16.0"
         }
       ]
@@ -1225,9 +1466,327 @@
           "minOSVersion": "15.5"
         }
       ]
+    },
+    {
+      "name": "AltStore Classic",
+      "bundleIdentifier": "com.rileytestut.AltStore",
+      "developerName": "Riley Testut / AltStore",
+      "subtitle": "Official AltStore Classic — sideload apps from your iPhone",
+      "localizedDescription": "The official AltStore Classic notarized IPA from the AltStore project. AltStore installs IPAs using a free or paid Apple developer account; some features require AltServer on a computer. This is the upstream GitHub release, not a repack. Requires iOS 17.4 or later.",
+      "iconURL": "https://github.com/altstoreio.png",
+      "tintColor": "0A84FF",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": []
+      },
+      "screenshots": [],
+      "version": "2.3.1",
+      "versionDate": "2026-09-30T22:08:53Z",
+      "versionDescription": "AltStore Classic upstream release v2.3; embedded app version 2.3.1. Requires iOS 17.4 or later.",
+      "downloadURL": "https://github.com/altstoreio/AltStore/releases/download/v2.3/AltStore_Classic_Notarized_2_3.ipa",
+      "size": 40616419,
+      "minOSVersion": "17.4",
+      "versions": [
+        {
+          "version": "2.3.1",
+          "date": "2026-09-30T22:08:53Z",
+          "size": 40616419,
+          "downloadURL": "https://github.com/altstoreio/AltStore/releases/download/v2.3/AltStore_Classic_Notarized_2_3.ipa",
+          "localizedDescription": "AltStore Classic upstream release v2.3; embedded app version 2.3.1. Requires iOS 17.4 or later.",
+          "minOSVersion": "17.4"
+        }
+      ]
+    },
+    {
+      "name": "SideInstaller",
+      "bundleIdentifier": "com.frizzlem.sideinstaller",
+      "developerName": "FrizzleM",
+      "subtitle": "Install SideStore on iOS 27, fully on-device",
+      "localizedDescription": "SideInstaller sets up SideStore on iOS 27 without a computer, entirely on-device. Requires iOS 17.4 or later for the current build. Review the upstream instructions before use; this is an unsigned community IPA from the official GitHub release.",
+      "iconURL": "https://github.com/FrizzleM.png",
+      "tintColor": "00C7BE",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": []
+      },
+      "screenshots": [],
+      "version": "2.4.0",
+      "versionDate": "2026-11-30T22:11:26Z",
+      "versionDescription": "SideInstaller upstream release v2.4.0; embedded app version 2.4.0. Requires iOS 17.4 or later.",
+      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.4.0/SideInstaller.ipa",
+      "size": 11989802,
+      "minOSVersion": "17.4",
+      "versions": [
+        {
+          "version": "2.4.0",
+          "date": "2026-11-30T22:11:26Z",
+          "size": 11989802,
+          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.4.0/SideInstaller.ipa",
+          "localizedDescription": "SideInstaller upstream release v2.4.0; embedded app version 2.4.0. Requires iOS 17.4 or later.",
+          "minOSVersion": "17.4"
+        }
+      ]
+    },
+    {
+      "name": "Henge",
+      "bundleIdentifier": "com.henge.app",
+      "developerName": "Leviidev",
+      "subtitle": "Run macOS on iOS and iPadOS",
+      "localizedDescription": "Henge is an experimental macOS virtualization environment for iOS and iPadOS. It requires iOS 17 or later, a supported device and significant free storage; performance and compatibility vary by device. GPL-2.0. Direct upstream GitHub release; no repack.",
+      "iconURL": "https://github.com/Leviidev.png",
+      "tintColor": "8E8E93",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": []
+      },
+      "screenshots": [],
+      "version": "0.3.0",
+      "versionDate": "2026-11-10T23:53:38Z",
+      "versionDescription": "Henge upstream release 0.3; embedded app version 0.3.0. Requires iOS 17.0 or later.",
+      "downloadURL": "https://github.com/Leviidev/Henge/releases/download/0.3/Henge.ipa",
+      "size": 9036911,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "0.3.0",
+          "date": "2026-11-10T23:53:38Z",
+          "size": 9036911,
+          "downloadURL": "https://github.com/Leviidev/Henge/releases/download/0.3/Henge.ipa",
+          "localizedDescription": "Henge upstream release 0.3; embedded app version 0.3.0. Requires iOS 17.0 or later.",
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "Breeze",
+      "bundleIdentifier": "com.zephyr.breeze",
+      "developerName": "Breeze Project",
+      "subtitle": "Flutter manga and comic reader with plugin sources",
+      "localizedDescription": "Breeze is a Flutter-based manga and comic reader with plugin-provided sources, library management, reading history and downloads. Requires iOS 15 or later. Add only sources you are authorized to use. MPL-2.0. Direct upstream GitHub release; no repack.",
+      "iconURL": "https://github.com/breeze-project-org.png",
+      "tintColor": "FF9F0A",
+      "category": "books",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": []
+      },
+      "screenshots": [],
+      "version": "3.1.2",
+      "versionDate": "2026-12-01T15:26:28Z",
+      "versionDescription": "Breeze upstream release v3.1.2; embedded app version 3.1.2. Requires iOS 15.0 or later.",
+      "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.2/Breeze-iOS-v3.1.2.ipa",
+      "size": 27840901,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "3.1.2",
+          "date": "2026-12-01T15:26:28Z",
+          "size": 27840901,
+          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.2/Breeze-iOS-v3.1.2.ipa",
+          "localizedDescription": "Breeze upstream release v3.1.2; embedded app version 3.1.2. Requires iOS 15.0 or later.",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Reynard Browser",
+      "bundleIdentifier": "com.minh-ton.Reynard",
+      "developerName": "minh-ton",
+      "subtitle": "Gecko-based browser for iOS 13+",
+      "localizedDescription": "Reynard is a Gecko-based browser for iOS with desktop-class rendering and extension support. Requires iOS 13 or later. The upstream release also includes a jailbroken variant; this catalog links the non-jailbroken Reynard.ipa. GPL-3.0. Direct upstream GitHub release; no repack.",
+      "iconURL": "https://github.com/minh-ton.png",
+      "tintColor": "30D158",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": []
+      },
+      "screenshots": [],
+      "version": "0.23.3",
+      "versionDate": "2026-11-29T13:40:49Z",
+      "versionDescription": "Reynard Browser upstream release 0.23.3; embedded app version 0.23.3. Requires iOS 13.0 or later.",
+      "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.23.3/Reynard.ipa",
+      "size": 115468532,
+      "minOSVersion": "13.0",
+      "versions": [
+        {
+          "version": "0.23.3",
+          "date": "2026-11-29T13:40:49Z",
+          "size": 115468532,
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.23.3/Reynard.ipa",
+          "localizedDescription": "Reynard Browser upstream release 0.23.3; embedded app version 0.23.3. Requires iOS 13.0 or later.",
+          "minOSVersion": "13.0"
+        }
+      ]
+    },
+    {
+      "name": "Code App",
+      "bundleIdentifier": "thebaselab.VS-Code",
+      "developerName": "thebaselab",
+      "subtitle": "VS Code-style editor, terminal and runtimes for iPad/iPhone",
+      "localizedDescription": "Code App is a full code editor for iOS and iPadOS with syntax highlighting, local files, Git, a terminal and language runtimes in a VS Code-like interface. Requires iOS 16 or later; the IPA is about 369 MB. MIT. Direct upstream GitHub release; no repack.",
+      "iconURL": "https://github.com/thebaselab.png",
+      "tintColor": "007ACC",
+      "category": "developer",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": []
+      },
+      "screenshots": [],
+      "version": "1.12.4",
+      "versionDate": "2026-11-23T10:08:11Z",
+      "versionDescription": "Code App upstream release 1.12.4; embedded app version 1.12.4. Requires iOS 16.0 or later.",
+      "downloadURL": "https://github.com/thebaselab/codeapp/releases/download/1.12.4/Code.ipa",
+      "size": 386723038,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "1.12.4",
+          "date": "2026-11-23T10:08:11Z",
+          "size": 386723038,
+          "downloadURL": "https://github.com/thebaselab/codeapp/releases/download/1.12.4/Code.ipa",
+          "localizedDescription": "Code App upstream release 1.12.4; embedded app version 1.12.4. Requires iOS 16.0 or later.",
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "Dolphin (Beta)",
+      "bundleIdentifier": "me.oatmealdome.DolphiniOS-njb-patreon-beta",
+      "developerName": "OatmealDome",
+      "subtitle": "GameCube and Wii emulator — non-jailbroken Patreon beta",
+      "localizedDescription": "PRE-RELEASE Dolphin for iOS, the GameCube and Wii emulator. This is the upstream non-jailbroken Patreon beta build, which may require JIT for good performance and is not a stable release. Requires iOS 14 or later. Direct upstream GitHub release; no repack.",
+      "iconURL": "https://github.com/OatmealDome.png",
+      "tintColor": "FFA500",
+      "category": "games",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": []
+      },
+      "screenshots": [],
+      "version": "5.0.0b6",
+      "versionDate": "2026-06-20T07:09:18Z",
+      "versionDescription": "Dolphin (Beta) upstream release v5.0.0b6; embedded app version 5.0.0b6. Requires iOS 14.0 or later.",
+      "downloadURL": "https://github.com/OatmealDome/dolphin-ios/releases/download/v5.0.0b6/Non-Jailbroken.ipa",
+      "size": 17963367,
+      "minOSVersion": "14.0",
+      "versions": [
+        {
+          "version": "5.0.0b6",
+          "date": "2026-06-20T07:09:18Z",
+          "size": 17963367,
+          "downloadURL": "https://github.com/OatmealDome/dolphin-ios/releases/download/v5.0.0b6/Non-Jailbroken.ipa",
+          "localizedDescription": "Dolphin (Beta) upstream release v5.0.0b6; embedded app version 5.0.0b6. Requires iOS 14.0 or later.",
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "BHInstagram",
+      "bundleIdentifier": "com.burbn.instagram",
+      "developerName": "BandarHL",
+      "subtitle": "Modified Instagram with ad blocking and media downloads (tweaked)",
+      "localizedDescription": "Unofficial modified Instagram client built on a recent Instagram base. It adds ad blocking, media downloads and interface tweaks. It uses Instagram's bundle ID, so it replaces the App Store app and cannot coexist with another Instagram copy. Not affiliated with Instagram or Meta; modified clients carry account and service risks. Direct upstream GitHub release; no repack. Requires iOS 15.1 or later.",
+      "iconURL": "https://github.com/BandarHL.png",
+      "tintColor": "E1306C",
+      "category": "social",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": []
+      },
+      "screenshots": [],
+      "version": "1.2",
+      "versionDate": "2025-05-14T03:04:51Z",
+      "versionDescription": "BHInstagram upstream release 1.2; embedded app version 1.2. Requires iOS 15.1 or later.",
+      "downloadURL": "https://github.com/BandarHL/BHInstagram/releases/download/1.2/bhinsta_sideloaded.ipa",
+      "size": 228416558,
+      "minOSVersion": "15.1",
+      "versions": [
+        {
+          "version": "1.2",
+          "date": "2025-05-14T03:04:51Z",
+          "size": 228416558,
+          "downloadURL": "https://github.com/BandarHL/BHInstagram/releases/download/1.2/bhinsta_sideloaded.ipa",
+          "localizedDescription": "BHInstagram upstream release 1.2; embedded app version 1.2. Requires iOS 15.1 or later.",
+          "minOSVersion": "15.1"
+        }
+      ]
     }
   ],
   "news": [
+    {
+      "title": "Catalog expanded to 47 apps — now fully auto-updated",
+      "identifier": "catalog-2026-12-04-auto-update-all",
+      "caption": "Every listing is now tracked by the scheduled GitHub Action, including Delta, Provenance, UTM, PPSSPP, AltStore Classic, Code App, Dolphin, Henge, Breeze, Reynard, SideInstaller and BHInstagram. New in this update: 8 apps plus a BHTwitter + NeoFreeBird variant listing. All packages remain first-party GitHub Release assets.",
+      "date": "2026-12-04T00:00:00Z",
+      "tintColor": "0A84FF",
+      "imageURL": "https://github.com/KB01111.png",
+      "notify": true,
+      "url": "https://github.com/KB01111/Sideload-Sources"
+    },
+    {
+      "title": "Upstream update: Delta 1.6",
+      "identifier": "auto-RileyTestut-Delta-178880081",
+      "caption": "Detected official release v1.6 from RileyTestut/Delta. The IPA reports app version 1.6 and requires iOS 14.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
+      "date": "2024-07-11T01:08:23Z",
+      "tintColor": "5CA9E6",
+      "imageURL": "https://github.com/RileyTestut.png",
+      "notify": true,
+      "url": "https://github.com/RileyTestut/Delta/releases/tag/v1.6"
+    },
+    {
+      "title": "Upstream update: Feather 2.9.0",
+      "identifier": "auto-claration-feather-466792685",
+      "caption": "Detected official release v2.9.0 from claration/feather. The IPA reports app version 2.9.0 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
+      "date": "2026-07-05T02:11:53Z",
+      "tintColor": "848EF9",
+      "imageURL": "https://github.com/khcrysalis.png",
+      "notify": true,
+      "url": "https://github.com/claration/feather/releases/tag/v2.9.0"
+    },
+    {
+      "title": "Upstream update: YouProEXTRA 21.47.6",
+      "identifier": "auto-mrdrvt99-YouProEXTRA-823620343",
+      "caption": "Detected official release ytl-ipa7 from mrdrvt99/YouProEXTRA. The IPA reports app version 21.47.6 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-02T20:50:50Z",
+      "tintColor": "FF0000",
+      "imageURL": "https://github.com/mrdrvt99.png",
+      "notify": true,
+      "url": "https://github.com/mrdrvt99/YouProEXTRA/releases/tag/ytl-ipa7"
+    },
+    {
+      "title": "Upstream update: UTM SE 5.0.9",
+      "identifier": "auto-utmapp-UTM-762893604",
+      "caption": "Detected official release v5.0.9-2 from utmapp/UTM. The IPA reports app version 5.0.9 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
+      "date": "2026-11-18T10:11:45Z",
+      "tintColor": "FF9500",
+      "imageURL": "https://github.com/utmapp.png",
+      "notify": true,
+      "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.9-2"
+    },
+    {
+      "title": "Upstream update: TwitchMods 32.3",
+      "identifier": "auto-gunnerkidBT-TwitchAdBlock-828159280",
+      "caption": "Detected official release v32.3-0.1.30 from gunnerkidBT/TwitchAdBlock. The IPA reports app version 32.3 and requires iOS 16.4. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-03T17:04:08Z",
+      "tintColor": "9146FF",
+      "imageURL": "https://github.com/gunnerkidBT.png",
+      "notify": true,
+      "url": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/tag/v32.3-0.1.30"
+    },
+    {
+      "title": "Upstream update: TwinDesk 3.3.3",
+      "identifier": "auto-InukaAsith-TwinDesk-829810274",
+      "caption": "Detected official release v3.3.3 from InukaAsith/TwinDesk. The IPA reports app version 3.3.3 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-04T01:47:23Z",
+      "tintColor": "4455AA",
+      "imageURL": "https://github.com/InukaAsith.png",
+      "notify": true,
+      "url": "https://github.com/InukaAsith/TwinDesk/releases/tag/v3.3.3"
+    },
     {
       "title": "New automatically discovered app: GuoApp",
       "identifier": "discovery-xanerix-guoapp",
@@ -1457,76 +2016,7 @@
       "imageURL": "https://github.com/marioparaschiv.png",
       "notify": true,
       "url": "https://github.com/marioparaschiv/unbound/releases/tag/loader-latest"
-    },
-    {
-      "title": "Upstream update: Unbound 353.0_1.8.1",
-      "identifier": "auto-marioparaschiv-unbound-757351180",
-      "caption": "Detected official release loader-latest from marioparaschiv/unbound. The IPA reports app version 353.0_1.8.1 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-11-17T02:47:09Z",
-      "tintColor": "5865F2",
-      "imageURL": "https://github.com/marioparaschiv.png",
-      "notify": true,
-      "url": "https://github.com/marioparaschiv/unbound/releases/tag/loader-latest"
-    },
-    {
-      "title": "Upstream update: Unbound 353.0_1.8.0",
-      "identifier": "auto-marioparaschiv-unbound-755723967",
-      "caption": "Detected official release loader-latest from marioparaschiv/unbound. The IPA reports app version 353.0_1.8.0 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-11-16T17:17:52Z",
-      "tintColor": "5865F2",
-      "imageURL": "https://github.com/marioparaschiv.png",
-      "notify": true,
-      "url": "https://github.com/marioparaschiv/unbound/releases/tag/loader-latest"
-    },
-    {
-      "title": "Upstream update: Unbound 353.0_1.7.1",
-      "identifier": "auto-marioparaschiv-unbound-751119439",
-      "caption": "Detected official release loader-latest from marioparaschiv/unbound. The IPA reports app version 353.0_1.7.1 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-11-15T13:38:12Z",
-      "tintColor": "5865F2",
-      "imageURL": "https://github.com/marioparaschiv.png",
-      "notify": true,
-      "url": "https://github.com/marioparaschiv/unbound/releases/tag/loader-latest"
-    },
-    {
-      "title": "Upstream update: Unbound 353.0_1.6.1",
-      "identifier": "auto-marioparaschiv-unbound-749324796",
-      "caption": "Detected official release loader-latest from marioparaschiv/unbound. The IPA reports app version 353.0_1.6.1 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-11-15T00:56:14Z",
-      "tintColor": "5865F2",
-      "imageURL": "https://github.com/marioparaschiv.png",
-      "notify": true,
-      "url": "https://github.com/marioparaschiv/unbound/releases/tag/loader-latest"
-    },
-    {
-      "title": "Upstream update: Unbound 353.0_1.6.0",
-      "identifier": "auto-marioparaschiv-unbound-749288113",
-      "caption": "Detected official release loader-latest from marioparaschiv/unbound. The IPA reports app version 353.0_1.6.0 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-11-15T00:40:13Z",
-      "tintColor": "5865F2",
-      "imageURL": "https://github.com/marioparaschiv.png",
-      "notify": true,
-      "url": "https://github.com/marioparaschiv/unbound/releases/tag/loader-latest"
-    },
-    {
-      "title": "Upstream update: Unbound 353.0",
-      "identifier": "auto-marioparaschiv-unbound-748355497",
-      "caption": "Detected official release loader-latest from marioparaschiv/unbound. The IPA reports app version 353.0 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
-      "date": "2026-11-14T18:16:26Z",
-      "tintColor": "5865F2",
-      "imageURL": "https://github.com/marioparaschiv.png",
-      "notify": true,
-      "url": "https://github.com/marioparaschiv/unbound/releases/tag/loader-latest"
-    },
-    {
-      "title": "Upstream update: Unbound 353.0",
-      "identifier": "auto-marioparaschiv-unbound-744627679",
-      "caption": "Detected official release loader-latest from marioparaschiv/unbound. The IPA reports app version 353.0 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
-      "date": "2026-11-13T17:59:45Z",
-      "tintColor": "5865F2",
-      "imageURL": "https://github.com/marioparaschiv.png",
-      "notify": true,
-      "url": "https://github.com/marioparaschiv/unbound/releases/tag/loader-latest"
     }
-  ]
+  ],
+  "headerURL": "https://kb01111.github.io/Sideload-Sources/assets/og-image.png"
 }

@@ -28,21 +28,9 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
         run: python3 scripts/discover_trending_apps.py
 
-      - name: Validate catalog JSON, bundle IDs and whitespace
+      - name: Validate catalog and whitespace
         run: |
-          python3 -m json.tool source.json > /dev/null
-          python3 -m json.tool .github/tweaked-apps.json > /dev/null
-          python3 -m json.tool .github/tweaked-apps-state.json > /dev/null
-          python3 - <<'PY'
-          import json
-          source = json.load(open("source.json", encoding="utf-8"))
-          bundle_ids = [app.get("bundleIdentifier") for app in source.get("apps", [])]
-          assert len(bundle_ids) == len(set(bundle_ids)), "duplicate app bundle identifiers"
-          for app in source.get("apps", []):
-              versions = [str(v.get("version")) for v in app.get("versions", [])]
-              assert len(versions) == len(set(versions)), f"duplicate version strings for {app.get('name')}"
-              assert app.get("downloadURL", "").startswith("https://github.com/"), f"non-GitHub package URL for {app.get('name')}"
-          PY
+          python3 scripts/validate_catalog.py
           git diff --check
 
       - name: Publish catalog changes
@@ -53,6 +41,7 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add source.json .github/tweaked-apps.json .github/tweaked-apps-state.json README.md index.html
+          git add source.json .github/tweaked-apps.json .github/tweaked-apps-state.json README.md
           git commit -m "Discover trending sideloadable iOS apps"
+          git pull --rebase origin main
           git push origin HEAD:main

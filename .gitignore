@@ -1,2 +1,6 @@
 ﻿legit-github-sideloaded-ios-apps-sidestore-repo.json
 
+__pycache__/
+*.pyc
+.venv/
+site-preview.png
