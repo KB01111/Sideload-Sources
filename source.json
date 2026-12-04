@@ -2,7 +2,7 @@
   "name": "Kevin's Legit GitHub Sideload",
   "identifier": "com.kevin.legit-github-sideload",
   "subtitle": "Open-source + tweaked IPAs — every IPA from GitHub Releases",
-  "description": "SideStore/AltStore source — 38 direct upstream GitHub Release IPAs. The latest relevant release IPA is listed; alpha, beta, nightly and automated daily builds are clearly labelled as previews. No repacked downloads. Add via SideStore: Settings > Sources > Add Source > https://kb01111.github.io/Sideload-Sources/source.json",
+  "description": "SideStore/AltStore source — 39 direct upstream GitHub Release IPAs. The latest relevant release IPA is listed; alpha, beta, nightly and automated daily builds are clearly labelled as previews. No repacked downloads. Add via SideStore: Settings > Sources > Add Source > https://kb01111.github.io/Sideload-Sources/source.json",
   "iconURL": "https://github.com/KB01111.png",
   "website": "https://github.com/KB01111/Sideload-Sources",
   "sourceURL": "https://kb01111.github.io/Sideload-Sources/source.json",
@@ -1194,9 +1194,50 @@
           "minOSVersion": "18.0"
         }
       ]
+    },
+    {
+      "name": "GuoApp",
+      "bundleIdentifier": "com.yingshib.xg",
+      "developerName": "Xanerix",
+      "subtitle": "Community-maintained iOS app",
+      "localizedDescription": "A community iOS app distributed as a stable upstream IPA. GitHub discovery signal: 4376 repository stars at addition; this is not a user rating. Automatically discovered using GitHub popularity and recent-activity signals. The package is not security-audited or endorsed; review the upstream project before installing.",
+      "iconURL": "https://github.com/Xanerix.png",
+      "tintColor": "4455AA",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": []
+      },
+      "screenshots": [],
+      "version": "2.0.6",
+      "versionDate": "2026-12-02T03:56:28Z",
+      "versionDescription": "Automatically tracked IPA from Xanerix/guoapp, upstream release app-v2.0.6-118 (embedded app version 2.0.6). Requires iOS 15.5 or later. Automatically discovered; review upstream before installing.",
+      "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-v2.0.6-118/guoapp-2.0.6%2B118-ios-unsigned.ipa",
+      "size": 49682434,
+      "minOSVersion": "15.5",
+      "versions": [
+        {
+          "version": "2.0.6",
+          "date": "2026-12-02T03:56:28Z",
+          "size": 49682434,
+          "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-v2.0.6-118/guoapp-2.0.6%2B118-ios-unsigned.ipa",
+          "localizedDescription": "Automatically tracked IPA from Xanerix/guoapp, upstream release app-v2.0.6-118 (embedded app version 2.0.6). Requires iOS 15.5 or later. Automatically discovered; review upstream before installing.",
+          "minOSVersion": "15.5"
+        }
+      ]
     }
   ],
   "news": [
+    {
+      "title": "New automatically discovered app: GuoApp",
+      "identifier": "discovery-xanerix-guoapp",
+      "caption": "Added from Xanerix/guoapp after it met the repository and release filters (4376 GitHub stars). The embedded app version is 2.0.6 and requires iOS 15.5. This is an automated discovery, not a security audit.",
+      "date": "2026-12-02T03:56:28Z",
+      "tintColor": "4455AA",
+      "imageURL": "https://github.com/Xanerix.png",
+      "notify": false,
+      "url": "https://github.com/Xanerix/guoapp/releases/tag/app-v2.0.6-118"
+    },
     {
       "title": "Upstream update: TwinDesk 3.3.2",
       "identifier": "auto-InukaAsith-TwinDesk-827843622",
@@ -1486,16 +1527,6 @@
       "imageURL": "https://github.com/marioparaschiv.png",
       "notify": true,
       "url": "https://github.com/marioparaschiv/unbound/releases/tag/loader-latest"
-    },
-    {
-      "title": "Upstream update: TwitchMods 31.9",
-      "identifier": "auto-gunnerkidBT-TwitchAdBlock-741745740",
-      "caption": "Detected official release v31.9-0.1.19 from gunnerkidBT/TwitchAdBlock. The IPA reports app version 31.9 and requires iOS 16.4. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
-      "date": "2026-11-13T01:07:57Z",
-      "tintColor": "9146FF",
-      "imageURL": "https://github.com/gunnerkidBT.png",
-      "notify": true,
-      "url": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/tag/v31.9-0.1.19"
     }
   ]
 }

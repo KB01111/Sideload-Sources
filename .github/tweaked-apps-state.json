@@ -82,6 +82,17 @@
       "size": 186400561,
       "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.2.0/Madeira-0.2.0.ipa",
       "discoveredAt": "2026-12-02T03:34:36.587289Z"
+    },
+    "Xanerix/guoapp": {
+      "releaseId": 465793456,
+      "tag": "app-v2.0.6-118",
+      "assetId": 820505545,
+      "assetUpdatedAt": "2026-12-02T03:56:22Z",
+      "version": "2.0.6",
+      "minOSVersion": "15.5",
+      "size": 49682434,
+      "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-v2.0.6-118/guoapp-2.0.6%2B118-ios-unsigned.ipa",
+      "discoveredAt": "2026-12-04T03:27:49.194151Z"
     }
   }
 }
