@@ -40,7 +40,7 @@ After the catalog updates, refresh the Sources screen and tap **Update** when Si
 
 ## Why this source
 
-| | |
+| Principle | What it means |
 |---|---|
 | **First-party packages** | Every `downloadURL` points at the upstream project's own GitHub Release asset. This repo does not host or repack IPAs. |
 | **Metadata from the IPA** | Bundle ID, app version and minimum iOS version are read from the package's `Info.plist`, not guessed from a release tag. |
