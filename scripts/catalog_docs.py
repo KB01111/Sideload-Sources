@@ -838,7 +838,6 @@ def sync_sitemap(source: dict[str, Any]) -> None:
 
 
 def sync_feed(source: dict[str, Any]) -> None:
-    latest = _latest_source_date(source)
     updated = _latest_source_timestamp(source)
     items = []
     for index, item in enumerate(source.get("news", [])):
