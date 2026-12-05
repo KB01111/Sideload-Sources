@@ -121,6 +121,40 @@ def main() -> int:
     if f"**{len(apps)} entries**" not in readme:
         fail("README.md app count is out of sync")
 
+    apps_dir = ROOT / "apps"
+    if apps_dir.exists() and (apps_dir / "index.html").exists():
+        sys.path.insert(0, str(ROOT / "scripts"))
+        try:
+            import catalog_docs
+        except ImportError as exc:
+            fail(f"generated pages exist but catalog_docs.py cannot be imported: {exc}")
+        slugs = catalog_docs.app_slug_map(source)
+        missing_pages = sorted(
+            bundle for bundle, slug in slugs.items()
+            if not (apps_dir / f"{slug}.html").exists()
+        )
+        if missing_pages:
+            fail(f"generated app pages are missing for: {missing_pages}")
+        sitemap = ROOT / "sitemap.xml"
+        feed = ROOT / "feed.xml"
+        llms = ROOT / "llms.txt"
+        for path in (sitemap, feed, llms):
+            if not path.exists():
+                fail(f"generated discovery file is missing: {path.name}")
+        sitemap_text = sitemap.read_text(encoding="utf-8")
+        missing_urls = sorted(
+            slug for slug in slugs.values()
+            if f"{catalog_docs.APPS_URL}{slug}.html" not in sitemap_text
+        )
+        if missing_urls:
+            fail(f"sitemap.xml is missing generated app URLs: {missing_urls}")
+        hub = (apps_dir / "index.html").read_text(encoding="utf-8")
+        missing_cards = sorted(slug for slug in slugs.values() if f'href="{slug}.html"' not in hub)
+        if missing_cards:
+            fail(f"apps/index.html is missing app cards: {missing_cards}")
+        if catalog_docs.SOURCE_URL not in llms.read_text(encoding="utf-8"):
+            fail("llms.txt does not reference source.json")
+
     if args.check_links or args.check_all_links:
         urls: set[str] = set()
         for app in apps:
