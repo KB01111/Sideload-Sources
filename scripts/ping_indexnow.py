@@ -9,7 +9,6 @@ import re
 import sys
 import urllib.error
 import urllib.request
-import xml.etree.ElementTree as ET
 from pathlib import Path
 from urllib.parse import urlparse
 
@@ -28,6 +27,8 @@ def find_key() -> tuple[str, Path]:
         path = ROOT / f"{env_key}.txt"
         if not path.exists():
             raise SystemExit(f"IndexNow key file is missing: {path.name}")
+        if path.read_text(encoding="utf-8").strip().lower() != env_key:
+            raise SystemExit(f"{path.name} must contain its own key")
         return env_key, path
     candidates = sorted(
         path for path in ROOT.glob("*.txt") if re.fullmatch(r"[0-9a-fA-F]{32}\.txt", path.name)
@@ -43,16 +44,11 @@ def find_key() -> tuple[str, Path]:
 
 def sitemap_urls() -> list[str]:
     try:
-        root = ET.parse(SITEMAP_PATH).getroot()
-    except (OSError, ET.ParseError) as exc:
+        text = SITEMAP_PATH.read_text(encoding="utf-8")
+    except OSError as exc:
         raise SystemExit(f"Could not read {SITEMAP_PATH.name}: {exc}") from exc
-    namespace = {"sm": "http://www.sitemaps.org/schemas/sitemap/0.9"}
-    urls: list[str] = []
-    for node in root.findall("sm:url/sm:loc", namespace):
-        value = (node.text or "").strip()
-        if value.startswith("https://") and value not in urls:
-            urls.append(value)
-    return urls
+    urls = re.findall(r"<loc>\s*(https://[^<\s]+)\s*</loc>", text)
+    return list(dict.fromkeys(urls))
 
 
 def main() -> int:
@@ -64,15 +60,17 @@ def main() -> int:
     site = args.site if args.site.endswith("/") else f"{args.site}/"
     key, key_path = find_key()
     urls = sitemap_urls()
+    host = urlparse(site).netloc
+    urls = [url for url in urls if urlparse(url).netloc == host]
     if not urls:
-        print("IndexNow: sitemap.xml has no URLs; nothing to submit.")
+        print(f"IndexNow: no sitemap URLs match {host}; nothing to submit.")
         return 0
     if len(urls) > 10000:
         print(f"IndexNow: truncating {len(urls)} URLs to the 10,000 URL limit.")
         urls = urls[:10000]
 
     payload = {
-        "host": urlparse(site).netloc,
+        "host": host,
         "key": key,
         "keyLocation": f"{site}{key_path.name}",
         "urlList": urls,
