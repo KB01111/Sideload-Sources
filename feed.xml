@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Kevin's GitHub Sideload Source — catalog updates</title>
+  <subtitle>New and refreshed sideloadable iOS apps from upstream GitHub Releases.</subtitle>
+  <id>https://kb01111.github.io/Sideload-Sources/feed.xml</id>
+  <link href="https://kb01111.github.io/Sideload-Sources/feed.xml" rel="self"/>
+  <link href="https://kb01111.github.io/Sideload-Sources/" rel="alternate" type="text/html"/>
+  <updated>2026-12-05T00:00:00Z</updated>
+  <author><name>KB01111</name><uri>https://github.com/KB01111</uri></author>
+  <icon>https://kb01111.github.io/Sideload-Sources/assets/og-image.png</icon>
+  <logo>https://kb01111.github.io/Sideload-Sources/assets/og-image.png</logo>
+  <rights>Catalog metadata under the MIT License; apps remain under their upstream licenses.</rights>
+  <generator uri="https://github.com/KB01111/Sideload-Sources">catalog_docs.py</generator>
+  <entry>
+    <title>Upstream update: MusicDL 1.0.0</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-guohuiyuan-go-music-dl-837204493</id>
+    <link href="https://github.com/guohuiyuan/go-music-dl/releases/tag/v1.1.9"/>
+    <updated>2026-12-05T15:36:24Z</updated>
+    <summary>Detected official release v1.1.9 from guohuiyuan/go-music-dl. The IPA reports app version 1.0.0 and requires iOS 13.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.</summary>
+    <category term="catalog-update"/>
+  </entry>
+  <entry>
+    <title>Upstream update: LiveContainer 3.8.15</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-LiveContainer-LiveContainer-835469895</id>
+    <link href="https://github.com/LiveContainer/LiveContainer/releases/tag/nightly"/>
+    <updated>2026-12-05T05:58:10Z</updated>
+    <summary>Detected official release nightly from LiveContainer/LiveContainer. The IPA reports app version 3.8.15 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
+    <category term="catalog-update"/>
+  </entry>
+  <entry>
+    <title>Upstream update: MusicDL 1.0.0</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-guohuiyuan-go-music-dl-832996076</id>
+    <link href="https://github.com/guohuiyuan/go-music-dl/releases/tag/v1.1.8"/>
+    <updated>2026-12-04T16:33:55Z</updated>
+    <summary>Detected official release v1.1.8 from guohuiyuan/go-music-dl. The IPA reports app version 1.0.0 and requires iOS 13.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.</summary>
+    <category term="catalog-update"/>
+  </entry>
+  <entry>
+    <title>Upstream update: SideInstaller 2.4.1</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-FrizzleM-SideInstaller-831236031</id>
+    <link href="https://github.com/FrizzleM/SideInstaller/releases/tag/v2.4.1"/>
+    <updated>2026-12-04T08:36:13Z</updated>
+    <summary>Detected official release v2.4.1 from FrizzleM/SideInstaller. The IPA reports app version 2.4.1 and requires iOS 17.4. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
+    <category term="catalog-update"/>
+  </entry>
+  <entry>
+    <title>Catalog expanded to 47 apps — now fully auto-updated</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/catalog-2026-12-04-auto-update-all</id>
+    <link href="https://github.com/KB01111/Sideload-Sources"/>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>Every listing is now tracked by the scheduled GitHub Action, including Delta, Provenance, UTM, PPSSPP, AltStore Classic, Code App, Dolphin, Henge, Breeze, Reynard, SideInstaller and BHInstagram. New in this update: 8 apps plus a BHTwitter + NeoFreeBird variant listing. All packages remain first-party GitHub Release assets.</summary>
+    <category term="catalog-update"/>
+  </entry>
+  <entry>
+    <title>Upstream update: Delta 1.6</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-RileyTestut-Delta-178880081</id>
+    <link href="https://github.com/RileyTestut/Delta/releases/tag/v1.6"/>
+    <updated>2024-07-11T01:08:23Z</updated>
+    <summary>Detected official release v1.6 from RileyTestut/Delta. The IPA reports app version 1.6 and requires iOS 14.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.</summary>
+    <category term="catalog-update"/>
+  </entry>
+  <entry>
+    <title>Upstream update: Feather 2.9.0</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-claration-feather-466792685</id>
+    <link href="https://github.com/claration/feather/releases/tag/v2.9.0"/>
+    <updated>2026-07-05T02:11:53Z</updated>
+    <summary>Detected official release v2.9.0 from claration/feather. The IPA reports app version 2.9.0 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.</summary>
+    <category term="catalog-update"/>
+  </entry>
+  <entry>
+    <title>Upstream update: YouProEXTRA 21.47.6</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-mrdrvt99-YouProEXTRA-823620343</id>
+    <link href="https://github.com/mrdrvt99/YouProEXTRA/releases/tag/ytl-ipa7"/>
+    <updated>2026-12-02T20:50:50Z</updated>
+    <summary>Detected official release ytl-ipa7 from mrdrvt99/YouProEXTRA. The IPA reports app version 21.47.6 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
+    <category term="catalog-update"/>
+  </entry>
+  <entry>
+    <title>Upstream update: UTM SE 5.0.9</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-utmapp-UTM-762893604</id>
+    <link href="https://github.com/utmapp/UTM/releases/tag/v5.0.9-2"/>
+    <updated>2026-11-18T10:11:45Z</updated>
+    <summary>Detected official release v5.0.9-2 from utmapp/UTM. The IPA reports app version 5.0.9 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.</summary>
+    <category term="catalog-update"/>
+  </entry>
+  <entry>
+    <title>Upstream update: TwitchMods 32.3</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-gunnerkidBT-TwitchAdBlock-828159280</id>
+    <link href="https://github.com/gunnerkidBT/TwitchAdBlock/releases/tag/v32.3-0.1.30"/>
+    <updated>2026-12-03T17:04:08Z</updated>
+    <summary>Detected official release v32.3-0.1.30 from gunnerkidBT/TwitchAdBlock. The IPA reports app version 32.3 and requires iOS 16.4. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
+    <category term="catalog-update"/>
+  </entry>
+  <entry>
+    <title>Upstream update: TwinDesk 3.3.3</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-InukaAsith-TwinDesk-829810274</id>
+    <link href="https://github.com/InukaAsith/TwinDesk/releases/tag/v3.3.3"/>
+    <updated>2026-12-04T01:47:23Z</updated>
+    <summary>Detected official release v3.3.3 from InukaAsith/TwinDesk. The IPA reports app version 3.3.3 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
+    <category term="catalog-update"/>
+  </entry>
+  <entry>
+    <title>New automatically discovered app: GuoApp</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/discovery-xanerix-guoapp</id>
+    <link href="https://github.com/Xanerix/guoapp/releases/tag/app-v2.0.6-118"/>
+    <updated>2026-12-02T03:56:28Z</updated>
+    <summary>Added from Xanerix/guoapp after it met the repository and release filters (4376 GitHub stars). The embedded app version is 2.0.6 and requires iOS 15.5. This is an automated discovery, not a security audit.</summary>
+    <category term="catalog-update"/>
+  </entry>
+  <entry>
+    <title>Upstream update: TwinDesk 3.3.2</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-InukaAsith-TwinDesk-827843622</id>
+    <link href="https://github.com/InukaAsith/TwinDesk/releases/tag/v3.3.2"/>
+    <updated>2026-12-03T16:10:29Z</updated>
+    <summary>Detected official release v3.3.2 from InukaAsith/TwinDesk. The IPA reports app version 3.3.2 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
+    <category term="catalog-update"/>
+  </entry>
+  <entry>
+    <title>Upstream update: TwinDesk 3.3.1</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-InukaAsith-TwinDesk-824895534</id>
+    <link href="https://github.com/InukaAsith/TwinDesk/releases/tag/v3.3.1"/>
+    <updated>2026-12-03T01:37:06Z</updated>
+    <summary>Detected official release v3.3.1 from InukaAsith/TwinDesk. The IPA reports app version 3.3.1 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
+    <category term="catalog-update"/>
+  </entry>
+  <entry>
+    <title>Upstream update: TwinDesk 3.3.0</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-InukaAsith-TwinDesk-821988827</id>
+    <link href="https://github.com/InukaAsith/TwinDesk/releases/tag/v3.3.0"/>
+    <updated>2026-12-02T15:37:31Z</updated>
+    <summary>Detected official release v3.3.0 from InukaAsith/TwinDesk. The IPA reports app version 3.3.0 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
+    <category term="catalog-update"/>
+  </entry>
+  <entry>
+    <title>Upstream update: MusicDL 1.0.0</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-guohuiyuan-go-music-dl-820654383</id>
+    <link href="https://github.com/guohuiyuan/go-music-dl/releases/tag/v1.1.8"/>
+    <updated>2026-12-02T04:47:44Z</updated>
+    <summary>Detected official release v1.1.8 from guohuiyuan/go-music-dl. The IPA reports app version 1.0.0 and requires iOS 13.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.</summary>
+    <category term="catalog-update"/>
+  </entry>
+  <entry>
+    <title>New automatically discovered app: Madeira</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/discovery-willfaust-madeira</id>
+    <link href="https://github.com/willfaust/Madeira/releases/tag/v0.2.0"/>
+    <updated>2026-11-04T03:29:04Z</updated>
+    <summary>Added from willfaust/Madeira after it met the repository and release filters (3357 GitHub stars). The embedded app version is 0.2.0 and requires iOS 18.0. This is an automated discovery, not a security audit.</summary>
+    <category term="catalog-update"/>
+  </entry>
+  <entry>
+    <title>New automatically discovered app: Husk</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/discovery-leviidev-husk</id>
+    <link href="https://github.com/Leviidev/Husk/releases/tag/3.4"/>
+    <updated>2026-11-05T03:33:53Z</updated>
+    <summary>Added from Leviidev/Husk after it met the repository and release filters (3639 GitHub stars). The embedded app version is 3.4 and requires iOS 15.5. This is an automated discovery, not a security audit.</summary>
+    <category term="catalog-update"/>
+  </entry>
+  <entry>
+    <title>New automatically discovered app: Aidoku</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/discovery-aidoku-aidoku</id>
+    <link href="https://github.com/Aidoku/Aidoku/releases/tag/v0.9.1"/>
+    <updated>2026-11-30T19:57:32Z</updated>
+    <summary>Added from Aidoku/Aidoku after it met the repository and release filters (4839 GitHub stars). The embedded app version is 0.9.1 and requires iOS 15.0. This is an automated discovery, not a security audit.</summary>
+    <category term="catalog-update"/>
+  </entry>
+  <entry>
+    <title>New automatically discovered app: TwinDesk</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/discovery-inukaasith-twindesk</id>
+    <link href="https://github.com/InukaAsith/TwinDesk/releases/tag/v3.2.1"/>
+    <updated>2026-11-15T04:43:39Z</updated>
+    <summary>Added from InukaAsith/TwinDesk after it met the repository and release filters (5221 GitHub stars). The embedded app version is 3.2.1 and requires iOS 16.0. This is an automated discovery, not a security audit.</summary>
+    <category term="catalog-update"/>
+  </entry>
+  <entry>
+    <title>New automatically discovered app: MusicDL</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/discovery-guohuiyuan-go-music-dl</id>
+    <link href="https://github.com/guohuiyuan/go-music-dl/releases/tag/v1.1.8"/>
+    <updated>2026-11-30T04:11:14Z</updated>
+    <summary>Added from guohuiyuan/go-music-dl after it met the repository and release filters (6985 GitHub stars). The embedded app version is 1.0.0 and requires iOS 13.0. This is an automated discovery, not a security audit.</summary>
+    <category term="catalog-update"/>
+  </entry>
+  <entry>
+    <title>Upstream update: Unbound 355.0_1.13.1</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-marioparaschiv-unbound-804683786</id>
+    <link href="https://github.com/marioparaschiv/unbound/releases/tag/loader-latest"/>
+    <updated>2026-11-28T13:33:28Z</updated>
+    <summary>Detected official release loader-latest from marioparaschiv/unbound. The IPA reports app version 355.0_1.13.1 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
+    <category term="catalog-update"/>
+  </entry>
+  <entry>
+    <title>Upstream update: Unbound 355.0_1.13.0</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-marioparaschiv-unbound-797422019</id>
+    <link href="https://github.com/marioparaschiv/unbound/releases/tag/loader-latest"/>
+    <updated>2026-11-26T19:39:30Z</updated>
+    <summary>Detected official release loader-latest from marioparaschiv/unbound. The IPA reports app version 355.0_1.13.0 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
+    <category term="catalog-update"/>
+  </entry>
+  <entry>
+    <title>Upstream update: Unbound 355.0_1.12.9</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-marioparaschiv-unbound-796794716</id>
+    <link href="https://github.com/marioparaschiv/unbound/releases/tag/loader-latest"/>
+    <updated>2026-11-26T16:40:58Z</updated>
+    <summary>Detected official release loader-latest from marioparaschiv/unbound. The IPA reports app version 355.0_1.12.9 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
+    <category term="catalog-update"/>
+  </entry>
+  <entry>
+    <title>Upstream update: Unbound 355.0_1.12.7</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-marioparaschiv-unbound-795723702</id>
+    <link href="https://github.com/marioparaschiv/unbound/releases/tag/loader-latest"/>
+    <updated>2026-11-26T12:09:27Z</updated>
+    <summary>Detected official release loader-latest from marioparaschiv/unbound. The IPA reports app version 355.0_1.12.7 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
+    <category term="catalog-update"/>
+  </entry>
+  <entry>
+    <title>Upstream update: Unbound 355.0_1.12.4</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-marioparaschiv-unbound-792839335</id>
+    <link href="https://github.com/marioparaschiv/unbound/releases/tag/loader-latest"/>
+    <updated>2026-11-25T19:27:58Z</updated>
+    <summary>Detected official release loader-latest from marioparaschiv/unbound. The IPA reports app version 355.0_1.12.4 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.</summary>
+    <category term="catalog-update"/>
+  </entry>
+  <entry>
+    <title>Upstream update: Unbound 355.0_1.12.4</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-marioparaschiv-unbound-785371070</id>
+    <link href="https://github.com/marioparaschiv/unbound/releases/tag/loader-latest"/>
+    <updated>2026-11-24T02:23:10Z</updated>
+    <summary>Detected official release loader-latest from marioparaschiv/unbound. The IPA reports app version 355.0_1.12.4 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
+    <category term="catalog-update"/>
+  </entry>
+  <entry>
+    <title>Upstream update: Unbound 354.0_1.12.4</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-marioparaschiv-unbound-781682679</id>
+    <link href="https://github.com/marioparaschiv/unbound/releases/tag/discord-354.0-ios"/>
+    <updated>2026-11-23T05:36:28Z</updated>
+    <summary>Detected official release discord-354.0-ios from marioparaschiv/unbound. The IPA reports app version 354.0_1.12.4 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
+    <category term="catalog-update"/>
+  </entry>
+  <entry>
+    <title>Upstream update: Unbound 354.0_1.12.2</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-marioparaschiv-unbound-777783440</id>
+    <link href="https://github.com/marioparaschiv/unbound/releases/tag/loader-latest"/>
+    <updated>2026-11-22T03:49:08Z</updated>
+    <summary>Detected official release loader-latest from marioparaschiv/unbound. The IPA reports app version 354.0_1.12.2 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
+    <category term="catalog-update"/>
+  </entry>
+  <entry>
+    <title>Upstream update: Unbound 354.0_1.12.0</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-marioparaschiv-unbound-777095862</id>
+    <link href="https://github.com/marioparaschiv/unbound/releases/tag/loader-latest"/>
+    <updated>2026-11-21T22:42:24Z</updated>
+    <summary>Detected official release loader-latest from marioparaschiv/unbound. The IPA reports app version 354.0_1.12.0 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
+    <category term="catalog-update"/>
+  </entry>
+</feed>

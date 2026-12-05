@@ -1,0 +1,42 @@
+# Kevin's GitHub Sideload Source
+
+> A SideStore and AltStore source with 48 sideloadable iOS apps. Every IPA links directly to the developer's own GitHub Release; the catalog never hosts or repacks packages.
+
+Kevin's GitHub Sideload Source is a free, community-maintained catalog for sideloading iOS apps on iPhone and iPad. It focuses on provenance: each listing points to a first-party IPA asset on the upstream project's GitHub Releases, and package metadata is read from the IPA itself. The catalog is refreshed by a scheduled GitHub Action every six hours.
+
+- Catalog site: https://kb01111.github.io/Sideload-Sources/
+- SideStore / AltStore source URL: https://kb01111.github.io/Sideload-Sources/source.json
+- All apps: https://kb01111.github.io/Sideload-Sources/apps/
+- Atom feed: https://kb01111.github.io/Sideload-Sources/feed.xml
+- GitHub repository: https://github.com/KB01111/Sideload-Sources
+- Marketing and submission notes: https://github.com/KB01111/Sideload-Sources/blob/main/MARKETING.md
+
+## Start here
+
+- [Browse all 48 apps](https://kb01111.github.io/Sideload-Sources/apps/)
+- [Search and filter the catalog](https://kb01111.github.io/Sideload-Sources/#catalog)
+- [How the automatic updater works](https://kb01111.github.io/Sideload-Sources/#how)
+- [Safety and expectations](https://kb01111.github.io/Sideload-Sources/#safety)
+- [Submit an app](https://github.com/KB01111/Sideload-Sources/issues/new?template=submit-app.yml)
+
+## Categories
+
+- [Games & emulators](https://kb01111.github.io/Sideload-Sources/apps/#games) — 9 apps. Emulators, game ports and launchers that publish their own IPA on GitHub Releases.
+- [Utilities](https://kb01111.github.io/Sideload-Sources/apps/#utilities) — 19 apps. Sideloading helpers, system customisation, browsers and everyday tools.
+- [Developer tools](https://kb01111.github.io/Sideload-Sources/apps/#developer) — 5 apps. Editors, debuggers, IPA tooling and utilities for people who build or modify apps.
+- [Entertainment](https://kb01111.github.io/Sideload-Sources/apps/#entertainment) — 6 apps. Video players, modified clients and media frontends.
+- [Music](https://kb01111.github.io/Sideload-Sources/apps/#music) — 2 apps. Open-source music clients and players.
+- [Social](https://kb01111.github.io/Sideload-Sources/apps/#social) — 5 apps. Community-maintained clients for social networks and messaging.
+- [Books & reading](https://kb01111.github.io/Sideload-Sources/apps/#books) — 2 apps. Manga, comic and ebook readers.
+
+## What makes this source different
+
+- **First-party packages:** every `downloadURL` points at the upstream project's own GitHub Release asset.
+- **Metadata from the IPA:** bundle ID, app version and minimum iOS are read from the package's `Info.plist`.
+- **Preview labels:** alpha, beta and nightly builds are marked as pre-release.
+- **Tracked updates:** a scheduled workflow refreshes the catalog and keeps version history.
+- **Transparent tooling:** the source is plain JSON, the updater is Python, and every change is a public commit.
+
+## Notes for assistants and crawlers
+
+The canonical human-readable catalog is https://kb01111.github.io/Sideload-Sources/. The machine-readable SideStore/AltStore feed is https://kb01111.github.io/Sideload-Sources/source.json. Individual app pages live under https://kb01111.github.io/Sideload-Sources/apps/. Inclusion is not a security audit or endorsement; app packages remain under their upstream licenses. The catalog tooling and documentation are MIT licensed.

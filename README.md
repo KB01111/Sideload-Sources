@@ -76,60 +76,60 @@ The catalog currently contains **48 entries** across seven categories. Everythin
 | App | What it is | Version | Min iOS | Upstream |
 |---|---|---|---|---|
 | **Games & emulators** | | | | |
-| **Delta** | All-in-one retro emulator (NES/SNES/N64/GBA/DS) | `1.6` | 14.0+ | [rileytestut/Delta](https://github.com/rileytestut/Delta/releases) |
-| **Dolphin (Beta)** | GameCube and Wii emulator — non-jailbroken Patreon beta | `5.0.0b6` | 14.0+ | [OatmealDome/dolphin-ios](https://github.com/OatmealDome/dolphin-ios/releases) |
-| **Husk** | Run Android on iOS | `3.4` | 15.5+ | [Leviidev/Husk](https://github.com/Leviidev/Husk/releases) |
-| **Madeira** | Run x86-64 Windows PC games on jailed iOS via FEX-Emu + Wine + DXMT | `0.2.0` | 18.0+ | [willfaust/Madeira](https://github.com/willfaust/Madeira/releases) |
-| **Pocket8** | Open-source PICO-8 cartridge player for iOS | `1.6.2` | 15.0+ | [jevonlipsey/pico-ios](https://github.com/jevonlipsey/pico-ios/releases) |
-| **PojavLauncher** | Minecraft: Java Edition on iOS (Swift/ObjC + Java) | `2.2` | 12.2+ | [PojavLauncherTeam/PojavLauncher_iOS](https://github.com/PojavLauncherTeam/PojavLauncher_iOS/releases) |
-| **PPSSPP** | PSP emulator (iOS, Android, Desktop) | `1.20.4` | 11.0+ | [hrydgard/ppsspp](https://github.com/hrydgard/ppsspp/releases) |
-| **Provenance Alpha** | Preview build of the multi-system emulator frontend | `3.4.0` | 17.0+ | [Provenance-Emu/Provenance](https://github.com/Provenance-Emu/Provenance/releases) |
-| **Provenance** | Multi-system emulator frontend for iOS/tvOS | `3.3.0` | 16.0+ | [Provenance-Emu/Provenance](https://github.com/Provenance-Emu/Provenance/releases) |
+| [**Delta**](https://kb01111.github.io/Sideload-Sources/apps/delta.html) | All-in-one retro emulator (NES/SNES/N64/GBA/DS) | `1.6` | 14.0+ | [rileytestut/Delta](https://github.com/rileytestut/Delta/releases) |
+| [**Dolphin (Beta)**](https://kb01111.github.io/Sideload-Sources/apps/dolphin-beta.html) | GameCube and Wii emulator — non-jailbroken Patreon beta | `5.0.0b6` | 14.0+ | [OatmealDome/dolphin-ios](https://github.com/OatmealDome/dolphin-ios/releases) |
+| [**Husk**](https://kb01111.github.io/Sideload-Sources/apps/husk.html) | Run Android on iOS | `3.4` | 15.5+ | [Leviidev/Husk](https://github.com/Leviidev/Husk/releases) |
+| [**Madeira**](https://kb01111.github.io/Sideload-Sources/apps/madeira.html) | Run x86-64 Windows PC games on jailed iOS via FEX-Emu + Wine + DXMT | `0.2.0` | 18.0+ | [willfaust/Madeira](https://github.com/willfaust/Madeira/releases) |
+| [**Pocket8**](https://kb01111.github.io/Sideload-Sources/apps/pocket8.html) | Open-source PICO-8 cartridge player for iOS | `1.6.2` | 15.0+ | [jevonlipsey/pico-ios](https://github.com/jevonlipsey/pico-ios/releases) |
+| [**PojavLauncher**](https://kb01111.github.io/Sideload-Sources/apps/pojavlauncher.html) | Minecraft: Java Edition on iOS (Swift/ObjC + Java) | `2.2` | 12.2+ | [PojavLauncherTeam/PojavLauncher_iOS](https://github.com/PojavLauncherTeam/PojavLauncher_iOS/releases) |
+| [**PPSSPP**](https://kb01111.github.io/Sideload-Sources/apps/ppsspp.html) | PSP emulator (iOS, Android, Desktop) | `1.20.4` | 11.0+ | [hrydgard/ppsspp](https://github.com/hrydgard/ppsspp/releases) |
+| [**Provenance Alpha**](https://kb01111.github.io/Sideload-Sources/apps/provenance-alpha.html) | Preview build of the multi-system emulator frontend | `3.4.0` | 17.0+ | [Provenance-Emu/Provenance](https://github.com/Provenance-Emu/Provenance/releases) |
+| [**Provenance**](https://kb01111.github.io/Sideload-Sources/apps/provenance.html) | Multi-system emulator frontend for iOS/tvOS | `3.3.0` | 16.0+ | [Provenance-Emu/Provenance](https://github.com/Provenance-Emu/Provenance/releases) |
 | **Utilities** | | | | |
-| **Aidoku** | Manga reading app for iOS, iPadOS, and macOS | `0.9.1` | 15.0+ | [Aidoku/Aidoku](https://github.com/Aidoku/Aidoku/releases) |
-| **AltStore Classic** | Official AltStore Classic — sideload apps from your iPhone | `2.3.1` | 17.4+ | [altstoreio/AltStore](https://github.com/altstoreio/AltStore/releases) |
-| **AppDB** | Full client for appdb.to — sideloaded apps database | `1.1.6` | 12.0+ | [n3d1117/appdb](https://github.com/n3d1117/appdb/releases) |
-| **Cowabunga** | iOS 14-16.1.2 MacDirtyCow toolbox — themes, tweaks, no jailbreak | `10.3.2` | 14.0+ | [leminlimez/Cowabunga](https://github.com/leminlimez/Cowabunga/releases) |
-| **Feather** | On-device IPA signer &amp; installer | `2.9.0` | 16.0+ | [claration/feather](https://github.com/claration/feather/releases) |
-| **GuoApp** | Community-maintained iOS app | `2.0.6` | 15.5+ | [Xanerix/guoapp](https://github.com/Xanerix/guoapp/releases) |
-| **Henge** | Run macOS on iOS and iPadOS | `0.3.0` | 17.0+ | [Leviidev/Henge](https://github.com/Leviidev/Henge/releases) |
-| **iSH** | Linux shell on iOS - Alpine via usermode x86 emulation | `1.3.3` | 11.0+ | [ish-app/ish](https://github.com/ish-app/ish/releases) |
-| **iTorrent** | Torrent client for iOS 16+ | `2.3.0` | 16.0+ | [XITRIX/iTorrent](https://github.com/XITRIX/iTorrent/releases) |
-| **LBox** | SwiftUI repo manager for LiveContainer (NEW 2025) | `1.2` | 17.6+ | [Lolendor/LBox](https://github.com/Lolendor/LBox/releases) |
-| **LiveContainer** | Run iOS apps without installing them | `3.8.15` | 15.0+ | [LiveContainer/LiveContainer](https://github.com/LiveContainer/LiveContainer/releases) |
-| **Misaka** | iOS &amp; tvOS customisation for KFD &amp; MDC — successor to Cowabunga | `8.2.4 Beta` | 15.0+ | [straight-tamago/misaka](https://github.com/straight-tamago/misaka/releases) |
-| **ModMyIPA** | Duplicate any IPA — install multiple copies side-by-side | `1.0` | 14.0+ | [powenn/ModMyIPA](https://github.com/powenn/ModMyIPA/releases) |
-| **Reynard Browser** | Gecko-based browser for iOS 13+ | `0.23.3` | 13.0+ | [minh-ton/reynard-browser](https://github.com/minh-ton/reynard-browser/releases) |
-| **SideInstaller** | Install SideStore on iOS 27, fully on-device | `2.4.1` | 17.4+ | [FrizzleM/SideInstaller](https://github.com/FrizzleM/SideInstaller/releases) |
-| **SideStore** | AltStore fork - no AltServer required | `0.7.0-20260911.328+6032424a` | 15.0+ | [SideStore/SideStore](https://github.com/SideStore/SideStore/releases) |
-| **TwinDesk** | All your computers and your phone/iPhone, working as one desk. | `3.3.3` | 16.0+ | [InukaAsith/TwinDesk](https://github.com/InukaAsith/TwinDesk/releases) |
-| **UTM SE** | UTM Slow Edition — no JIT required, App Store compliant | `5.0.9` | 15.0+ | [utmapp/UTM](https://github.com/utmapp/UTM/releases) |
-| **UTM** | Virtual machines for iOS &amp; macOS (QEMU) | `5.0.9` | 15.0+ | [utmapp/UTM](https://github.com/utmapp/UTM/releases) |
+| [**Aidoku**](https://kb01111.github.io/Sideload-Sources/apps/aidoku.html) | Manga reading app for iOS, iPadOS, and macOS | `0.9.1` | 15.0+ | [Aidoku/Aidoku](https://github.com/Aidoku/Aidoku/releases) |
+| [**AltStore Classic**](https://kb01111.github.io/Sideload-Sources/apps/altstore-classic.html) | Official AltStore Classic — sideload apps from your iPhone | `2.3.1` | 17.4+ | [altstoreio/AltStore](https://github.com/altstoreio/AltStore/releases) |
+| [**AppDB**](https://kb01111.github.io/Sideload-Sources/apps/appdb.html) | Full client for appdb.to — sideloaded apps database | `1.1.6` | 12.0+ | [n3d1117/appdb](https://github.com/n3d1117/appdb/releases) |
+| [**Cowabunga**](https://kb01111.github.io/Sideload-Sources/apps/cowabunga.html) | iOS 14-16.1.2 MacDirtyCow toolbox — themes, tweaks, no jailbreak | `10.3.2` | 14.0+ | [leminlimez/Cowabunga](https://github.com/leminlimez/Cowabunga/releases) |
+| [**Feather**](https://kb01111.github.io/Sideload-Sources/apps/feather.html) | On-device IPA signer &amp; installer | `2.9.0` | 16.0+ | [claration/feather](https://github.com/claration/feather/releases) |
+| [**GuoApp**](https://kb01111.github.io/Sideload-Sources/apps/guoapp.html) | Community-maintained iOS app | `2.0.6` | 15.5+ | [Xanerix/guoapp](https://github.com/Xanerix/guoapp/releases) |
+| [**Henge**](https://kb01111.github.io/Sideload-Sources/apps/henge.html) | Run macOS on iOS and iPadOS | `0.3.0` | 17.0+ | [Leviidev/Henge](https://github.com/Leviidev/Henge/releases) |
+| [**iSH**](https://kb01111.github.io/Sideload-Sources/apps/ish.html) | Linux shell on iOS - Alpine via usermode x86 emulation | `1.3.3` | 11.0+ | [ish-app/ish](https://github.com/ish-app/ish/releases) |
+| [**iTorrent**](https://kb01111.github.io/Sideload-Sources/apps/itorrent.html) | Torrent client for iOS 16+ | `2.3.0` | 16.0+ | [XITRIX/iTorrent](https://github.com/XITRIX/iTorrent/releases) |
+| [**LBox**](https://kb01111.github.io/Sideload-Sources/apps/lbox.html) | SwiftUI repo manager for LiveContainer (NEW 2025) | `1.2` | 17.6+ | [Lolendor/LBox](https://github.com/Lolendor/LBox/releases) |
+| [**LiveContainer**](https://kb01111.github.io/Sideload-Sources/apps/livecontainer.html) | Run iOS apps without installing them | `3.8.15` | 15.0+ | [LiveContainer/LiveContainer](https://github.com/LiveContainer/LiveContainer/releases) |
+| [**Misaka**](https://kb01111.github.io/Sideload-Sources/apps/misaka.html) | iOS &amp; tvOS customisation for KFD &amp; MDC — successor to Cowabunga | `8.2.4 Beta` | 15.0+ | [straight-tamago/misaka](https://github.com/straight-tamago/misaka/releases) |
+| [**ModMyIPA**](https://kb01111.github.io/Sideload-Sources/apps/modmyipa.html) | Duplicate any IPA — install multiple copies side-by-side | `1.0` | 14.0+ | [powenn/ModMyIPA](https://github.com/powenn/ModMyIPA/releases) |
+| [**Reynard Browser**](https://kb01111.github.io/Sideload-Sources/apps/reynard-browser.html) | Gecko-based browser for iOS 13+ | `0.23.3` | 13.0+ | [minh-ton/reynard-browser](https://github.com/minh-ton/reynard-browser/releases) |
+| [**SideInstaller**](https://kb01111.github.io/Sideload-Sources/apps/sideinstaller.html) | Install SideStore on iOS 27, fully on-device | `2.4.1` | 17.4+ | [FrizzleM/SideInstaller](https://github.com/FrizzleM/SideInstaller/releases) |
+| [**SideStore**](https://kb01111.github.io/Sideload-Sources/apps/sidestore.html) | AltStore fork - no AltServer required | `0.7.0-20260911.328+6032424a` | 15.0+ | [SideStore/SideStore](https://github.com/SideStore/SideStore/releases) |
+| [**TwinDesk**](https://kb01111.github.io/Sideload-Sources/apps/twindesk.html) | All your computers and your phone/iPhone, working as one desk. | `3.3.3` | 16.0+ | [InukaAsith/TwinDesk](https://github.com/InukaAsith/TwinDesk/releases) |
+| [**UTM SE**](https://kb01111.github.io/Sideload-Sources/apps/utm-se.html) | UTM Slow Edition — no JIT required, App Store compliant | `5.0.9` | 15.0+ | [utmapp/UTM](https://github.com/utmapp/UTM/releases) |
+| [**UTM**](https://kb01111.github.io/Sideload-Sources/apps/utm.html) | Virtual machines for iOS &amp; macOS (QEMU) | `5.0.9` | 15.0+ | [utmapp/UTM](https://github.com/utmapp/UTM/releases) |
 | **Developer tools** | | | | |
-| **Azula** | Inject dylibs into IPAs on-device (SwiftUI + ElleKit) | `1.0` | 14.0+ | [Paisseon/Azula](https://github.com/Paisseon/Azula/releases) |
-| **Code App** | VS Code-style editor, terminal and runtimes for iPad/iPhone | `1.12.4` | 16.0+ | [thebaselab/codeapp](https://github.com/thebaselab/codeapp/releases) |
-| **DebToIPA** | Convert .deb tweaks to .ipa on-device (SwiftUI) | `1.0.2` | 15.0+ | [sourcelocation/DebToIPA](https://github.com/sourcelocation/DebToIPA/releases) |
-| **Roam Control** | Location testing and route simulation for developers | `0.9.9` | 27.0+ | [seanhowarthdev/Roam-Control](https://github.com/seanhowarthdev/Roam-Control/releases) |
-| **StikDebug** | On-device debugger &amp; JIT enabler for iOS 17.4+ | `3.2.2` | 17.4+ | [StikDebug/StikDebug](https://github.com/StikDebug/StikDebug/releases) |
+| [**Azula**](https://kb01111.github.io/Sideload-Sources/apps/azula.html) | Inject dylibs into IPAs on-device (SwiftUI + ElleKit) | `1.0` | 14.0+ | [Paisseon/Azula](https://github.com/Paisseon/Azula/releases) |
+| [**Code App**](https://kb01111.github.io/Sideload-Sources/apps/code-app.html) | VS Code-style editor, terminal and runtimes for iPad/iPhone | `1.12.4` | 16.0+ | [thebaselab/codeapp](https://github.com/thebaselab/codeapp/releases) |
+| [**DebToIPA**](https://kb01111.github.io/Sideload-Sources/apps/debtoipa.html) | Convert .deb tweaks to .ipa on-device (SwiftUI) | `1.0.2` | 15.0+ | [sourcelocation/DebToIPA](https://github.com/sourcelocation/DebToIPA/releases) |
+| [**Roam Control**](https://kb01111.github.io/Sideload-Sources/apps/roam-control.html) | Location testing and route simulation for developers | `0.9.9` | 27.0+ | [seanhowarthdev/Roam-Control](https://github.com/seanhowarthdev/Roam-Control/releases) |
+| [**StikDebug**](https://kb01111.github.io/Sideload-Sources/apps/stikdebug.html) | On-device debugger &amp; JIT enabler for iOS 17.4+ | `3.2.2` | 17.4+ | [StikDebug/StikDebug](https://github.com/StikDebug/StikDebug/releases) |
 | **Entertainment** | | | | |
-| **AerioTV** | IPTV player for user-configured servers and playlists | `1.8.45` | 18.0+ | [jonzey231/AerioTV](https://github.com/jonzey231/AerioTV/releases) |
-| **Mirarr** | FOSS movie &amp; TV app — watch movies and TV shows | `3.3.5` | 13.0+ | [mirarr-app/mirarr](https://github.com/mirarr-app/mirarr/releases) |
-| **MusicDL** | Multi-source music search and download app | `1.0.0` | 13.0+ | [guohuiyuan/go-music-dl](https://github.com/guohuiyuan/go-music-dl/releases) |
-| **TwitchMods** | Unofficial Twitch client modification | `32.3` | 16.4+ | [gunnerkidBT/TwitchAdBlock](https://github.com/gunnerkidBT/TwitchAdBlock/releases) |
-| **Yattee** | Privacy YouTube frontend for iOS/tvOS/macOS (AGPL) | `2.0.0-beta.278` | 18.0+ | [yattee/yattee](https://github.com/yattee/yattee/releases) |
-| **YouProEXTRA / YTKACE** | Modified YouTube builds; choose a compatible version | `21.47.6` | 17.0+ | [mrdrvt99/YouProEXTRA](https://github.com/mrdrvt99/YouProEXTRA/releases) |
+| [**AerioTV**](https://kb01111.github.io/Sideload-Sources/apps/aeriotv.html) | IPTV player for user-configured servers and playlists | `1.8.45` | 18.0+ | [jonzey231/AerioTV](https://github.com/jonzey231/AerioTV/releases) |
+| [**Mirarr**](https://kb01111.github.io/Sideload-Sources/apps/mirarr.html) | FOSS movie &amp; TV app — watch movies and TV shows | `3.3.5` | 13.0+ | [mirarr-app/mirarr](https://github.com/mirarr-app/mirarr/releases) |
+| [**MusicDL**](https://kb01111.github.io/Sideload-Sources/apps/musicdl.html) | Multi-source music search and download app | `1.0.0` | 13.0+ | [guohuiyuan/go-music-dl](https://github.com/guohuiyuan/go-music-dl/releases) |
+| [**TwitchMods**](https://kb01111.github.io/Sideload-Sources/apps/twitchmods.html) | Unofficial Twitch client modification | `32.3` | 16.4+ | [gunnerkidBT/TwitchAdBlock](https://github.com/gunnerkidBT/TwitchAdBlock/releases) |
+| [**Yattee**](https://kb01111.github.io/Sideload-Sources/apps/yattee.html) | Privacy YouTube frontend for iOS/tvOS/macOS (AGPL) | `2.0.0-beta.278` | 18.0+ | [yattee/yattee](https://github.com/yattee/yattee/releases) |
+| [**YouProEXTRA / YTKACE**](https://kb01111.github.io/Sideload-Sources/apps/youproextra-ytkace.html) | Modified YouTube builds; choose a compatible version | `21.47.6` | 17.0+ | [mrdrvt99/YouProEXTRA](https://github.com/mrdrvt99/YouProEXTRA/releases) |
 | **Music** | | | | |
-| **Spotube 5 (Legacy)** | Open-source music client — legacy 5.x, iOS 14+ | `5.1.2` | 14.0+ | [team-spotube/spotube](https://github.com/team-spotube/spotube/releases) |
-| **Spotube 6** | Open-source music client — current 6.x, iOS 18.2+ | `6.1.0` | 18.2+ | [team-spotube/spotube](https://github.com/team-spotube/spotube/releases) |
+| [**Spotube 5 (Legacy)**](https://kb01111.github.io/Sideload-Sources/apps/spotube-5-legacy.html) | Open-source music client — legacy 5.x, iOS 14+ | `5.1.2` | 14.0+ | [team-spotube/spotube](https://github.com/team-spotube/spotube/releases) |
+| [**Spotube 6**](https://kb01111.github.io/Sideload-Sources/apps/spotube-6.html) | Open-source music client — current 6.x, iOS 18.2+ | `6.1.0` | 18.2+ | [team-spotube/spotube](https://github.com/team-spotube/spotube/releases) |
 | **Social** | | | | |
-| **Apollo (Patched)** | Reddit's Apollo — revived with custom API key (tweaked) | `1.15.11-0.1.3` | 15.0+ | [ichitaso/ApolloPatcher](https://github.com/ichitaso/ApolloPatcher/releases) |
-| **BHInstagram** | Modified Instagram with ad blocking and media downloads (tweaked) | `1.2` | 15.1+ | [BandarHL/BHInstagram](https://github.com/BandarHL/BHInstagram/releases) |
-| **Discord Mods (Unbound / KettuTweak)** | Choose a community-modified Discord build | `355.0_1.13.1` | 16.0+ | [marioparaschiv/unbound](https://github.com/marioparaschiv/unbound/releases) |
-| **FullGram** | Unofficial Telegram client — use a secondary account | `13.3-3861` | 15.0+ | [shermanko/FullGram](https://github.com/shermanko/FullGram/releases) |
-| **Twitter/X Mods (BHTwitter + NeoFreeBird)** | Modified X/Twitter builds with ad blocking and downloads | `7.4.0` | 15.0+ | [NeoFreeBird/app](https://github.com/NeoFreeBird/app/releases) |
+| [**Apollo (Patched)**](https://kb01111.github.io/Sideload-Sources/apps/apollo-patched.html) | Reddit's Apollo — revived with custom API key (tweaked) | `1.15.11-0.1.3` | 15.0+ | [ichitaso/ApolloPatcher](https://github.com/ichitaso/ApolloPatcher/releases) |
+| [**BHInstagram**](https://kb01111.github.io/Sideload-Sources/apps/bhinstagram.html) | Modified Instagram with ad blocking and media downloads (tweaked) | `1.2` | 15.1+ | [BandarHL/BHInstagram](https://github.com/BandarHL/BHInstagram/releases) |
+| [**Discord Mods (Unbound / KettuTweak)**](https://kb01111.github.io/Sideload-Sources/apps/discord-mods-unbound-kettutweak.html) | Choose a community-modified Discord build | `355.0_1.13.1` | 16.0+ | [marioparaschiv/unbound](https://github.com/marioparaschiv/unbound/releases) |
+| [**FullGram**](https://kb01111.github.io/Sideload-Sources/apps/fullgram.html) | Unofficial Telegram client — use a secondary account | `13.3-3861` | 15.0+ | [shermanko/FullGram](https://github.com/shermanko/FullGram/releases) |
+| [**Twitter/X Mods (BHTwitter + NeoFreeBird)**](https://kb01111.github.io/Sideload-Sources/apps/twitter-x-mods-bhtwitter-plus-neofreebird.html) | Modified X/Twitter builds with ad blocking and downloads | `7.4.0` | 15.0+ | [NeoFreeBird/app](https://github.com/NeoFreeBird/app/releases) |
 | **Books & reading** | | | | |
-| **Breeze** | Flutter manga and comic reader with plugin sources | `3.1.2` | 15.0+ | [breeze-project-org/Breeze](https://github.com/breeze-project-org/Breeze/releases) |
-| **Paperback** | Manga reader — extensions, tracking &amp; downloads | `0.8.11` | 13.0+ | [Paperback-iOS/app](https://github.com/Paperback-iOS/app/releases) |
+| [**Breeze**](https://kb01111.github.io/Sideload-Sources/apps/breeze.html) | Flutter manga and comic reader with plugin sources | `3.1.2` | 15.0+ | [breeze-project-org/Breeze](https://github.com/breeze-project-org/Breeze/releases) |
+| [**Paperback**](https://kb01111.github.io/Sideload-Sources/apps/paperback.html) | Manga reader — extensions, tracking &amp; downloads | `0.8.11` | 13.0+ | [Paperback-iOS/app](https://github.com/Paperback-iOS/app/releases) |
 <!-- CATALOG:END -->
 
 The table is generated from `source.json` by the updater. Each app name links to its static page on the catalog site. If a row looks wrong, the upstream release metadata is the source of truth.
@@ -208,3 +208,5 @@ If this source saved you a search, a broken download or a sketchy mirror, a star
 ## License
 
 The catalog tooling, documentation and generated metadata in this repository are released under the [MIT License](LICENSE). App packages remain the property of their upstream authors and are governed by their own licenses. This project is not affiliated with Apple, SideStore, AltStore, or any app vendor.
+
+<!-- seo-state:f80d4ac56346e46c -->
