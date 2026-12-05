@@ -138,6 +138,12 @@ def _https(value: Any) -> str:
     return text if text.startswith("https://") else ""
 
 
+def _github_download(value: Any) -> str:
+    """Only expose first-party GitHub Release assets as download links."""
+    url = _https(value)
+    return url if re.match(r"https://github\.com/[^/]+/[^/]+/releases/download/", url) else ""
+
+
 def _slug(value: Any) -> str:
     text = _text(value).lower().replace("&", " and ").replace("+", " plus ")
     text = re.sub(r"[^a-z0-9]+", "-", text).strip("-")
@@ -150,6 +156,8 @@ def app_slug_map(source: dict[str, Any]) -> dict[str, str]:
     used: set[str] = set()
     for app in source.get("apps", []):
         base = _slug(app.get("name"))
+        if base == "index":
+            base = "index-app"
         slug = base
         index = 2
         while slug in used:
@@ -190,7 +198,10 @@ def _category_key(app: dict[str, Any]) -> str:
 
 
 def _is_preview(app: dict[str, Any]) -> bool:
-    return "PRE-RELEASE" in _text(app.get("versionDescription")).upper()
+    blob = " ".join(
+        _text(app.get(key)) for key in ("versionDescription", "name", "subtitle")
+    ).upper()
+    return any(marker in blob for marker in ("PRE-RELEASE", "PREVIEW", "ALPHA", "BETA", "NIGHTLY"))
 
 
 def _parse_date(value: Any) -> datetime | None:
@@ -216,6 +227,21 @@ def _rfc3339(value: Any) -> str:
     if not parsed:
         return ""
     return parsed.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def _latest_source_timestamp(source: dict[str, Any]) -> str:
+    stamps = []
+    for app in source.get("apps", []):
+        parsed = _parse_date(app.get("versionDate"))
+        if parsed:
+            stamps.append(parsed)
+    for item in source.get("news", []):
+        parsed = _parse_date(item.get("date"))
+        if parsed:
+            stamps.append(parsed)
+    if not stamps:
+        return datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    return max(stamps).astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
 def _human_date(value: Any) -> str:
@@ -431,7 +457,7 @@ def _version_history(app: dict[str, Any]) -> str:
         return ""
     rows = []
     for version in versions[:10]:
-        download = _https(version.get("downloadURL"))
+        download = _github_download(version.get("downloadURL"))
         link = f'<a href="{_attr(download)}">IPA</a>' if download else "—"
         rows.append(
             "<tr>"
@@ -493,7 +519,7 @@ def render_app_page(app: dict[str, Any], source: dict[str, Any], slug: str, slug
     repo = _repo(app)
     repo_url = f"https://github.com/{repo}" if repo else ""
     release_url = f"{repo_url}/releases" if repo_url else ""
-    download = _https(app.get("downloadURL"))
+    download = _github_download(app.get("downloadURL"))
     canonical = f"{APPS_URL}{slug}.html"
     icon = _https(app.get("iconURL")) or OG_IMAGE_URL
     card = "summary" if icon != OG_IMAGE_URL else "summary_large_image"
@@ -624,7 +650,7 @@ def render_app_page(app: dict[str, Any], source: dict[str, Any], slug: str, slug
     </div>
   </section>
   <section class="section wrap">
-    <h2>More {_html(category_label.lower())}</h2>
+    <h2>More apps to explore</h2>
     <div class="related-grid">{_related_cards(app, source, slugs)}</div>
   </section>
 </main>
@@ -813,7 +839,7 @@ def sync_sitemap(source: dict[str, Any]) -> None:
 
 def sync_feed(source: dict[str, Any]) -> None:
     latest = _latest_source_date(source)
-    updated = f"{latest}T00:00:00Z"
+    updated = _latest_source_timestamp(source)
     items = []
     for index, item in enumerate(source.get("news", [])):
         title = _text(item.get("title")) or "Catalog update"
@@ -929,7 +955,7 @@ def stage_generated() -> None:
     """Stage generated assets for the catalog workflow's commit step."""
     if not os.environ.get("GITHUB_ACTIONS"):
         return
-    subprocess.run(
+    subprocess.run(  # nosec B603 B607 - git is provided by the Actions runner
         ["git", "add", "apps", "sitemap.xml", "feed.xml", "llms.txt", "index.html", "assets/site.webmanifest"],
         cwd=ROOT,
         check=False,
