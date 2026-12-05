@@ -503,6 +503,16 @@
       "minOSVersion": "14.0",
       "size": 1532047,
       "downloadURL": "https://github.com/Paisseon/Azula/releases/download/v1.0.1/Azula.ipa"
+    },
+    "shermanko/FullGram": {
+      "releaseId": 470611882,
+      "tag": "build-3861",
+      "assetId": 838015244,
+      "assetUpdatedAt": "2026-12-05T19:50:34Z",
+      "version": "13.3-3861",
+      "minOSVersion": "15.0",
+      "size": 83210313,
+      "downloadURL": "https://github.com/shermanko/FullGram/releases/download/build-3861/Telegram.ipa"
     }
   }
 }

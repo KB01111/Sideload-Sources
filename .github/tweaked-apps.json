@@ -584,6 +584,18 @@
       "category": "social",
       "primaryRepo": "BandarHL/BHInstagram",
       "primaryStateKey": "BandarHL/BHInstagram"
+    },
+    "fullgram": {
+      "name": "FullGram",
+      "bundleIdentifier": "com.shermanko.FullGram",
+      "developerName": "shermanko (FullGram)",
+      "subtitle": "Unofficial Telegram client — use a secondary account",
+      "localizedDescription": "WARNING: FullGram is an unofficial Telegram client, not affiliated with Telegram. Unofficial clients may violate Telegram's terms and put your account at risk, including limitation or banning — use a secondary account. It includes a plugin engine that can run downloaded Lua/Python/Rust code with access to profile fields, clipboard, chat actions and the network; install only plugins you trust. It also enables arbitrary network loads and sends your numeric Telegram ID and cosmetic settings to a third-party Cloudflare service. Builds are unsigned, and the developer notes that recent releases were not tested on a real iPhone. A static package review found only the expected Telegram frameworks and no hidden executables, but this is not a security audit. Source: https://github.com/shermanko/FullGram (no license file published).",
+      "iconURL": "https://github.com/shermanko.png",
+      "tintColor": "2AABEE",
+      "category": "social",
+      "primaryRepo": "shermanko/FullGram",
+      "primaryStateKey": "shermanko/FullGram"
     }
   },
   "projects": [
@@ -1169,6 +1181,19 @@
       "minimumIOSNote": "Read from the bundled app Info.plist.",
       "versionFromTag": true,
       "historyLimit": 1
+    },
+    {
+      "repo": "shermanko/FullGram",
+      "group": "fullgram",
+      "displayName": "FullGram",
+      "assetGlob": "Telegram.ipa",
+      "expectedBundleIdentifier": "com.shermanko.FullGram",
+      "releasePolicy": "latest-matching-release-ipa",
+      "description": "FullGram upstream release {tag}; embedded app version {embeddedVersion} (build {build}). Unofficial Telegram client; see the app description for account and plugin warnings.",
+      "minimumIOSNote": "Read from the bundled app Info.plist.",
+      "tagPattern": "^build-",
+      "versionTemplate": "{version}-{build}",
+      "historyLimit": 5
     }
   ]
 }

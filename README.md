@@ -4,13 +4,13 @@
 
 # Kevin's GitHub Sideload Source
 
-**47 sideloadable iOS apps. Every IPA comes directly from its upstream GitHub Release.**
+**48 sideloadable iOS apps. Every IPA comes directly from its upstream GitHub Release.**
 
 No repacks. No mystery mirrors. No account required to browse.
 
 **Jump to:** [Install](#add-the-source) · [Catalog](#catalog) · [Auto-updates](#how-automatic-updates-work) · [Safety](#safety-and-expectations) · [Contribute](#contributing)
 
-[![Apps](https://img.shields.io/badge/apps-47-0A84FF?style=for-the-badge)](source.json)
+[![Apps](https://img.shields.io/badge/apps-48-0A84FF?style=for-the-badge)](source.json)
 [![Auto-updated](https://img.shields.io/badge/catalog-auto--updated-30D158?style=for-the-badge)](.github/workflows/update-tweaked-apps.yml)
 [![Updater](https://img.shields.io/github/actions/workflow/status/KB01111/Sideload-Sources/update-tweaked-apps.yml?branch=main&label=updater&style=for-the-badge)](https://github.com/KB01111/Sideload-Sources/actions/workflows/update-tweaked-apps.yml)
 [![Validated](https://img.shields.io/github/actions/workflow/status/KB01111/Sideload-Sources/validate-catalog.yml?branch=main&label=catalog%20validated&style=for-the-badge)](https://github.com/KB01111/Sideload-Sources/actions/workflows/validate-catalog.yml)
@@ -44,7 +44,7 @@ After the catalog updates, refresh the Sources screen and tap **Update** when Si
 |---|---|
 | **First-party packages** | Every `downloadURL` points at the upstream project's own GitHub Release asset. This repo does not host or repack IPAs. |
 | **Metadata from the IPA** | Bundle ID, app version and minimum iOS version are read from the package's `Info.plist`, not guessed from a release tag. |
-| **Everything is tracked** | All 47 listings are covered by the scheduled updater, including the original "manual" entries. A changed upstream asset updates the catalog on its own. |
+| **Everything is tracked** | All 48 listings are covered by the scheduled updater, including the original "manual" entries. A changed upstream asset updates the catalog on its own. |
 | **Preview builds are labelled** | Alpha, beta, nightly and automated daily builds are clearly marked `PRE-RELEASE` in the source and in the catalog table. |
 | **Transparent discovery** | A separate daily workflow can add new apps that meet strict repository, release and IPA checks. Discovery is a heuristic, not a security audit. |
 | **Readable source** | `source.json` is plain JSON, the updater is Python, and every change is committed by GitHub Actions so you can inspect the diff. |
@@ -53,7 +53,7 @@ After the catalog updates, refresh the Sources screen and tap **Update** when Si
 
 - **Emulators and games:** Delta, Provenance, Provenance Alpha, UTM, UTM SE, PPSSPP, Dolphin (Beta), Pocket8, PojavLauncher, Husk, Madeira, Henge.
 - **Sideloading and developer tools:** SideStore, AltStore Classic, SideInstaller, Feather, LiveContainer, LBox, StikDebug, Code App, DebToIPA, ModMyIPA, Azula, Roam Control.
-- **Media, music and reading:** iTorrent, Spotube 5 (Legacy), Spotube 6, Yattee, YouTube mods (YouProEXTRA / YTKACE), TwitchMods, Discord mods (Unbound / KettuTweak), Twitter/X mods (BHTwitter + NeoFreeBird), BHInstagram, Apollo (Patched), Paperback, Breeze, Aidoku, Mirarr, AerioTV, AppDB.
+- **Media, music, reading and social:** iTorrent, Spotube 5 (Legacy), Spotube 6, Yattee, YouTube mods (YouProEXTRA / YTKACE), TwitchMods, Discord mods (Unbound / KettuTweak), Twitter/X mods (BHTwitter + NeoFreeBird), BHInstagram, FullGram (unofficial Telegram client), Apollo (Patched), Paperback, Breeze, Aidoku, Mirarr, AerioTV, AppDB.
 - **System customisation and utilities:** iSH, Cowabunga, Misaka, Reynard Browser, MusicDL, TwinDesk, GuoApp.
 - **Automatically discovered:** MusicDL, TwinDesk, Aidoku, Husk, Madeira and GuoApp were added by the daily discovery workflow and are now tracked like every other listing.
 
@@ -61,7 +61,7 @@ After the catalog updates, refresh the Sources screen and tap **Update** when Si
 
 ## Catalog
 
-The catalog currently contains **47 entries** across seven categories. Everything below is generated from `source.json` by the updater.
+The catalog currently contains **48 entries** across seven categories. Everything below is generated from `source.json` by the updater.
 
 <!-- CATALOG:START -->
 | App | What it is | Version | Min iOS | Upstream |
@@ -116,6 +116,7 @@ The catalog currently contains **47 entries** across seven categories. Everythin
 | **Apollo (Patched)** | Reddit's Apollo — revived with custom API key (tweaked) | `1.15.11-0.1.3` | 15.0+ | [ichitaso/ApolloPatcher](https://github.com/ichitaso/ApolloPatcher/releases) |
 | **BHInstagram** | Modified Instagram with ad blocking and media downloads (tweaked) | `1.2` | 15.1+ | [BandarHL/BHInstagram](https://github.com/BandarHL/BHInstagram/releases) |
 | **Discord Mods (Unbound / KettuTweak)** | Choose a community-modified Discord build | `355.0_1.13.1` | 16.0+ | [marioparaschiv/unbound](https://github.com/marioparaschiv/unbound/releases) |
+| **FullGram** | Unofficial Telegram client — use a secondary account | `13.3-3861` | 15.0+ | [shermanko/FullGram](https://github.com/shermanko/FullGram/releases) |
 | **Twitter/X Mods (BHTwitter + NeoFreeBird)** | Modified X/Twitter builds with ad blocking and downloads | `7.4.0` | 15.0+ | [NeoFreeBird/app](https://github.com/NeoFreeBird/app/releases) |
 | **Books & reading** | | | | |
 | **Breeze** | Flutter manga and comic reader with plugin sources | `3.1.2` | 15.0+ | [breeze-project-org/Breeze](https://github.com/breeze-project-org/Breeze/releases) |
@@ -157,6 +158,7 @@ At most two apps are added per run. Discovery does **not** malware-scan packages
 Sideloading means running software outside the App Store. That carries real trade-offs:
 
 - **Modified clients** such as BHInstagram, TwitchMods, Discord mods, YouTube mods and Twitter/X mods can break when the upstream service changes, and may violate the service's terms. Use a secondary account where possible.
+- **FullGram** is an unofficial Telegram client. Telegram's terms may prohibit it, and using it could put your account at risk — use a secondary account. Its plugin engine can run downloaded Lua/Python/Rust code with access to profile, clipboard, chat and network features, so only install plugins you trust. It also sends your numeric Telegram ID and cosmetic settings to a third-party Cloudflare service. Recent builds were not tested on a real iPhone by the developer.
 - **Emulators** require your own ROMs. **IPTV and media apps** require your own authorized sources.
 - **Preview builds** can be unstable. Check the minimum iOS version in the catalog before installing.
 - **No security audit** is implied by inclusion. The catalog verifies package metadata and upstream provenance, not the absence of malicious code.

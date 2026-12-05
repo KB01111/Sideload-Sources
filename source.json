@@ -1,8 +1,8 @@
 {
   "name": "Kevin's GitHub Sideload Source",
   "identifier": "com.kevin.legit-github-sideload",
-  "subtitle": "47 direct GitHub Release IPAs — emulators, tweaked apps and dev tools, auto-updated",
-  "description": "SideStore/AltStore source with 47 direct upstream GitHub Release IPAs. Emulators, open-source apps, modified clients and developer tools — every package links to its original GitHub release, with no repacks. Alpha, beta and nightly builds are labelled previews. All listings are checked by a scheduled updater. Add via SideStore: Settings > Sources > Add Source > https://kb01111.github.io/Sideload-Sources/source.json",
+  "subtitle": "48 direct GitHub Release IPAs — emulators, tweaked apps and dev tools, auto-updated",
+  "description": "SideStore/AltStore source with 48 direct upstream GitHub Release IPAs. Emulators, open-source apps, modified clients and developer tools — every package links to its original GitHub release, with no repacks. Alpha, beta and nightly builds are labelled previews. All listings are checked by a scheduled updater. Add via SideStore: Settings > Sources > Add Source > https://kb01111.github.io/Sideload-Sources/source.json",
   "iconURL": "https://github.com/KB01111.png",
   "website": "https://kb01111.github.io/Sideload-Sources/",
   "sourceURL": "https://kb01111.github.io/Sideload-Sources/source.json",
@@ -1728,6 +1728,37 @@
           "downloadURL": "https://github.com/BandarHL/BHInstagram/releases/download/1.2/bhinsta_sideloaded.ipa",
           "localizedDescription": "BHInstagram upstream release 1.2; embedded app version 1.2. Requires iOS 15.1 or later.",
           "minOSVersion": "15.1"
+        }
+      ]
+    },
+    {
+      "name": "FullGram",
+      "bundleIdentifier": "com.shermanko.FullGram",
+      "developerName": "shermanko (FullGram)",
+      "subtitle": "Unofficial Telegram client — use a secondary account",
+      "localizedDescription": "WARNING: FullGram is an unofficial Telegram client, not affiliated with Telegram. Unofficial clients may violate Telegram's terms and put your account at risk, including limitation or banning — use a secondary account. It includes a plugin engine that can run downloaded Lua/Python/Rust code with access to profile fields, clipboard, chat actions and the network; install only plugins you trust. It also enables arbitrary network loads and sends your numeric Telegram ID and cosmetic settings to a third-party Cloudflare service. Builds are unsigned, and the developer notes that recent releases were not tested on a real iPhone. A static package review found only the expected Telegram frameworks and no hidden executables, but this is not a security audit. Source: https://github.com/shermanko/FullGram (no license file published).",
+      "iconURL": "https://github.com/shermanko.png",
+      "tintColor": "2AABEE",
+      "category": "social",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": []
+      },
+      "screenshots": [],
+      "version": "13.3-3861",
+      "versionDate": "2026-12-05T19:50:35Z",
+      "versionDescription": "FullGram upstream release build-3861; embedded app version 13.3 (build 3861). Unofficial Telegram client; see the app description for account and plugin warnings. Requires iOS 15.0 or later.",
+      "downloadURL": "https://github.com/shermanko/FullGram/releases/download/build-3861/Telegram.ipa",
+      "size": 83210313,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "13.3-3861",
+          "date": "2026-12-05T19:50:35Z",
+          "size": 83210313,
+          "downloadURL": "https://github.com/shermanko/FullGram/releases/download/build-3861/Telegram.ipa",
+          "localizedDescription": "FullGram upstream release build-3861; embedded app version 13.3 (build 3861). Unofficial Telegram client; see the app description for account and plugin warnings. Requires iOS 15.0 or later.",
+          "minOSVersion": "15.0"
         }
       ]
     }
