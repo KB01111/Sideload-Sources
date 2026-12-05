@@ -147,11 +147,11 @@
     "LiveContainer/LiveContainer": {
       "releaseId": 210969496,
       "tag": "nightly",
-      "assetId": 799719807,
-      "assetUpdatedAt": "2026-11-27T08:54:38Z",
-      "version": "3.8.14",
+      "assetId": 835469895,
+      "assetUpdatedAt": "2026-12-05T05:58:10Z",
+      "version": "3.8.15",
       "minOSVersion": "15.0",
-      "size": 5042963,
+      "size": 3073442,
       "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa"
     },
     "SideStore/SideStore": {

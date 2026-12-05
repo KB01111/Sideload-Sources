@@ -328,13 +328,21 @@
       "iconURL": "https://github.com/LiveContainer.png",
       "tintColor": "AF52DE",
       "category": "utilities",
-      "size": 5042963,
-      "version": "3.8.14",
-      "versionDate": "2026-11-27T08:54:38Z",
-      "versionDescription": "LiveContainer upstream release nightly; embedded app version 3.8.14. Requires iOS 15.0 or later.",
+      "size": 3073442,
+      "version": "3.8.15",
+      "versionDate": "2026-12-05T05:58:10Z",
+      "versionDescription": "LiveContainer upstream release nightly; embedded app version 3.8.15. Requires iOS 15.0 or later.",
       "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
       "minOSVersion": "15.0",
       "versions": [
+        {
+          "version": "3.8.15",
+          "date": "2026-12-05T05:58:10Z",
+          "size": 3073442,
+          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
+          "localizedDescription": "LiveContainer upstream release nightly; embedded app version 3.8.15. Requires iOS 15.0 or later.",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "3.8.14",
           "date": "2026-11-27T08:54:38Z",
@@ -1726,6 +1734,16 @@
   ],
   "news": [
     {
+      "title": "Upstream update: LiveContainer 3.8.15",
+      "identifier": "auto-LiveContainer-LiveContainer-835469895",
+      "caption": "Detected official release nightly from LiveContainer/LiveContainer. The IPA reports app version 3.8.15 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-05T05:58:10Z",
+      "tintColor": "AF52DE",
+      "imageURL": "https://github.com/LiveContainer.png",
+      "notify": true,
+      "url": "https://github.com/LiveContainer/LiveContainer/releases/tag/nightly"
+    },
+    {
       "title": "Upstream update: MusicDL 1.0.0",
       "identifier": "auto-guohuiyuan-go-music-dl-832996076",
       "caption": "Detected official release v1.1.8 from guohuiyuan/go-music-dl. The IPA reports app version 1.0.0 and requires iOS 13.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
@@ -2014,16 +2032,6 @@
       "imageURL": "https://github.com/marioparaschiv.png",
       "notify": true,
       "url": "https://github.com/C0C0B01/KettuTweak/releases/tag/v305.1"
-    },
-    {
-      "title": "Upstream update: Unbound 354.0_1.11.0",
-      "identifier": "auto-marioparaschiv-unbound-765944131",
-      "caption": "Detected official release loader-latest from marioparaschiv/unbound. The IPA reports app version 354.0_1.11.0 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-11-19T02:47:15Z",
-      "tintColor": "5865F2",
-      "imageURL": "https://github.com/marioparaschiv.png",
-      "notify": true,
-      "url": "https://github.com/marioparaschiv/unbound/releases/tag/loader-latest"
     }
   ],
   "headerURL": "https://kb01111.github.io/Sideload-Sources/assets/og-image.png"

@@ -87,7 +87,7 @@ The catalog currently contains **47 entries** across seven categories. Everythin
 | **iSH** | Linux shell on iOS - Alpine via usermode x86 emulation | `1.3.3` | 11.0+ | [ish-app/ish](https://github.com/ish-app/ish/releases) |
 | **iTorrent** | Torrent client for iOS 16+ | `2.3.0` | 16.0+ | [XITRIX/iTorrent](https://github.com/XITRIX/iTorrent/releases) |
 | **LBox** | SwiftUI repo manager for LiveContainer (NEW 2025) | `1.2` | 17.6+ | [Lolendor/LBox](https://github.com/Lolendor/LBox/releases) |
-| **LiveContainer** | Run iOS apps without installing them | `3.8.14` | 15.0+ | [LiveContainer/LiveContainer](https://github.com/LiveContainer/LiveContainer/releases) |
+| **LiveContainer** | Run iOS apps without installing them | `3.8.15` | 15.0+ | [LiveContainer/LiveContainer](https://github.com/LiveContainer/LiveContainer/releases) |
 | **Misaka** | iOS &amp; tvOS customisation for KFD &amp; MDC — successor to Cowabunga | `8.2.4 Beta` | 15.0+ | [straight-tamago/misaka](https://github.com/straight-tamago/misaka/releases) |
 | **ModMyIPA** | Duplicate any IPA — install multiple copies side-by-side | `1.0` | 14.0+ | [powenn/ModMyIPA](https://github.com/powenn/ModMyIPA/releases) |
 | **Reynard Browser** | Gecko-based browser for iOS 13+ | `0.23.3` | 13.0+ | [minh-ton/reynard-browser](https://github.com/minh-ton/reynard-browser/releases) |
