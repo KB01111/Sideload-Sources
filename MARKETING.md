@@ -53,6 +53,7 @@ Use the catalog site as the link in posts, not the raw `source.json`, unless the
 | `victordedomenico/awesome-altstore` | [PR #17 open](https://github.com/victordedomenico/awesome-altstore/pull/17) | Adds one Sources line; format is one source per line, alphabetized by URL. |
 | `zKevinLy/aiostore` | [PR #2 open](https://github.com/zKevinLy/aiostore/pull/2) | Adds an external source entry. Their workflow re-mirrors the JSON into `sources/` and merges it into `store.json`; it does not rehost the IPAs. |
 | `luh-99/SideStoreAndAltStore-Sources` | [PR #2 open](https://github.com/luh-99/SideStoreAndAltStore-Sources/pull/2) | README link only. The repo asks for PRs but is not actively maintained. |
+| `CaseyCZ/iOS-Hub` | [PR #5 open](https://github.com/CaseyCZ/iOS-Hub/pull/5) | Adds a `public-metadata` registry entry and matching compliance row. The catalog checks source availability every six hours and does not rehost IPAs. |
 | `SideStore/default-sources` | Not submitted | Official in-app recommended-sources list. It is curated by SideTeam and this catalog contains modified clients, so it is not an appropriate unsolicited submission. |
 | GitHub topics and repo description | Updated 2026-12-05 | Description says 48 apps; topics include `sidestore-source`, `altstore-source`, `tweaked-apps` and `ios-emulators`. |
 | r/sideloaded | Draft ready | Check the current rules and use the maintainer disclosure. |
@@ -186,5 +187,6 @@ The site is generated as static HTML so crawlers do not need JavaScript:
 | 2026-12-05 | `awesome-altstore` | https://github.com/victordedomenico/awesome-altstore/pull/17 | Open |
 | 2026-12-05 | `zKevinLy/aiostore` | https://github.com/zKevinLy/aiostore/pull/2 | Open |
 | 2026-12-05 | `luh-99/SideStoreAndAltStore-Sources` | https://github.com/luh-99/SideStoreAndAltStore-Sources/pull/2 | Open |
+| 2026-12-05 | `CaseyCZ/iOS-Hub` | https://github.com/CaseyCZ/iOS-Hub/pull/5 | Open |
 | 2026-12-05 | GitHub repository topics | Repository settings | Done |
 | — | Reddit / Discord | Copy above | Not posted yet |
