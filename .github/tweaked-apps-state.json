@@ -31,14 +31,14 @@
       "downloadURL": "https://github.com/C0C0B01/KettuTweak/releases/download/v305.1/KettuTweak.ipa"
     },
     "guohuiyuan/go-music-dl": {
-      "releaseId": 469425834,
-      "tag": "v1.1.8",
-      "assetId": 832996076,
-      "assetUpdatedAt": "2026-12-04T16:33:55Z",
+      "releaseId": 470435664,
+      "tag": "v1.1.9",
+      "assetId": 837204493,
+      "assetUpdatedAt": "2026-12-05T15:36:24Z",
       "version": "1.0.0",
       "minOSVersion": "13.0",
-      "size": 15520999,
-      "downloadURL": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.8/music-dl-ios-unsigned.ipa"
+      "size": 15530502,
+      "downloadURL": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.9/music-dl-ios-unsigned.ipa"
     },
     "InukaAsith/TwinDesk": {
       "releaseId": 468542303,

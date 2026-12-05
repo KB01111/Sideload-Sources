@@ -1304,18 +1304,18 @@
       },
       "screenshots": [],
       "version": "1.0.0",
-      "versionDate": "2026-12-04T16:33:55Z",
-      "versionDescription": "Automatically tracked IPA from guohuiyuan/go-music-dl, upstream release v1.1.8 (embedded app version 1.0.0). Requires iOS 13.0 or later.",
-      "downloadURL": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.8/music-dl-ios-unsigned.ipa",
-      "size": 15520999,
+      "versionDate": "2026-12-05T15:36:24Z",
+      "versionDescription": "Automatically tracked IPA from guohuiyuan/go-music-dl, upstream release v1.1.9 (embedded app version 1.0.0). Requires iOS 13.0 or later.",
+      "downloadURL": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.9/music-dl-ios-unsigned.ipa",
+      "size": 15530502,
       "minOSVersion": "13.0",
       "versions": [
         {
           "version": "1.0.0",
-          "date": "2026-12-04T16:33:55Z",
-          "size": 15520999,
-          "downloadURL": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.8/music-dl-ios-unsigned.ipa",
-          "localizedDescription": "Automatically tracked IPA from guohuiyuan/go-music-dl, upstream release v1.1.8 (embedded app version 1.0.0). Requires iOS 13.0 or later.",
+          "date": "2026-12-05T15:36:24Z",
+          "size": 15530502,
+          "downloadURL": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.9/music-dl-ios-unsigned.ipa",
+          "localizedDescription": "Automatically tracked IPA from guohuiyuan/go-music-dl, upstream release v1.1.9 (embedded app version 1.0.0). Requires iOS 13.0 or later.",
           "minOSVersion": "13.0"
         }
       ]
@@ -1734,6 +1734,16 @@
   ],
   "news": [
     {
+      "title": "Upstream update: MusicDL 1.0.0",
+      "identifier": "auto-guohuiyuan-go-music-dl-837204493",
+      "caption": "Detected official release v1.1.9 from guohuiyuan/go-music-dl. The IPA reports app version 1.0.0 and requires iOS 13.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
+      "date": "2026-12-05T15:36:24Z",
+      "tintColor": "4455AA",
+      "imageURL": "https://raw.githubusercontent.com/guohuiyuan/go-music-dl/main/internal/web/templates/static/images/icon.png",
+      "notify": true,
+      "url": "https://github.com/guohuiyuan/go-music-dl/releases/tag/v1.1.9"
+    },
+    {
       "title": "Upstream update: LiveContainer 3.8.15",
       "identifier": "auto-LiveContainer-LiveContainer-835469895",
       "caption": "Detected official release nightly from LiveContainer/LiveContainer. The IPA reports app version 3.8.15 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
@@ -2022,16 +2032,6 @@
       "imageURL": "https://github.com/marioparaschiv.png",
       "notify": true,
       "url": "https://github.com/marioparaschiv/unbound/releases/tag/loader-latest"
-    },
-    {
-      "title": "Upstream update: KettuTweak 305.1",
-      "identifier": "auto-C0C0B01-KettuTweak-369656140",
-      "caption": "Detected official release v305.1 from C0C0B01/KettuTweak. The IPA reports app version 305.1 and requires iOS 15.1. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
-      "date": "2026-03-08T22:04:51Z",
-      "tintColor": "5865F2",
-      "imageURL": "https://github.com/marioparaschiv.png",
-      "notify": true,
-      "url": "https://github.com/C0C0B01/KettuTweak/releases/tag/v305.1"
     }
   ],
   "headerURL": "https://kb01111.github.io/Sideload-Sources/assets/og-image.png"
