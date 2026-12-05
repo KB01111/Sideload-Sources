@@ -8,7 +8,7 @@
 
 No repacks. No mystery mirrors. No account required to browse.
 
-**Jump to:** [Install](#add-the-source) · [Catalog](#catalog) · [Auto-updates](#how-automatic-updates-work) · [Safety](#safety-and-expectations) · [Contribute](#contributing)
+**Jump to:** [Install](#add-the-source) · [Browse all 48 apps](https://kb01111.github.io/Sideload-Sources/apps/) · [Catalog](#catalog) · [Auto-updates](#how-automatic-updates-work) · [Safety](#safety-and-expectations) · [Contribute](#contributing)
 
 [![Apps](https://img.shields.io/badge/apps-48-0A84FF?style=for-the-badge)](source.json)
 [![Auto-updated](https://img.shields.io/badge/catalog-auto--updated-30D158?style=for-the-badge)](.github/workflows/update-tweaked-apps.yml)
@@ -58,6 +58,15 @@ After the catalog updates, refresh the Sources screen and tap **Update** when Si
 - **Automatically discovered:** MusicDL, TwinDesk, Aidoku, Husk, Madeira and GuoApp were added by the daily discovery workflow and are now tracked like every other listing.
 
 > Homebrew, emulator ROMs, IPTV playlists and other media are **not** included. Bring your own legally obtained content.
+
+## Browse every app page
+
+The [catalog site](https://kb01111.github.io/Sideload-Sources/) is searchable, and every listing also has a static page with package details, version history, install steps and a direct link to its upstream release:
+
+- [Browse all 48 apps](https://kb01111.github.io/Sideload-Sources/apps/) — grouped by category.
+- [Games & emulators](https://kb01111.github.io/Sideload-Sources/apps/#games) · [Utilities](https://kb01111.github.io/Sideload-Sources/apps/#utilities) · [Developer tools](https://kb01111.github.io/Sideload-Sources/apps/#developer) · [Entertainment](https://kb01111.github.io/Sideload-Sources/apps/#entertainment) · [Music](https://kb01111.github.io/Sideload-Sources/apps/#music) · [Social](https://kb01111.github.io/Sideload-Sources/apps/#social) · [Books & reading](https://kb01111.github.io/Sideload-Sources/apps/#books).
+- [Atom feed](https://kb01111.github.io/Sideload-Sources/feed.xml) — new and refreshed listings.
+- [`llms.txt`](https://kb01111.github.io/Sideload-Sources/llms.txt) — a compact summary for assistants and crawlers.
 
 ## Catalog
 
@@ -123,7 +132,17 @@ The catalog currently contains **48 entries** across seven categories. Everythin
 | **Paperback** | Manga reader — extensions, tracking &amp; downloads | `0.8.11` | 13.0+ | [Paperback-iOS/app](https://github.com/Paperback-iOS/app/releases) |
 <!-- CATALOG:END -->
 
-The table is generated from `source.json` by the updater. If a row looks wrong, the upstream release metadata is the source of truth.
+The table is generated from `source.json` by the updater. Each app name links to its static page on the catalog site. If a row looks wrong, the upstream release metadata is the source of truth.
+
+## Find and share the source
+
+The canonical catalog is [kb01111.github.io/Sideload-Sources](https://kb01111.github.io/Sideload-Sources/). The source URL to add in SideStore or AltStore is:
+
+```text
+https://kb01111.github.io/Sideload-Sources/source.json
+```
+
+If you maintain a SideStore/AltStore directory, community wiki or open-source list, submissions are welcome. [MARKETING.md](MARKETING.md) has the current submission checklist, ready-to-adapt copy, and a list of places this source should **not** be submitted (mirror/rehost sites that repackage IPAs). Nothing here is paid placement; a directory listing is not implied until it is actually published.
 
 ## How automatic updates work
 
@@ -173,6 +192,10 @@ Found a broken link or a great open-source iOS app that publishes its own IPA on
 - [Open a pull request](https://github.com/KB01111/Sideload-Sources/pulls)
 
 Please include the upstream repository, the release page, the exact IPA asset and (if known) the bundle ID and minimum iOS version. Apps that only distribute through TestFlight, the App Store or a third-party mirror are out of scope.
+
+After changing `source.json` or the tracker config, run `python scripts/catalog_docs.py` to regenerate the README table, app pages, sitemap, feed and `llms.txt`. The validation workflow checks that those generated files are in sync.
+
+See [MARKETING.md](MARKETING.md) for directory submissions, community posts and SEO maintenance notes.
 
 ## Star this repo
 

@@ -7,11 +7,14 @@
 <meta name="description" content="A SideStore and AltStore source with 48 sideloadable iOS apps. Every IPA links directly to the developer's own GitHub Release. Emulators, open-source apps, tweaked clients and developer tools — auto-updated every six hours."/>
 <meta name="keywords" content="SideStore source, AltStore source, sideload iOS, IPA, GitHub Releases, iOS emulators, open source iOS apps, sideloading"/>
 <meta name="author" content="KB01111"/>
+<meta name="robots" content="index,follow,max-image-preview:large"/>
 <meta name="theme-color" content="#0A84FF"/>
 <link rel="canonical" href="https://kb01111.github.io/Sideload-Sources/"/>
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml"/>
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png"/>
 <link rel="manifest" href="assets/site.webmanifest"/>
+<link rel="alternate" type="application/atom+xml" title="Catalog updates" href="feed.xml"/>
+<link rel="alternate" type="application/json" title="SideStore/AltStore source" href="source.json"/>
 
 <meta property="og:type" content="website"/>
 <meta property="og:site_name" content="Kevin's GitHub Sideload Source"/>
@@ -19,24 +22,44 @@
 <meta property="og:description" content="48 sideloadable iOS apps. Every IPA comes directly from its upstream GitHub Release. Auto-updated every six hours."/>
 <meta property="og:url" content="https://kb01111.github.io/Sideload-Sources/"/>
 <meta property="og:image" content="https://kb01111.github.io/Sideload-Sources/assets/og-image.png"/>
+<meta property="og:image:alt" content="Kevin's GitHub Sideload Source — direct GitHub Release IPAs"/>
 <meta property="og:image:width" content="1200"/>
 <meta property="og:image:height" content="630"/>
 <meta name="twitter:card" content="summary_large_image"/>
 <meta name="twitter:title" content="Kevin's GitHub Sideload Source"/>
 <meta name="twitter:description" content="48 sideloadable iOS apps. Every IPA comes directly from its upstream GitHub Release."/>
 <meta name="twitter:image" content="https://kb01111.github.io/Sideload-Sources/assets/og-image.png"/>
+<meta name="twitter:image:alt" content="Kevin's GitHub Sideload Source — direct GitHub Release IPAs"/>
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
-  "name": "Kevin's GitHub Sideload Source",
-  "applicationCategory": "UtilitiesApplication",
-  "operatingSystem": "iOS, iPadOS",
-  "description": "A SideStore and AltStore source with 48 sideloadable iOS apps. Every IPA links directly to the developer's own GitHub Release.",
-  "url": "https://kb01111.github.io/Sideload-Sources/",
-  "downloadUrl": "https://kb01111.github.io/Sideload-Sources/source.json",
-  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://kb01111.github.io/Sideload-Sources/#website",
+      "name": "Kevin's GitHub Sideload Source",
+      "url": "https://kb01111.github.io/Sideload-Sources/",
+      "description": "A SideStore and AltStore source for sideloadable iOS apps. Every IPA links directly to the developer's own GitHub Release, with no repacks or mirrors.",
+      "inLanguage": "en",
+      "publisher": { "@type": "Organization", "name": "KB01111", "url": "https://github.com/KB01111" },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": { "@type": "EntryPoint", "urlTemplate": "https://kb01111.github.io/Sideload-Sources/?q={search_term_string}" },
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "Does this repo host the IPAs?", "acceptedAnswer": { "@type": "Answer", "text": "No. Every downloadURL points to the upstream project's GitHub Release asset. This repo hosts the catalog metadata, the updater and this site." } },
+        { "@type": "Question", "name": "Why does an update not appear in SideStore?", "acceptedAnswer": { "@type": "Answer", "text": "SideStore and AltStore compare the source version with the installed app's version. Some upstreams rebuild an IPA without changing CFBundleShortVersionString. In that case the catalog is refreshed, but you may need to reinstall that build manually. The news feed notes this when it happens." } },
+        { "@type": "Question", "name": "Are these apps safe?", "acceptedAnswer": { "@type": "Answer", "text": "Inclusion means the package came from the upstream project's own GitHub Release and passed metadata checks. It is not a malware scan or endorsement. Modified clients and emulators carry additional compatibility, account and legal considerations. Review the upstream project before installing." } },
+        { "@type": "Question", "name": "Can two modified apps with the same bundle ID coexist?", "acceptedAnswer": { "@type": "Answer", "text": "No. Listings that reuse a stock bundle ID such as YouTube, Twitch, Discord, X/Twitter or Instagram replace the App Store copy and cannot coexist with another copy of that app. The catalog groups those variants under one listing." } },
+        { "@type": "Question", "name": "How do I submit an app?", "acceptedAnswer": { "@type": "Answer", "text": "Open a submit-app issue with the upstream repository, release page and IPA asset. Apps must publish a first-party IPA on GitHub Releases. TestFlight-only and third-party mirrors are out of scope." } }
+      ]
+    }
+  ]
 }
 </script>
 
@@ -270,6 +293,7 @@ footer{border-top:1px solid var(--border);margin-top:34px;padding:30px 0 36px;co
     </a>
     <nav class="header-nav" aria-label="Primary">
       <a href="#catalog">Catalog</a>
+      <a href="apps/">All apps</a>
       <a class="hide-mobile" href="#why">Why this source</a>
       <a class="hide-mobile" href="#how">How it works</a>
       <a href="https://github.com/KB01111/Sideload-Sources" target="_blank" rel="noopener">GitHub ↗</a>
@@ -294,7 +318,7 @@ footer{border-top:1px solid var(--border);margin-top:34px;padding:30px 0 36px;co
           <code id="sourceUrl">https://kb01111.github.io/Sideload-Sources/source.json</code>
           <button class="copy" id="copySource" type="button">Copy source URL</button>
         </div>
-        <div class="hero-note"><span class="dot"></span> Emulators, open-source apps, tweaked clients and dev tools. <strong>Preview builds labelled.</strong></div>
+        <div class="hero-note"><span class="dot"></span> Emulators, open-source apps, tweaked clients and dev tools. <strong>Preview builds labelled.</strong> <a href="apps/">Browse all apps →</a></div>
       </div>
       <div class="hero-visual">
         <div class="phone" aria-hidden="true">
@@ -331,7 +355,10 @@ footer{border-top:1px solid var(--border);margin-top:34px;padding:30px 0 36px;co
         <h2>Catalog</h2>
         <p class="section-sub" id="resultCount" aria-live="polite">Loading the catalog…</p>
       </div>
-      <a class="btn ghost small" href="source.json" target="_blank" rel="noopener">Raw source.json ↗</a>
+      <div style="display:flex;gap:8px;flex-wrap:wrap">
+        <a class="btn ghost small" href="apps/">All app pages ↗</a>
+        <a class="btn ghost small" href="source.json" target="_blank" rel="noopener">Raw source.json ↗</a>
+      </div>
     </div>
     <div class="controls">
       <label class="search">
@@ -374,7 +401,7 @@ footer{border-top:1px solid var(--border);margin-top:34px;padding:30px 0 36px;co
     </ol>
   </section>
 
-  <section class="section wrap">
+  <section class="section wrap" id="safety">
     <h2>Questions</h2>
     <div class="faq">
       <details><summary>Does this repo host the IPAs?</summary><p>No. Every <code>downloadURL</code> points to the upstream project's GitHub Release asset. This repo hosts the catalog metadata, the updater and this site.</p></details>
@@ -400,7 +427,9 @@ footer{border-top:1px solid var(--border);margin-top:34px;padding:30px 0 36px;co
         <p class="disclaimer">Not affiliated with Apple, SideStore, AltStore or any app vendor. App packages remain the property of their upstream authors and are governed by their own licenses. Sideloading is your choice; review each upstream project before installing.</p>
       </div>
       <div class="footer-links">
+        <a href="apps/">All apps</a>
         <a href="source.json">source.json</a>
+        <a href="feed.xml">Feed</a>
         <a href="README.md">README</a>
         <a href="https://github.com/KB01111/Sideload-Sources">GitHub</a>
         <a href="https://github.com/KB01111/Sideload-Sources/issues/new?template=submit-app.yml">Submit an app</a>
@@ -652,12 +681,24 @@ footer{border-top:1px solid var(--border);margin-top:34px;padding:30px 0 36px;co
     if (meta) meta.setAttribute("content", `A SideStore and AltStore source with ${apps.length} sideloadable iOS apps. Every IPA links directly to the developer's own GitHub Release.`);
   }
 
+  function syncQueryParam() {
+    if (!window.history || !window.history.replaceState) return;
+    const params = new URLSearchParams(window.location.search);
+    const query = state.query.trim();
+    if (query) params.set("q", query);
+    else params.delete("q");
+    const search = params.toString();
+    const next = `${window.location.pathname}${search ? `?${search}` : ""}${window.location.hash}`;
+    window.history.replaceState(null, "", next);
+  }
+
   function setupControls() {
     const search = $("search");
     const sort = $("sort");
     if (search) {
       search.addEventListener("input", () => {
         state.query = search.value || "";
+        syncQueryParam();
         renderApps();
       });
     }
@@ -710,6 +751,12 @@ footer{border-top:1px solid var(--border);margin-top:34px;padding:30px 0 36px;co
       const data = await response.json();
       const apps = Array.isArray(data.apps) ? data.apps : [];
       state.apps = apps;
+      const initialQuery = (new URLSearchParams(window.location.search).get("q") || "").trim();
+      if (initialQuery) {
+        state.query = initialQuery;
+        const search = $("search");
+        if (search) search.value = initialQuery;
+      }
       const featuredIds = Array.isArray(data.featuredApps) ? data.featuredApps : [];
       state.featured = featuredIds.map((id) => apps.find((app) => app.bundleIdentifier === id)).filter(Boolean);
       renderPhone();
