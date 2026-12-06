@@ -87,17 +87,17 @@
       "iconURL": "https://github.com/Provenance-Emu.png",
       "tintColor": "6E5CE6",
       "category": "games",
-      "size": 790090535,
+      "size": 790168543,
       "version": "3.4.0",
-      "versionDate": "2026-12-03T19:12:48Z",
+      "versionDate": "2026-12-06T04:52:56Z",
       "versionDescription": "Provenance Alpha upstream release alpha; embedded app version 3.4.0. Requires iOS 17.0 or later.",
       "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
       "minOSVersion": "17.0",
       "versions": [
         {
           "version": "3.4.0",
-          "date": "2026-12-03T19:12:48Z",
-          "size": 790090535,
+          "date": "2026-12-06T04:52:56Z",
+          "size": 790168543,
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
           "localizedDescription": "Provenance Alpha upstream release alpha; embedded app version 3.4.0. Requires iOS 17.0 or later.",
           "minOSVersion": "17.0"
@@ -1154,18 +1154,18 @@
       },
       "screenshots": [],
       "version": "32.3",
-      "versionDate": "2026-12-03T17:04:08Z",
-      "versionDescription": "TwitchAdBlock fork v32.3-0.1.30; bundled Twitch 32.3. No-plugins IPA. Requires iOS 16.4 or later.",
-      "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.3-0.1.30/tv.twitch-32.3-TwitchAdBlock-0.1.30-no-plugins.ipa",
-      "size": 187014852,
+      "versionDate": "2026-12-06T06:10:24Z",
+      "versionDescription": "TwitchAdBlock fork v32.3-0.1.31; bundled Twitch 32.3. No-plugins IPA. Requires iOS 16.4 or later.",
+      "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.3-0.1.31/tv.twitch-32.3-TwitchAdBlock-0.1.31-no-plugins.ipa",
+      "size": 187050211,
       "minOSVersion": "16.4",
       "versions": [
         {
           "version": "32.3",
-          "date": "2026-12-03T17:04:08Z",
-          "size": 187014852,
-          "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.3-0.1.30/tv.twitch-32.3-TwitchAdBlock-0.1.30-no-plugins.ipa",
-          "localizedDescription": "TwitchAdBlock fork v32.3-0.1.30; bundled Twitch 32.3. No-plugins IPA. Requires iOS 16.4 or later.",
+          "date": "2026-12-06T06:10:24Z",
+          "size": 187050211,
+          "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.3-0.1.31/tv.twitch-32.3-TwitchAdBlock-0.1.31-no-plugins.ipa",
+          "localizedDescription": "TwitchAdBlock fork v32.3-0.1.31; bundled Twitch 32.3. No-plugins IPA. Requires iOS 16.4 or later.",
           "minOSVersion": "16.4"
         },
         {
@@ -1590,13 +1590,21 @@
         "privacy": []
       },
       "screenshots": [],
-      "version": "3.1.2",
-      "versionDate": "2026-12-01T15:26:28Z",
-      "versionDescription": "Breeze upstream release v3.1.2; embedded app version 3.1.2. Requires iOS 15.0 or later.",
-      "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.2/Breeze-iOS-v3.1.2.ipa",
-      "size": 27840901,
+      "version": "3.1.3",
+      "versionDate": "2026-12-06T05:42:29Z",
+      "versionDescription": "Breeze upstream release v3.1.3; embedded app version 3.1.3. Requires iOS 15.0 or later.",
+      "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.3/Breeze-iOS-v3.1.3.ipa",
+      "size": 28853719,
       "minOSVersion": "15.0",
       "versions": [
+        {
+          "version": "3.1.3",
+          "date": "2026-12-06T05:42:29Z",
+          "size": 28853719,
+          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.3/Breeze-iOS-v3.1.3.ipa",
+          "localizedDescription": "Breeze upstream release v3.1.3; embedded app version 3.1.3. Requires iOS 15.0 or later.",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "3.1.2",
           "date": "2026-12-01T15:26:28Z",
@@ -1764,6 +1772,36 @@
     }
   ],
   "news": [
+    {
+      "title": "Upstream update: Provenance Alpha 3.4.0",
+      "identifier": "auto-Provenance-Emu-Provenance-839531577",
+      "caption": "Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
+      "date": "2026-12-06T04:52:56Z",
+      "tintColor": "6E5CE6",
+      "imageURL": "https://github.com/Provenance-Emu.png",
+      "notify": true,
+      "url": "https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"
+    },
+    {
+      "title": "Upstream update: TwitchMods 32.3",
+      "identifier": "auto-gunnerkidBT-TwitchAdBlock-839735842",
+      "caption": "Detected official release v32.3-0.1.31 from gunnerkidBT/TwitchAdBlock. The IPA reports app version 32.3 and requires iOS 16.4. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
+      "date": "2026-12-06T06:10:24Z",
+      "tintColor": "9146FF",
+      "imageURL": "https://github.com/gunnerkidBT.png",
+      "notify": true,
+      "url": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/tag/v32.3-0.1.31"
+    },
+    {
+      "title": "Upstream update: Breeze 3.1.3",
+      "identifier": "auto-breeze-project-org-Breeze-839665303",
+      "caption": "Detected official release v3.1.3 from breeze-project-org/Breeze. The IPA reports app version 3.1.3 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-06T05:42:29Z",
+      "tintColor": "FF9F0A",
+      "imageURL": "https://github.com/breeze-project-org.png",
+      "notify": true,
+      "url": "https://github.com/breeze-project-org/Breeze/releases/tag/v3.1.3"
+    },
     {
       "title": "Upstream update: MusicDL 1.0.0",
       "identifier": "auto-guohuiyuan-go-music-dl-837204493",
@@ -2029,36 +2067,6 @@
       "identifier": "auto-marioparaschiv-unbound-785371070",
       "caption": "Detected official release loader-latest from marioparaschiv/unbound. The IPA reports app version 355.0_1.12.4 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
       "date": "2026-11-24T02:23:10Z",
-      "tintColor": "5865F2",
-      "imageURL": "https://github.com/marioparaschiv.png",
-      "notify": true,
-      "url": "https://github.com/marioparaschiv/unbound/releases/tag/loader-latest"
-    },
-    {
-      "title": "Upstream update: Unbound 354.0_1.12.4",
-      "identifier": "auto-marioparaschiv-unbound-781682679",
-      "caption": "Detected official release discord-354.0-ios from marioparaschiv/unbound. The IPA reports app version 354.0_1.12.4 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-11-23T05:36:28Z",
-      "tintColor": "5865F2",
-      "imageURL": "https://github.com/marioparaschiv.png",
-      "notify": true,
-      "url": "https://github.com/marioparaschiv/unbound/releases/tag/discord-354.0-ios"
-    },
-    {
-      "title": "Upstream update: Unbound 354.0_1.12.2",
-      "identifier": "auto-marioparaschiv-unbound-777783440",
-      "caption": "Detected official release loader-latest from marioparaschiv/unbound. The IPA reports app version 354.0_1.12.2 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-11-22T03:49:08Z",
-      "tintColor": "5865F2",
-      "imageURL": "https://github.com/marioparaschiv.png",
-      "notify": true,
-      "url": "https://github.com/marioparaschiv/unbound/releases/tag/loader-latest"
-    },
-    {
-      "title": "Upstream update: Unbound 354.0_1.12.0",
-      "identifier": "auto-marioparaschiv-unbound-777095862",
-      "caption": "Detected official release loader-latest from marioparaschiv/unbound. The IPA reports app version 354.0_1.12.0 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-11-21T22:42:24Z",
       "tintColor": "5865F2",
       "imageURL": "https://github.com/marioparaschiv.png",
       "notify": true,

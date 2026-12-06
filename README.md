@@ -128,7 +128,7 @@ The catalog currently contains **48 entries** across seven categories. Everythin
 | [**FullGram**](https://kb01111.github.io/Sideload-Sources/apps/fullgram.html) | Unofficial Telegram client — use a secondary account | `13.3-3861` | 15.0+ | [shermanko/FullGram](https://github.com/shermanko/FullGram/releases) |
 | [**Twitter/X Mods (BHTwitter + NeoFreeBird)**](https://kb01111.github.io/Sideload-Sources/apps/twitter-x-mods-bhtwitter-plus-neofreebird.html) | Modified X/Twitter builds with ad blocking and downloads | `7.4.0` | 15.0+ | [NeoFreeBird/app](https://github.com/NeoFreeBird/app/releases) |
 | **Books & reading** | | | | |
-| [**Breeze**](https://kb01111.github.io/Sideload-Sources/apps/breeze.html) | Flutter manga and comic reader with plugin sources | `3.1.2` | 15.0+ | [breeze-project-org/Breeze](https://github.com/breeze-project-org/Breeze/releases) |
+| [**Breeze**](https://kb01111.github.io/Sideload-Sources/apps/breeze.html) | Flutter manga and comic reader with plugin sources | `3.1.3` | 15.0+ | [breeze-project-org/Breeze](https://github.com/breeze-project-org/Breeze/releases) |
 | [**Paperback**](https://kb01111.github.io/Sideload-Sources/apps/paperback.html) | Manga reader — extensions, tracking &amp; downloads | `0.8.11` | 13.0+ | [Paperback-iOS/app](https://github.com/Paperback-iOS/app/releases) |
 <!-- CATALOG:END -->
 
@@ -209,4 +209,4 @@ If this source saved you a search, a broken download or a sketchy mirror, a star
 
 The catalog tooling, documentation and generated metadata in this repository are released under the [MIT License](LICENSE). App packages remain the property of their upstream authors and are governed by their own licenses. This project is not affiliated with Apple, SideStore, AltStore, or any app vendor.
 
-<!-- seo-state:73cb38712ec6e715 -->
+<!-- seo-state:73cf8d853a3bd3fa -->

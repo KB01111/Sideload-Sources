@@ -5,12 +5,36 @@
   <id>https://kb01111.github.io/Sideload-Sources/feed.xml</id>
   <link href="https://kb01111.github.io/Sideload-Sources/feed.xml" rel="self"/>
   <link href="https://kb01111.github.io/Sideload-Sources/" rel="alternate" type="text/html"/>
-  <updated>2026-12-05T19:50:35Z</updated>
+  <updated>2026-12-06T06:10:24Z</updated>
   <author><name>KB01111</name><uri>https://github.com/KB01111</uri></author>
   <icon>https://kb01111.github.io/Sideload-Sources/assets/og-image.png</icon>
   <logo>https://kb01111.github.io/Sideload-Sources/assets/og-image.png</logo>
   <rights>Catalog metadata under the MIT License; apps remain under their upstream licenses.</rights>
   <generator uri="https://github.com/KB01111/Sideload-Sources">catalog_docs.py</generator>
+  <entry>
+    <title>Upstream update: Provenance Alpha 3.4.0</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-Provenance-Emu-Provenance-839531577</id>
+    <link href="https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"/>
+    <updated>2026-12-06T04:52:56Z</updated>
+    <summary>Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.</summary>
+    <category term="catalog-update"/>
+  </entry>
+  <entry>
+    <title>Upstream update: TwitchMods 32.3</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-gunnerkidBT-TwitchAdBlock-839735842</id>
+    <link href="https://github.com/gunnerkidBT/TwitchAdBlock/releases/tag/v32.3-0.1.31"/>
+    <updated>2026-12-06T06:10:24Z</updated>
+    <summary>Detected official release v32.3-0.1.31 from gunnerkidBT/TwitchAdBlock. The IPA reports app version 32.3 and requires iOS 16.4. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.</summary>
+    <category term="catalog-update"/>
+  </entry>
+  <entry>
+    <title>Upstream update: Breeze 3.1.3</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-breeze-project-org-Breeze-839665303</id>
+    <link href="https://github.com/breeze-project-org/Breeze/releases/tag/v3.1.3"/>
+    <updated>2026-12-06T05:42:29Z</updated>
+    <summary>Detected official release v3.1.3 from breeze-project-org/Breeze. The IPA reports app version 3.1.3 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
+    <category term="catalog-update"/>
+  </entry>
   <entry>
     <title>Upstream update: MusicDL 1.0.0</title>
     <id>https://kb01111.github.io/Sideload-Sources/news/auto-guohuiyuan-go-music-dl-837204493</id>
@@ -225,30 +249,6 @@
     <link href="https://github.com/marioparaschiv/unbound/releases/tag/loader-latest"/>
     <updated>2026-11-24T02:23:10Z</updated>
     <summary>Detected official release loader-latest from marioparaschiv/unbound. The IPA reports app version 355.0_1.12.4 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
-    <category term="catalog-update"/>
-  </entry>
-  <entry>
-    <title>Upstream update: Unbound 354.0_1.12.4</title>
-    <id>https://kb01111.github.io/Sideload-Sources/news/auto-marioparaschiv-unbound-781682679</id>
-    <link href="https://github.com/marioparaschiv/unbound/releases/tag/discord-354.0-ios"/>
-    <updated>2026-11-23T05:36:28Z</updated>
-    <summary>Detected official release discord-354.0-ios from marioparaschiv/unbound. The IPA reports app version 354.0_1.12.4 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
-    <category term="catalog-update"/>
-  </entry>
-  <entry>
-    <title>Upstream update: Unbound 354.0_1.12.2</title>
-    <id>https://kb01111.github.io/Sideload-Sources/news/auto-marioparaschiv-unbound-777783440</id>
-    <link href="https://github.com/marioparaschiv/unbound/releases/tag/loader-latest"/>
-    <updated>2026-11-22T03:49:08Z</updated>
-    <summary>Detected official release loader-latest from marioparaschiv/unbound. The IPA reports app version 354.0_1.12.2 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
-    <category term="catalog-update"/>
-  </entry>
-  <entry>
-    <title>Upstream update: Unbound 354.0_1.12.0</title>
-    <id>https://kb01111.github.io/Sideload-Sources/news/auto-marioparaschiv-unbound-777095862</id>
-    <link href="https://github.com/marioparaschiv/unbound/releases/tag/loader-latest"/>
-    <updated>2026-11-21T22:42:24Z</updated>
-    <summary>Detected official release loader-latest from marioparaschiv/unbound. The IPA reports app version 354.0_1.12.0 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
     <category term="catalog-update"/>
   </entry>
 </feed>
