@@ -415,13 +415,13 @@
       "downloadURL": "https://github.com/BandarHL/BHInstagram/releases/download/1.2/bhinsta_sideloaded.ipa"
     },
     "Provenance-Emu/Provenance#alpha": {
-      "releaseId": 471657370,
+      "releaseId": 471838940,
       "tag": "alpha",
-      "assetId": 843158806,
-      "assetUpdatedAt": "2026-12-07T00:19:38Z",
+      "assetId": 843988306,
+      "assetUpdatedAt": "2026-12-07T05:10:53Z",
       "version": "3.4.0",
       "minOSVersion": "17.0",
-      "size": 790217721,
+      "size": 790194445,
       "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa"
     },
     "utmapp/UTM#hv": {
