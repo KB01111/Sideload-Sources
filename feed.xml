@@ -5,12 +5,36 @@
   <id>https://kb01111.github.io/Sideload-Sources/feed.xml</id>
   <link href="https://kb01111.github.io/Sideload-Sources/feed.xml" rel="self"/>
   <link href="https://kb01111.github.io/Sideload-Sources/" rel="alternate" type="text/html"/>
-  <updated>2026-12-07T05:11:34Z</updated>
+  <updated>2026-12-07T12:12:39Z</updated>
   <author><name>KB01111</name><uri>https://github.com/KB01111</uri></author>
   <icon>https://kb01111.github.io/Sideload-Sources/assets/og-image.png</icon>
   <logo>https://kb01111.github.io/Sideload-Sources/assets/og-image.png</logo>
   <rights>Catalog metadata under the MIT License; apps remain under their upstream licenses.</rights>
   <generator uri="https://github.com/KB01111/Sideload-Sources">catalog_docs.py</generator>
+  <entry>
+    <title>Upstream update: Provenance Alpha 3.4.0</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-Provenance-Emu-Provenance-845399586</id>
+    <link href="https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"/>
+    <updated>2026-12-07T12:12:39Z</updated>
+    <summary>Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.</summary>
+    <category term="catalog-update"/>
+  </entry>
+  <entry>
+    <title>Upstream update: YouProEXTRA 21.49.5</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-mrdrvt99-YouProEXTRA-844788867</id>
+    <link href="https://github.com/mrdrvt99/YouProEXTRA/releases/tag/ytl-ipa8"/>
+    <updated>2026-12-07T09:28:54Z</updated>
+    <summary>Detected official release ytl-ipa8 from mrdrvt99/YouProEXTRA. The IPA reports app version 21.49.5 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
+    <category term="catalog-update"/>
+  </entry>
+  <entry>
+    <title>Upstream update: SideInstaller 2.4.2</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-FrizzleM-SideInstaller-844772629</id>
+    <link href="https://github.com/FrizzleM/SideInstaller/releases/tag/v2.4.2"/>
+    <updated>2026-12-07T09:15:00Z</updated>
+    <summary>Detected official release v2.4.2 from FrizzleM/SideInstaller. The IPA reports app version 2.4.2 and requires iOS 17.4. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
+    <category term="catalog-update"/>
+  </entry>
   <entry>
     <title>Upstream update: Provenance Alpha 3.4.0</title>
     <id>https://kb01111.github.io/Sideload-Sources/news/auto-Provenance-Emu-Provenance-843988306</id>
@@ -225,30 +249,6 @@
     <link href="https://github.com/Aidoku/Aidoku/releases/tag/v0.9.1"/>
     <updated>2026-11-30T19:57:32Z</updated>
     <summary>Added from Aidoku/Aidoku after it met the repository and release filters (4839 GitHub stars). The embedded app version is 0.9.1 and requires iOS 15.0. This is an automated discovery, not a security audit.</summary>
-    <category term="catalog-update"/>
-  </entry>
-  <entry>
-    <title>New automatically discovered app: TwinDesk</title>
-    <id>https://kb01111.github.io/Sideload-Sources/news/discovery-inukaasith-twindesk</id>
-    <link href="https://github.com/InukaAsith/TwinDesk/releases/tag/v3.2.1"/>
-    <updated>2026-11-15T04:43:39Z</updated>
-    <summary>Added from InukaAsith/TwinDesk after it met the repository and release filters (5221 GitHub stars). The embedded app version is 3.2.1 and requires iOS 16.0. This is an automated discovery, not a security audit.</summary>
-    <category term="catalog-update"/>
-  </entry>
-  <entry>
-    <title>New automatically discovered app: MusicDL</title>
-    <id>https://kb01111.github.io/Sideload-Sources/news/discovery-guohuiyuan-go-music-dl</id>
-    <link href="https://github.com/guohuiyuan/go-music-dl/releases/tag/v1.1.8"/>
-    <updated>2026-11-30T04:11:14Z</updated>
-    <summary>Added from guohuiyuan/go-music-dl after it met the repository and release filters (6985 GitHub stars). The embedded app version is 1.0.0 and requires iOS 13.0. This is an automated discovery, not a security audit.</summary>
-    <category term="catalog-update"/>
-  </entry>
-  <entry>
-    <title>Upstream update: Unbound 355.0_1.13.1</title>
-    <id>https://kb01111.github.io/Sideload-Sources/news/auto-marioparaschiv-unbound-804683786</id>
-    <link href="https://github.com/marioparaschiv/unbound/releases/tag/loader-latest"/>
-    <updated>2026-11-28T13:33:28Z</updated>
-    <summary>Detected official release loader-latest from marioparaschiv/unbound. The IPA reports app version 355.0_1.13.1 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
     <category term="catalog-update"/>
   </entry>
 </feed>

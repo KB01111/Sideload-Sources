@@ -265,14 +265,14 @@
       "downloadURL": "https://github.com/yattee/yattee/releases/download/2.0.0-beta.278/Yattee-2.0.0-iOS.ipa"
     },
     "mrdrvt99/YouProEXTRA": {
-      "releaseId": 466742835,
-      "tag": "ytl-ipa7",
-      "assetId": 823620343,
-      "assetUpdatedAt": "2026-12-02T18:59:00Z",
-      "version": "21.47.6",
+      "releaseId": 472049626,
+      "tag": "ytl-ipa8",
+      "assetId": 844788867,
+      "assetUpdatedAt": "2026-12-07T09:19:41Z",
+      "version": "21.49.5",
       "minOSVersion": "17.0",
-      "size": 154843952,
-      "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa7/YouTubePlus_21.47.6_6.0.1.ipa"
+      "size": 156325581,
+      "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa8/YouTubePlus_21.49.5_6.0.1.ipa"
     },
     "itzzace/ytkace": {
       "releaseId": 466664456,
@@ -345,14 +345,14 @@
       "downloadURL": "https://github.com/altstoreio/AltStore/releases/download/v2.3/AltStore_Classic_Notarized_2_3.ipa"
     },
     "FrizzleM/SideInstaller": {
-      "releaseId": 468881376,
-      "tag": "v2.4.1",
-      "assetId": 831236031,
-      "assetUpdatedAt": "2026-12-04T08:36:12Z",
-      "version": "2.4.1",
+      "releaseId": 472044591,
+      "tag": "v2.4.2",
+      "assetId": 844772629,
+      "assetUpdatedAt": "2026-12-07T09:14:59Z",
+      "version": "2.4.2",
       "minOSVersion": "17.4",
-      "size": 11996821,
-      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.4.1/SideInstaller.ipa"
+      "size": 12014652,
+      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.4.2/SideInstaller.ipa"
     },
     "Leviidev/Henge": {
       "releaseId": 441067590,
@@ -415,13 +415,13 @@
       "downloadURL": "https://github.com/BandarHL/BHInstagram/releases/download/1.2/bhinsta_sideloaded.ipa"
     },
     "Provenance-Emu/Provenance#alpha": {
-      "releaseId": 471838940,
+      "releaseId": 472247413,
       "tag": "alpha",
-      "assetId": 843988306,
-      "assetUpdatedAt": "2026-12-07T05:10:53Z",
+      "assetId": 845399586,
+      "assetUpdatedAt": "2026-12-07T12:12:29Z",
       "version": "3.4.0",
       "minOSVersion": "17.0",
-      "size": 790194445,
+      "size": 787187965,
       "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa"
     },
     "utmapp/UTM#hv": {

@@ -87,17 +87,17 @@
       "iconURL": "https://github.com/Provenance-Emu.png",
       "tintColor": "6E5CE6",
       "category": "games",
-      "size": 790194445,
+      "size": 787187965,
       "version": "3.4.0",
-      "versionDate": "2026-12-07T05:11:34Z",
+      "versionDate": "2026-12-07T12:12:39Z",
       "versionDescription": "Provenance Alpha upstream release alpha; embedded app version 3.4.0. Requires iOS 17.0 or later.",
       "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
       "minOSVersion": "17.0",
       "versions": [
         {
           "version": "3.4.0",
-          "date": "2026-12-07T05:11:34Z",
-          "size": 790194445,
+          "date": "2026-12-07T12:12:39Z",
+          "size": 787187965,
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
           "localizedDescription": "Provenance Alpha upstream release alpha; embedded app version 3.4.0. Requires iOS 17.0 or later.",
           "minOSVersion": "17.0"
@@ -818,19 +818,19 @@
       "iconURL": "https://github.com/mrdrvt99.png",
       "tintColor": "FF0000",
       "category": "entertainment",
-      "size": 154843952,
-      "version": "21.47.6",
-      "versionDate": "2026-12-02T20:50:50Z",
-      "versionDescription": "YouProEXTRA / YouTubePlus ytl-ipa7 on YouTube 21.47.6. Requires iOS 17.0 or later.",
-      "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa7/YouTubePlus_21.47.6_6.0.1.ipa",
+      "size": 156325581,
+      "version": "21.49.5",
+      "versionDate": "2026-12-07T09:28:54Z",
+      "versionDescription": "YouProEXTRA / YouTubePlus ytl-ipa8 on YouTube 21.49.5. Requires iOS 17.0 or later.",
+      "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa8/YouTubePlus_21.49.5_6.0.1.ipa",
       "minOSVersion": "17.0",
       "versions": [
         {
-          "version": "21.47.6",
-          "date": "2026-12-02T20:50:50Z",
-          "size": 154843952,
-          "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa7/YouTubePlus_21.47.6_6.0.1.ipa",
-          "localizedDescription": "YouProEXTRA / YouTubePlus ytl-ipa7 on YouTube 21.47.6. Requires iOS 17.0 or later.",
+          "version": "21.49.5",
+          "date": "2026-12-07T09:28:54Z",
+          "size": 156325581,
+          "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa8/YouTubePlus_21.49.5_6.0.1.ipa",
+          "localizedDescription": "YouProEXTRA / YouTubePlus ytl-ipa8 on YouTube 21.49.5. Requires iOS 17.0 or later.",
           "minOSVersion": "17.0"
         },
         {
@@ -840,6 +840,14 @@
           "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa5/YouTubePlus_20.21.6_6.0.1.ipa",
           "localizedDescription": "YouProEXTRA / YouTubePlus ytl-ipa5 on YouTube 20.21.6. Requires iOS 15.0 or later.",
           "minOSVersion": "15.0"
+        },
+        {
+          "version": "21.47.6",
+          "date": "2026-12-02T20:50:50Z",
+          "size": 154843952,
+          "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa7/YouTubePlus_21.47.6_6.0.1.ipa",
+          "localizedDescription": "YouProEXTRA / YouTubePlus ytl-ipa7 on YouTube 21.47.6. Requires iOS 17.0 or later.",
+          "minOSVersion": "17.0"
         },
         {
           "version": "1.2.0",
@@ -1520,13 +1528,21 @@
         "privacy": []
       },
       "screenshots": [],
-      "version": "2.4.1",
-      "versionDate": "2026-12-04T08:36:13Z",
-      "versionDescription": "SideInstaller upstream release v2.4.1; embedded app version 2.4.1. Requires iOS 17.4 or later.",
-      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.4.1/SideInstaller.ipa",
-      "size": 11996821,
+      "version": "2.4.2",
+      "versionDate": "2026-12-07T09:15:00Z",
+      "versionDescription": "SideInstaller upstream release v2.4.2; embedded app version 2.4.2. Requires iOS 17.4 or later.",
+      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.4.2/SideInstaller.ipa",
+      "size": 12014652,
       "minOSVersion": "17.4",
       "versions": [
+        {
+          "version": "2.4.2",
+          "date": "2026-12-07T09:15:00Z",
+          "size": 12014652,
+          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.4.2/SideInstaller.ipa",
+          "localizedDescription": "SideInstaller upstream release v2.4.2; embedded app version 2.4.2. Requires iOS 17.4 or later.",
+          "minOSVersion": "17.4"
+        },
         {
           "version": "2.4.1",
           "date": "2026-12-04T08:36:13Z",
@@ -1788,6 +1804,36 @@
     }
   ],
   "news": [
+    {
+      "title": "Upstream update: Provenance Alpha 3.4.0",
+      "identifier": "auto-Provenance-Emu-Provenance-845399586",
+      "caption": "Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
+      "date": "2026-12-07T12:12:39Z",
+      "tintColor": "6E5CE6",
+      "imageURL": "https://github.com/Provenance-Emu.png",
+      "notify": true,
+      "url": "https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"
+    },
+    {
+      "title": "Upstream update: YouProEXTRA 21.49.5",
+      "identifier": "auto-mrdrvt99-YouProEXTRA-844788867",
+      "caption": "Detected official release ytl-ipa8 from mrdrvt99/YouProEXTRA. The IPA reports app version 21.49.5 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-07T09:28:54Z",
+      "tintColor": "FF0000",
+      "imageURL": "https://github.com/mrdrvt99.png",
+      "notify": true,
+      "url": "https://github.com/mrdrvt99/YouProEXTRA/releases/tag/ytl-ipa8"
+    },
+    {
+      "title": "Upstream update: SideInstaller 2.4.2",
+      "identifier": "auto-FrizzleM-SideInstaller-844772629",
+      "caption": "Detected official release v2.4.2 from FrizzleM/SideInstaller. The IPA reports app version 2.4.2 and requires iOS 17.4. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-07T09:15:00Z",
+      "tintColor": "00C7BE",
+      "imageURL": "https://github.com/FrizzleM.png",
+      "notify": true,
+      "url": "https://github.com/FrizzleM/SideInstaller/releases/tag/v2.4.2"
+    },
     {
       "title": "Upstream update: Provenance Alpha 3.4.0",
       "identifier": "auto-Provenance-Emu-Provenance-843988306",
@@ -2057,36 +2103,6 @@
       "imageURL": "https://github.com/Aidoku.png",
       "notify": false,
       "url": "https://github.com/Aidoku/Aidoku/releases/tag/v0.9.1"
-    },
-    {
-      "title": "New automatically discovered app: TwinDesk",
-      "identifier": "discovery-inukaasith-twindesk",
-      "caption": "Added from InukaAsith/TwinDesk after it met the repository and release filters (5221 GitHub stars). The embedded app version is 3.2.1 and requires iOS 16.0. This is an automated discovery, not a security audit.",
-      "date": "2026-11-15T04:43:39Z",
-      "tintColor": "4455AA",
-      "imageURL": "https://github.com/InukaAsith.png",
-      "notify": false,
-      "url": "https://github.com/InukaAsith/TwinDesk/releases/tag/v3.2.1"
-    },
-    {
-      "title": "New automatically discovered app: MusicDL",
-      "identifier": "discovery-guohuiyuan-go-music-dl",
-      "caption": "Added from guohuiyuan/go-music-dl after it met the repository and release filters (6985 GitHub stars). The embedded app version is 1.0.0 and requires iOS 13.0. This is an automated discovery, not a security audit.",
-      "date": "2026-11-30T04:11:14Z",
-      "tintColor": "4455AA",
-      "imageURL": "https://github.com/guohuiyuan.png",
-      "notify": false,
-      "url": "https://github.com/guohuiyuan/go-music-dl/releases/tag/v1.1.8"
-    },
-    {
-      "title": "Upstream update: Unbound 355.0_1.13.1",
-      "identifier": "auto-marioparaschiv-unbound-804683786",
-      "caption": "Detected official release loader-latest from marioparaschiv/unbound. The IPA reports app version 355.0_1.13.1 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-11-28T13:33:28Z",
-      "tintColor": "5865F2",
-      "imageURL": "https://github.com/marioparaschiv.png",
-      "notify": true,
-      "url": "https://github.com/marioparaschiv/unbound/releases/tag/loader-latest"
     }
   ],
   "headerURL": "https://kb01111.github.io/Sideload-Sources/assets/og-image.png"
