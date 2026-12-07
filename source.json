@@ -87,17 +87,17 @@
       "iconURL": "https://github.com/Provenance-Emu.png",
       "tintColor": "6E5CE6",
       "category": "games",
-      "size": 787187965,
+      "size": 793504398,
       "version": "3.4.0",
-      "versionDate": "2026-12-07T12:12:39Z",
+      "versionDate": "2026-12-07T14:15:28Z",
       "versionDescription": "Provenance Alpha upstream release alpha; embedded app version 3.4.0. Requires iOS 17.0 or later.",
       "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
       "minOSVersion": "17.0",
       "versions": [
         {
           "version": "3.4.0",
-          "date": "2026-12-07T12:12:39Z",
-          "size": 787187965,
+          "date": "2026-12-07T14:15:28Z",
+          "size": 793504398,
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
           "localizedDescription": "Provenance Alpha upstream release alpha; embedded app version 3.4.0. Requires iOS 17.0 or later.",
           "minOSVersion": "17.0"
@@ -834,6 +834,14 @@
           "minOSVersion": "17.0"
         },
         {
+          "version": "1.2.1",
+          "date": "2026-12-07T17:57:10Z",
+          "size": 145151766,
+          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.2.1/YTKACE_1.2.1_YouTube_21.49.5.ipa",
+          "localizedDescription": "YTKACE v1.2.1 on YouTube 21.49.5. Requires iOS 17.0 or later.",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "20.21.6",
           "date": "2026-12-02T20:56:32Z",
           "size": 124943168,
@@ -865,15 +873,6 @@
           "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.1.4/YTKACE_1.1.4_YouTube_21.42.4.ipa",
           "localizedDescription": "YTKACE 1.1.4 on YouTube 21.42.4. Requires iOS 17 or later.",
           "minOSVersion": "17.0"
-        },
-        {
-          "version": "21.33.6",
-          "buildVersion": "21.33.6",
-          "date": "2026-10-25T17:33:06Z",
-          "size": 134178929,
-          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.1.4/YTKACE_1.1.4_YouTube_iOS16_21.33.6.ipa",
-          "localizedDescription": "YTKACE 1.1.4 iOS 16-compatible build on YouTube 21.33.6. Requires iOS 16 or later.",
-          "minOSVersion": "16.0"
         }
       ],
       "appPermissions": {
@@ -1806,6 +1805,26 @@
   "news": [
     {
       "title": "Upstream update: Provenance Alpha 3.4.0",
+      "identifier": "auto-Provenance-Emu-Provenance-845867951",
+      "caption": "Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
+      "date": "2026-12-07T14:15:28Z",
+      "tintColor": "6E5CE6",
+      "imageURL": "https://github.com/Provenance-Emu.png",
+      "notify": true,
+      "url": "https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"
+    },
+    {
+      "title": "Upstream update: YTKACE 1.2.1",
+      "identifier": "auto-itzzace-ytkace-846749445",
+      "caption": "Detected official release v1.2.1 from itzzace/ytkace. The IPA reports app version 1.2.1 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-07T17:57:10Z",
+      "tintColor": "FF0000",
+      "imageURL": "https://github.com/mrdrvt99.png",
+      "notify": true,
+      "url": "https://github.com/itzzace/ytkace/releases/tag/v1.2.1"
+    },
+    {
+      "title": "Upstream update: Provenance Alpha 3.4.0",
       "identifier": "auto-Provenance-Emu-Provenance-845399586",
       "caption": "Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
       "date": "2026-12-07T12:12:39Z",
@@ -2083,26 +2102,6 @@
       "imageURL": "https://github.com/willfaust.png",
       "notify": false,
       "url": "https://github.com/willfaust/Madeira/releases/tag/v0.2.0"
-    },
-    {
-      "title": "New automatically discovered app: Husk",
-      "identifier": "discovery-leviidev-husk",
-      "caption": "Added from Leviidev/Husk after it met the repository and release filters (3639 GitHub stars). The embedded app version is 3.4 and requires iOS 15.5. This is an automated discovery, not a security audit.",
-      "date": "2026-11-05T03:33:53Z",
-      "tintColor": "4455AA",
-      "imageURL": "https://github.com/Leviidev.png",
-      "notify": false,
-      "url": "https://github.com/Leviidev/Husk/releases/tag/3.4"
-    },
-    {
-      "title": "New automatically discovered app: Aidoku",
-      "identifier": "discovery-aidoku-aidoku",
-      "caption": "Added from Aidoku/Aidoku after it met the repository and release filters (4839 GitHub stars). The embedded app version is 0.9.1 and requires iOS 15.0. This is an automated discovery, not a security audit.",
-      "date": "2026-11-30T19:57:32Z",
-      "tintColor": "4455AA",
-      "imageURL": "https://github.com/Aidoku.png",
-      "notify": false,
-      "url": "https://github.com/Aidoku/Aidoku/releases/tag/v0.9.1"
     }
   ],
   "headerURL": "https://kb01111.github.io/Sideload-Sources/assets/og-image.png"

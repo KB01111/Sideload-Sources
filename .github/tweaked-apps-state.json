@@ -275,14 +275,14 @@
       "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa8/YouTubePlus_21.49.5_6.0.1.ipa"
     },
     "itzzace/ytkace": {
-      "releaseId": 466664456,
-      "tag": "v1.2.0",
-      "assetId": 823341804,
-      "assetUpdatedAt": "2026-12-02T17:35:51Z",
-      "version": "1.2.0",
+      "releaseId": 472693222,
+      "tag": "v1.2.1",
+      "assetId": 846749445,
+      "assetUpdatedAt": "2026-12-07T17:57:09Z",
+      "version": "1.2.1",
       "minOSVersion": "17.0",
-      "size": 143520669,
-      "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.2.0/YTKACE_1.2.0_YouTube_21.47.6.ipa"
+      "size": 145151766,
+      "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.2.1/YTKACE_1.2.1_YouTube_21.49.5.ipa"
     },
     "sourcelocation/DebToIPA": {
       "releaseId": 80245362,
@@ -415,13 +415,13 @@
       "downloadURL": "https://github.com/BandarHL/BHInstagram/releases/download/1.2/bhinsta_sideloaded.ipa"
     },
     "Provenance-Emu/Provenance#alpha": {
-      "releaseId": 472247413,
+      "releaseId": 472398569,
       "tag": "alpha",
-      "assetId": 845399586,
-      "assetUpdatedAt": "2026-12-07T12:12:29Z",
+      "assetId": 845867951,
+      "assetUpdatedAt": "2026-12-07T14:15:18Z",
       "version": "3.4.0",
       "minOSVersion": "17.0",
-      "size": 787187965,
+      "size": 793504398,
       "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa"
     },
     "utmapp/UTM#hv": {
