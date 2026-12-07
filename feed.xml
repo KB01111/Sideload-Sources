@@ -5,12 +5,28 @@
   <id>https://kb01111.github.io/Sideload-Sources/feed.xml</id>
   <link href="https://kb01111.github.io/Sideload-Sources/feed.xml" rel="self"/>
   <link href="https://kb01111.github.io/Sideload-Sources/" rel="alternate" type="text/html"/>
-  <updated>2026-12-06T10:07:14Z</updated>
+  <updated>2026-12-07T00:19:52Z</updated>
   <author><name>KB01111</name><uri>https://github.com/KB01111</uri></author>
   <icon>https://kb01111.github.io/Sideload-Sources/assets/og-image.png</icon>
   <logo>https://kb01111.github.io/Sideload-Sources/assets/og-image.png</logo>
   <rights>Catalog metadata under the MIT License; apps remain under their upstream licenses.</rights>
   <generator uri="https://github.com/KB01111/Sideload-Sources">catalog_docs.py</generator>
+  <entry>
+    <title>Upstream update: Provenance Alpha 3.4.0</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-Provenance-Emu-Provenance-843158806</id>
+    <link href="https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"/>
+    <updated>2026-12-07T00:19:52Z</updated>
+    <summary>Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.</summary>
+    <category term="catalog-update"/>
+  </entry>
+  <entry>
+    <title>Upstream update: Reynard Browser 0.24.3</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-minh-ton-reynard-browser-842034306</id>
+    <link href="https://github.com/minh-ton/reynard-browser/releases/tag/0.24.3"/>
+    <updated>2026-12-06T23:57:57Z</updated>
+    <summary>Detected official release 0.24.3 from minh-ton/reynard-browser. The IPA reports app version 0.24.3 and requires iOS 13.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
+    <category term="catalog-update"/>
+  </entry>
   <entry>
     <title>Upstream update: Provenance Alpha 3.4.0</title>
     <id>https://kb01111.github.io/Sideload-Sources/news/auto-Provenance-Emu-Provenance-839902422</id>
@@ -233,22 +249,6 @@
     <link href="https://github.com/marioparaschiv/unbound/releases/tag/loader-latest"/>
     <updated>2026-11-26T19:39:30Z</updated>
     <summary>Detected official release loader-latest from marioparaschiv/unbound. The IPA reports app version 355.0_1.13.0 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
-    <category term="catalog-update"/>
-  </entry>
-  <entry>
-    <title>Upstream update: Unbound 355.0_1.12.9</title>
-    <id>https://kb01111.github.io/Sideload-Sources/news/auto-marioparaschiv-unbound-796794716</id>
-    <link href="https://github.com/marioparaschiv/unbound/releases/tag/loader-latest"/>
-    <updated>2026-11-26T16:40:58Z</updated>
-    <summary>Detected official release loader-latest from marioparaschiv/unbound. The IPA reports app version 355.0_1.12.9 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
-    <category term="catalog-update"/>
-  </entry>
-  <entry>
-    <title>Upstream update: Unbound 355.0_1.12.7</title>
-    <id>https://kb01111.github.io/Sideload-Sources/news/auto-marioparaschiv-unbound-795723702</id>
-    <link href="https://github.com/marioparaschiv/unbound/releases/tag/loader-latest"/>
-    <updated>2026-11-26T12:09:27Z</updated>
-    <summary>Detected official release loader-latest from marioparaschiv/unbound. The IPA reports app version 355.0_1.12.7 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
     <category term="catalog-update"/>
   </entry>
 </feed>
