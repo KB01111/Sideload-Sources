@@ -87,17 +87,17 @@
       "iconURL": "https://github.com/Provenance-Emu.png",
       "tintColor": "6E5CE6",
       "category": "games",
-      "size": 793504398,
+      "size": 793567096,
       "version": "3.4.0",
-      "versionDate": "2026-12-07T14:15:28Z",
+      "versionDate": "2026-12-07T22:59:04Z",
       "versionDescription": "Provenance Alpha upstream release alpha; embedded app version 3.4.0. Requires iOS 17.0 or later.",
       "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
       "minOSVersion": "17.0",
       "versions": [
         {
           "version": "3.4.0",
-          "date": "2026-12-07T14:15:28Z",
-          "size": 793504398,
+          "date": "2026-12-07T22:59:04Z",
+          "size": 793567096,
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
           "localizedDescription": "Provenance Alpha upstream release alpha; embedded app version 3.4.0. Requires iOS 17.0 or later.",
           "minOSVersion": "17.0"
@@ -835,8 +835,8 @@
         },
         {
           "version": "1.2.1",
-          "date": "2026-12-07T17:57:10Z",
-          "size": 145151766,
+          "date": "2026-12-07T20:38:00Z",
+          "size": 145153499,
           "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.2.1/YTKACE_1.2.1_YouTube_21.49.5.ipa",
           "localizedDescription": "YTKACE v1.2.1 on YouTube 21.49.5. Requires iOS 17.0 or later.",
           "minOSVersion": "17.0"
@@ -1805,6 +1805,26 @@
   "news": [
     {
       "title": "Upstream update: Provenance Alpha 3.4.0",
+      "identifier": "auto-Provenance-Emu-Provenance-847738341",
+      "caption": "Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
+      "date": "2026-12-07T22:59:04Z",
+      "tintColor": "6E5CE6",
+      "imageURL": "https://github.com/Provenance-Emu.png",
+      "notify": true,
+      "url": "https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"
+    },
+    {
+      "title": "Upstream update: YTKACE 1.2.1",
+      "identifier": "auto-itzzace-ytkace-847278884",
+      "caption": "Detected official release v1.2.1 from itzzace/ytkace. The IPA reports app version 1.2.1 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
+      "date": "2026-12-07T20:38:00Z",
+      "tintColor": "FF0000",
+      "imageURL": "https://github.com/mrdrvt99.png",
+      "notify": true,
+      "url": "https://github.com/itzzace/ytkace/releases/tag/v1.2.1"
+    },
+    {
+      "title": "Upstream update: Provenance Alpha 3.4.0",
       "identifier": "auto-Provenance-Emu-Provenance-845867951",
       "caption": "Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
       "date": "2026-12-07T14:15:28Z",
@@ -2082,26 +2102,6 @@
       "imageURL": "https://github.com/InukaAsith.png",
       "notify": true,
       "url": "https://github.com/InukaAsith/TwinDesk/releases/tag/v3.3.0"
-    },
-    {
-      "title": "Upstream update: MusicDL 1.0.0",
-      "identifier": "auto-guohuiyuan-go-music-dl-820654383",
-      "caption": "Detected official release v1.1.8 from guohuiyuan/go-music-dl. The IPA reports app version 1.0.0 and requires iOS 13.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
-      "date": "2026-12-02T04:47:44Z",
-      "tintColor": "4455AA",
-      "imageURL": "https://raw.githubusercontent.com/guohuiyuan/go-music-dl/main/internal/web/templates/static/images/icon.png",
-      "notify": true,
-      "url": "https://github.com/guohuiyuan/go-music-dl/releases/tag/v1.1.8"
-    },
-    {
-      "title": "New automatically discovered app: Madeira",
-      "identifier": "discovery-willfaust-madeira",
-      "caption": "Added from willfaust/Madeira after it met the repository and release filters (3357 GitHub stars). The embedded app version is 0.2.0 and requires iOS 18.0. This is an automated discovery, not a security audit.",
-      "date": "2026-11-04T03:29:04Z",
-      "tintColor": "4455AA",
-      "imageURL": "https://github.com/willfaust.png",
-      "notify": false,
-      "url": "https://github.com/willfaust/Madeira/releases/tag/v0.2.0"
     }
   ],
   "headerURL": "https://kb01111.github.io/Sideload-Sources/assets/og-image.png"

@@ -277,11 +277,11 @@
     "itzzace/ytkace": {
       "releaseId": 472693222,
       "tag": "v1.2.1",
-      "assetId": 846749445,
-      "assetUpdatedAt": "2026-12-07T17:57:09Z",
+      "assetId": 847278884,
+      "assetUpdatedAt": "2026-12-07T20:38:00Z",
       "version": "1.2.1",
       "minOSVersion": "17.0",
-      "size": 145151766,
+      "size": 145153499,
       "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.2.1/YTKACE_1.2.1_YouTube_21.49.5.ipa"
     },
     "sourcelocation/DebToIPA": {
@@ -415,13 +415,13 @@
       "downloadURL": "https://github.com/BandarHL/BHInstagram/releases/download/1.2/bhinsta_sideloaded.ipa"
     },
     "Provenance-Emu/Provenance#alpha": {
-      "releaseId": 472398569,
+      "releaseId": 472998904,
       "tag": "alpha",
-      "assetId": 845867951,
-      "assetUpdatedAt": "2026-12-07T14:15:18Z",
+      "assetId": 847738341,
+      "assetUpdatedAt": "2026-12-07T22:58:57Z",
       "version": "3.4.0",
       "minOSVersion": "17.0",
-      "size": 793504398,
+      "size": 793567096,
       "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa"
     },
     "utmapp/UTM#hv": {
