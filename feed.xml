@@ -5,12 +5,20 @@
   <id>https://kb01111.github.io/Sideload-Sources/feed.xml</id>
   <link href="https://kb01111.github.io/Sideload-Sources/feed.xml" rel="self"/>
   <link href="https://kb01111.github.io/Sideload-Sources/" rel="alternate" type="text/html"/>
-  <updated>2026-12-08T07:03:23Z</updated>
+  <updated>2026-12-08T14:14:48Z</updated>
   <author><name>KB01111</name><uri>https://github.com/KB01111</uri></author>
   <icon>https://kb01111.github.io/Sideload-Sources/assets/og-image.png</icon>
   <logo>https://kb01111.github.io/Sideload-Sources/assets/og-image.png</logo>
   <rights>Catalog metadata under the MIT License; apps remain under their upstream licenses.</rights>
   <generator uri="https://github.com/KB01111/Sideload-Sources">catalog_docs.py</generator>
+  <entry>
+    <title>Upstream update: TwitchMods 32.4</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-gunnerkidBT-TwitchAdBlock-850758985</id>
+    <link href="https://github.com/gunnerkidBT/TwitchAdBlock/releases/tag/v32.4-0.1.32"/>
+    <updated>2026-12-08T14:14:48Z</updated>
+    <summary>Detected official release v32.4-0.1.32 from gunnerkidBT/TwitchAdBlock. The IPA reports app version 32.4 and requires iOS 16.4. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
+    <category term="catalog-update"/>
+  </entry>
   <entry>
     <title>Upstream update: Provenance Alpha 3.4.0</title>
     <id>https://kb01111.github.io/Sideload-Sources/news/auto-Provenance-Emu-Provenance-849207794</id>
@@ -241,14 +249,6 @@
     <link href="https://github.com/gunnerkidBT/TwitchAdBlock/releases/tag/v32.3-0.1.30"/>
     <updated>2026-12-03T17:04:08Z</updated>
     <summary>Detected official release v32.3-0.1.30 from gunnerkidBT/TwitchAdBlock. The IPA reports app version 32.3 and requires iOS 16.4. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
-    <category term="catalog-update"/>
-  </entry>
-  <entry>
-    <title>Upstream update: TwinDesk 3.3.3</title>
-    <id>https://kb01111.github.io/Sideload-Sources/news/auto-InukaAsith-TwinDesk-829810274</id>
-    <link href="https://github.com/InukaAsith/TwinDesk/releases/tag/v3.3.3"/>
-    <updated>2026-12-04T01:47:23Z</updated>
-    <summary>Detected official release v3.3.3 from InukaAsith/TwinDesk. The IPA reports app version 3.3.3 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
     <category term="catalog-update"/>
   </entry>
 </feed>

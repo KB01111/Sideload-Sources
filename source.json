@@ -1168,13 +1168,21 @@
         "privacy": []
       },
       "screenshots": [],
-      "version": "32.3",
-      "versionDate": "2026-12-06T06:10:24Z",
-      "versionDescription": "TwitchAdBlock fork v32.3-0.1.31; bundled Twitch 32.3. No-plugins IPA. Requires iOS 16.4 or later.",
-      "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.3-0.1.31/tv.twitch-32.3-TwitchAdBlock-0.1.31-no-plugins.ipa",
-      "size": 187050211,
+      "version": "32.4",
+      "versionDate": "2026-12-08T14:14:48Z",
+      "versionDescription": "TwitchAdBlock fork v32.4-0.1.32; bundled Twitch 32.4. No-plugins IPA. Requires iOS 16.4 or later.",
+      "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.4-0.1.32/tv.twitch-32.4-TwitchAdBlock-0.1.32-no-plugins.ipa",
+      "size": 188579172,
       "minOSVersion": "16.4",
       "versions": [
+        {
+          "version": "32.4",
+          "date": "2026-12-08T14:14:48Z",
+          "size": 188579172,
+          "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.4-0.1.32/tv.twitch-32.4-TwitchAdBlock-0.1.32-no-plugins.ipa",
+          "localizedDescription": "TwitchAdBlock fork v32.4-0.1.32; bundled Twitch 32.4. No-plugins IPA. Requires iOS 16.4 or later.",
+          "minOSVersion": "16.4"
+        },
         {
           "version": "32.3",
           "date": "2026-12-06T06:10:24Z",
@@ -1189,14 +1197,6 @@
           "size": 184560365,
           "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v31.9-0.1.19/tv.twitch-31.9-TwitchAdBlock-0.1.19-noplugins.ipa",
           "localizedDescription": "TwitchAdBlock fork v31.9-0.1.19; bundled Twitch 31.9. No-plugins IPA. Filtering uses a proxy; review the upstream project and privacy implications before installing. Requires iOS 16.4 or later.",
-          "minOSVersion": "16.4"
-        },
-        {
-          "version": "31.7",
-          "date": "2026-11-01T22:28:27Z",
-          "size": 187349220,
-          "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v31.7-0.1.17/tv.twitch-31.7-TwitchAdBlock-0.1.17-noplugins.ipa",
-          "localizedDescription": "TwitchAdBlock fork v31.7-0.1.17; bundled Twitch 31.7. No-plugins IPA. Filtering uses a proxy; review the upstream project and privacy implications before installing. Requires iOS 16.4 or later.",
           "minOSVersion": "16.4"
         }
       ]
@@ -1812,6 +1812,16 @@
   ],
   "news": [
     {
+      "title": "Upstream update: TwitchMods 32.4",
+      "identifier": "auto-gunnerkidBT-TwitchAdBlock-850758985",
+      "caption": "Detected official release v32.4-0.1.32 from gunnerkidBT/TwitchAdBlock. The IPA reports app version 32.4 and requires iOS 16.4. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-08T14:14:48Z",
+      "tintColor": "9146FF",
+      "imageURL": "https://github.com/gunnerkidBT.png",
+      "notify": true,
+      "url": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/tag/v32.4-0.1.32"
+    },
+    {
       "title": "Upstream update: Provenance Alpha 3.4.0",
       "identifier": "auto-Provenance-Emu-Provenance-849207794",
       "caption": "Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
@@ -2100,16 +2110,6 @@
       "imageURL": "https://github.com/gunnerkidBT.png",
       "notify": true,
       "url": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/tag/v32.3-0.1.30"
-    },
-    {
-      "title": "Upstream update: TwinDesk 3.3.3",
-      "identifier": "auto-InukaAsith-TwinDesk-829810274",
-      "caption": "Detected official release v3.3.3 from InukaAsith/TwinDesk. The IPA reports app version 3.3.3 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-12-04T01:47:23Z",
-      "tintColor": "4455AA",
-      "imageURL": "https://github.com/InukaAsith.png",
-      "notify": true,
-      "url": "https://github.com/InukaAsith/TwinDesk/releases/tag/v3.3.3"
     }
   ],
   "headerURL": "https://kb01111.github.io/Sideload-Sources/assets/og-image.png"
