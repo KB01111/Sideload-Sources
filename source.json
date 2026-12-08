@@ -87,17 +87,17 @@
       "iconURL": "https://github.com/Provenance-Emu.png",
       "tintColor": "6E5CE6",
       "category": "games",
-      "size": 793468530,
+      "size": 793567441,
       "version": "3.4.0",
-      "versionDate": "2026-12-08T04:47:22Z",
+      "versionDate": "2026-12-08T07:03:23Z",
       "versionDescription": "Provenance Alpha upstream release alpha; embedded app version 3.4.0. Requires iOS 17.0 or later.",
       "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
       "minOSVersion": "17.0",
       "versions": [
         {
           "version": "3.4.0",
-          "date": "2026-12-08T04:47:22Z",
-          "size": 793468530,
+          "date": "2026-12-08T07:03:23Z",
+          "size": 793567441,
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
           "localizedDescription": "Provenance Alpha upstream release alpha; embedded app version 3.4.0. Requires iOS 17.0 or later.",
           "minOSVersion": "17.0"
@@ -1813,6 +1813,16 @@
   "news": [
     {
       "title": "Upstream update: Provenance Alpha 3.4.0",
+      "identifier": "auto-Provenance-Emu-Provenance-849207794",
+      "caption": "Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
+      "date": "2026-12-08T07:03:23Z",
+      "tintColor": "6E5CE6",
+      "imageURL": "https://github.com/Provenance-Emu.png",
+      "notify": true,
+      "url": "https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"
+    },
+    {
+      "title": "Upstream update: Provenance Alpha 3.4.0",
       "identifier": "auto-Provenance-Emu-Provenance-848781449",
       "caption": "Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
       "date": "2026-12-08T04:47:22Z",
@@ -2100,16 +2110,6 @@
       "imageURL": "https://github.com/InukaAsith.png",
       "notify": true,
       "url": "https://github.com/InukaAsith/TwinDesk/releases/tag/v3.3.3"
-    },
-    {
-      "title": "New automatically discovered app: GuoApp",
-      "identifier": "discovery-xanerix-guoapp",
-      "caption": "Added from Xanerix/guoapp after it met the repository and release filters (4376 GitHub stars). The embedded app version is 2.0.6 and requires iOS 15.5. This is an automated discovery, not a security audit.",
-      "date": "2026-12-02T03:56:28Z",
-      "tintColor": "4455AA",
-      "imageURL": "https://github.com/Xanerix.png",
-      "notify": false,
-      "url": "https://github.com/Xanerix/guoapp/releases/tag/app-v2.0.6-118"
     }
   ],
   "headerURL": "https://kb01111.github.io/Sideload-Sources/assets/og-image.png"
