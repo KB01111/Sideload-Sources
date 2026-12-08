@@ -102,7 +102,7 @@ The catalog currently contains **48 entries** across seven categories. Everythin
 | [**Reynard Browser**](https://kb01111.github.io/Sideload-Sources/apps/reynard-browser.html) | Gecko-based browser for iOS 13+ | `0.24.3` | 13.0+ | [minh-ton/reynard-browser](https://github.com/minh-ton/reynard-browser/releases) |
 | [**SideInstaller**](https://kb01111.github.io/Sideload-Sources/apps/sideinstaller.html) | Install SideStore on iOS 27, fully on-device | `2.4.2` | 17.4+ | [FrizzleM/SideInstaller](https://github.com/FrizzleM/SideInstaller/releases) |
 | [**SideStore**](https://kb01111.github.io/Sideload-Sources/apps/sidestore.html) | AltStore fork - no AltServer required | `0.7.0-20260911.328+6032424a` | 15.0+ | [SideStore/SideStore](https://github.com/SideStore/SideStore/releases) |
-| [**TwinDesk**](https://kb01111.github.io/Sideload-Sources/apps/twindesk.html) | All your computers and your phone/iPhone, working as one desk. | `3.3.3` | 16.0+ | [InukaAsith/TwinDesk](https://github.com/InukaAsith/TwinDesk/releases) |
+| [**TwinDesk**](https://kb01111.github.io/Sideload-Sources/apps/twindesk.html) | All your computers and your phone/iPhone, working as one desk. | `3.3.4` | 16.0+ | [InukaAsith/TwinDesk](https://github.com/InukaAsith/TwinDesk/releases) |
 | [**UTM SE**](https://kb01111.github.io/Sideload-Sources/apps/utm-se.html) | UTM Slow Edition — no JIT required, App Store compliant | `5.0.9` | 15.0+ | [utmapp/UTM](https://github.com/utmapp/UTM/releases) |
 | [**UTM**](https://kb01111.github.io/Sideload-Sources/apps/utm.html) | Virtual machines for iOS &amp; macOS (QEMU) | `5.0.9` | 15.0+ | [utmapp/UTM](https://github.com/utmapp/UTM/releases) |
 | **Developer tools** | | | | |
@@ -120,7 +120,7 @@ The catalog currently contains **48 entries** across seven categories. Everythin
 | [**YouProEXTRA / YTKACE**](https://kb01111.github.io/Sideload-Sources/apps/youproextra-ytkace.html) | Modified YouTube builds; choose a compatible version | `21.49.5` | 17.0+ | [mrdrvt99/YouProEXTRA](https://github.com/mrdrvt99/YouProEXTRA/releases) |
 | **Music** | | | | |
 | [**Spotube 5 (Legacy)**](https://kb01111.github.io/Sideload-Sources/apps/spotube-5-legacy.html) | Open-source music client — legacy 5.x, iOS 14+ | `5.1.2` | 14.0+ | [team-spotube/spotube](https://github.com/team-spotube/spotube/releases) |
-| [**Spotube 6**](https://kb01111.github.io/Sideload-Sources/apps/spotube-6.html) | Open-source music client — current 6.x, iOS 18.2+ | `6.1.0` | 18.2+ | [team-spotube/spotube](https://github.com/team-spotube/spotube/releases) |
+| [**Spotube 6**](https://kb01111.github.io/Sideload-Sources/apps/spotube-6.html) | Open-source music client — current 6.x, iOS 18.2+ | `6.2.0` | 15.0+ | [team-spotube/spotube](https://github.com/team-spotube/spotube/releases) |
 | **Social** | | | | |
 | [**Apollo (Patched)**](https://kb01111.github.io/Sideload-Sources/apps/apollo-patched.html) | Reddit's Apollo — revived with custom API key (tweaked) | `1.15.11-0.1.3` | 15.0+ | [ichitaso/ApolloPatcher](https://github.com/ichitaso/ApolloPatcher/releases) |
 | [**BHInstagram**](https://kb01111.github.io/Sideload-Sources/apps/bhinstagram.html) | Modified Instagram with ad blocking and media downloads (tweaked) | `1.2` | 15.1+ | [BandarHL/BHInstagram](https://github.com/BandarHL/BHInstagram/releases) |
@@ -209,4 +209,4 @@ If this source saved you a search, a broken download or a sketchy mirror, a star
 
 The catalog tooling, documentation and generated metadata in this repository are released under the [MIT License](LICENSE). App packages remain the property of their upstream authors and are governed by their own licenses. This project is not affiliated with Apple, SideStore, AltStore, or any app vendor.
 
-<!-- seo-state:fd001a76629e6be8 -->
+<!-- seo-state:89cd8d551a377b5e -->

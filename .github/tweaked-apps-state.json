@@ -41,14 +41,14 @@
       "downloadURL": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.9/music-dl-ios-unsigned.ipa"
     },
     "InukaAsith/TwinDesk": {
-      "releaseId": 468542303,
-      "tag": "v3.3.3",
-      "assetId": 829810274,
-      "assetUpdatedAt": "2026-12-04T00:54:54Z",
-      "version": "3.3.3",
+      "releaseId": 473152160,
+      "tag": "v3.3.4",
+      "assetId": 848395026,
+      "assetUpdatedAt": "2026-12-08T02:37:36Z",
+      "version": "3.3.4",
       "minOSVersion": "16.0",
-      "size": 4315769,
-      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.3/TwinDesk.ipa"
+      "size": 4414945,
+      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.4/TwinDesk.ipa"
     },
     "Aidoku/Aidoku": {
       "releaseId": 463867218,
@@ -415,13 +415,13 @@
       "downloadURL": "https://github.com/BandarHL/BHInstagram/releases/download/1.2/bhinsta_sideloaded.ipa"
     },
     "Provenance-Emu/Provenance#alpha": {
-      "releaseId": 472998904,
+      "releaseId": 473248140,
       "tag": "alpha",
-      "assetId": 847738341,
-      "assetUpdatedAt": "2026-12-07T22:58:57Z",
+      "assetId": 848781449,
+      "assetUpdatedAt": "2026-12-08T04:47:13Z",
       "version": "3.4.0",
       "minOSVersion": "17.0",
-      "size": 793567096,
+      "size": 793468530,
       "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa"
     },
     "utmapp/UTM#hv": {
@@ -465,14 +465,14 @@
       "downloadURL": "https://github.com/team-spotube/spotube/releases/download/v5.1.2/Spotube-iOS.ipa"
     },
     "team-spotube/spotube#v6": {
-      "releaseId": 464497876,
-      "tag": "v6.1.0",
-      "assetId": 816567412,
-      "assetUpdatedAt": "2026-12-01T08:54:37Z",
-      "version": "6.1.0",
-      "minOSVersion": "18.2",
-      "size": 46848748,
-      "downloadURL": "https://github.com/team-spotube/spotube/releases/download/v6.1.0/Spotube-ios.ipa"
+      "releaseId": 472345042,
+      "tag": "v6.2.0",
+      "assetId": 845710849,
+      "assetUpdatedAt": "2026-12-07T13:33:20Z",
+      "version": "6.2.0",
+      "minOSVersion": "15.0",
+      "size": 47659467,
+      "downloadURL": "https://github.com/team-spotube/spotube/releases/download/v6.2.0/Spotube-ios.ipa"
     },
     "straight-tamago/misaka": {
       "releaseId": 137831151,

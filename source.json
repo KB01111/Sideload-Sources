@@ -87,17 +87,17 @@
       "iconURL": "https://github.com/Provenance-Emu.png",
       "tintColor": "6E5CE6",
       "category": "games",
-      "size": 793567096,
+      "size": 793468530,
       "version": "3.4.0",
-      "versionDate": "2026-12-07T22:59:04Z",
+      "versionDate": "2026-12-08T04:47:22Z",
       "versionDescription": "Provenance Alpha upstream release alpha; embedded app version 3.4.0. Requires iOS 17.0 or later.",
       "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
       "minOSVersion": "17.0",
       "versions": [
         {
           "version": "3.4.0",
-          "date": "2026-12-07T22:59:04Z",
-          "size": 793567096,
+          "date": "2026-12-08T04:47:22Z",
+          "size": 793468530,
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
           "localizedDescription": "Provenance Alpha upstream release alpha; embedded app version 3.4.0. Requires iOS 17.0 or later.",
           "minOSVersion": "17.0"
@@ -538,13 +538,21 @@
       "iconURL": "https://github.com/team-spotube.png",
       "tintColor": "AF52DE",
       "category": "music",
-      "size": 46848748,
-      "version": "6.1.0",
-      "versionDate": "2026-12-01T08:58:44Z",
-      "versionDescription": "Spotube 6 upstream release v6.1.0; embedded app version 6.1.0. Requires iOS 18.2 or later.",
-      "downloadURL": "https://github.com/team-spotube/spotube/releases/download/v6.1.0/Spotube-ios.ipa",
-      "minOSVersion": "18.2",
+      "size": 47659467,
+      "version": "6.2.0",
+      "versionDate": "2026-12-08T03:28:41Z",
+      "versionDescription": "Spotube 6 upstream release v6.2.0; embedded app version 6.2.0. Requires iOS 15.0 or later.",
+      "downloadURL": "https://github.com/team-spotube/spotube/releases/download/v6.2.0/Spotube-ios.ipa",
+      "minOSVersion": "15.0",
       "versions": [
+        {
+          "version": "6.2.0",
+          "date": "2026-12-08T03:28:41Z",
+          "size": 47659467,
+          "downloadURL": "https://github.com/team-spotube/spotube/releases/download/v6.2.0/Spotube-ios.ipa",
+          "localizedDescription": "Spotube 6 upstream release v6.2.0; embedded app version 6.2.0. Requires iOS 15.0 or later.",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "6.1.0",
           "date": "2026-12-01T08:58:44Z",
@@ -1341,19 +1349,19 @@
         "privacy": []
       },
       "screenshots": [],
-      "version": "3.3.3",
-      "versionDate": "2026-12-04T01:47:23Z",
-      "versionDescription": "Automatically tracked IPA from InukaAsith/TwinDesk, upstream release v3.3.3 (embedded app version 3.3.3). Requires iOS 16.0 or later.",
-      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.3/TwinDesk.ipa",
-      "size": 4315769,
+      "version": "3.3.4",
+      "versionDate": "2026-12-08T04:06:06Z",
+      "versionDescription": "Automatically tracked IPA from InukaAsith/TwinDesk, upstream release v3.3.4 (embedded app version 3.3.4). Requires iOS 16.0 or later.",
+      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.4/TwinDesk.ipa",
+      "size": 4414945,
       "minOSVersion": "16.0",
       "versions": [
         {
-          "version": "3.3.3",
-          "date": "2026-12-04T01:47:23Z",
-          "size": 4315769,
-          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.3/TwinDesk.ipa",
-          "localizedDescription": "Automatically tracked IPA from InukaAsith/TwinDesk, upstream release v3.3.3 (embedded app version 3.3.3). Requires iOS 16.0 or later.",
+          "version": "3.3.4",
+          "date": "2026-12-08T04:06:06Z",
+          "size": 4414945,
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.4/TwinDesk.ipa",
+          "localizedDescription": "Automatically tracked IPA from InukaAsith/TwinDesk, upstream release v3.3.4 (embedded app version 3.3.4). Requires iOS 16.0 or later.",
           "minOSVersion": "16.0"
         }
       ]
@@ -1805,6 +1813,36 @@
   "news": [
     {
       "title": "Upstream update: Provenance Alpha 3.4.0",
+      "identifier": "auto-Provenance-Emu-Provenance-848781449",
+      "caption": "Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
+      "date": "2026-12-08T04:47:22Z",
+      "tintColor": "6E5CE6",
+      "imageURL": "https://github.com/Provenance-Emu.png",
+      "notify": true,
+      "url": "https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"
+    },
+    {
+      "title": "Upstream update: Spotube 6 6.2.0",
+      "identifier": "auto-team-spotube-spotube-845710849",
+      "caption": "Detected official release v6.2.0 from team-spotube/spotube. The IPA reports app version 6.2.0 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-08T03:28:41Z",
+      "tintColor": "AF52DE",
+      "imageURL": "https://github.com/team-spotube.png",
+      "notify": true,
+      "url": "https://github.com/team-spotube/spotube/releases/tag/v6.2.0"
+    },
+    {
+      "title": "Upstream update: TwinDesk 3.3.4",
+      "identifier": "auto-InukaAsith-TwinDesk-848395026",
+      "caption": "Detected official release v3.3.4 from InukaAsith/TwinDesk. The IPA reports app version 3.3.4 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-08T04:06:06Z",
+      "tintColor": "4455AA",
+      "imageURL": "https://github.com/InukaAsith.png",
+      "notify": true,
+      "url": "https://github.com/InukaAsith/TwinDesk/releases/tag/v3.3.4"
+    },
+    {
+      "title": "Upstream update: Provenance Alpha 3.4.0",
       "identifier": "auto-Provenance-Emu-Provenance-847738341",
       "caption": "Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
       "date": "2026-12-07T22:59:04Z",
@@ -2072,36 +2110,6 @@
       "imageURL": "https://github.com/Xanerix.png",
       "notify": false,
       "url": "https://github.com/Xanerix/guoapp/releases/tag/app-v2.0.6-118"
-    },
-    {
-      "title": "Upstream update: TwinDesk 3.3.2",
-      "identifier": "auto-InukaAsith-TwinDesk-827843622",
-      "caption": "Detected official release v3.3.2 from InukaAsith/TwinDesk. The IPA reports app version 3.3.2 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-12-03T16:10:29Z",
-      "tintColor": "4455AA",
-      "imageURL": "https://github.com/InukaAsith.png",
-      "notify": true,
-      "url": "https://github.com/InukaAsith/TwinDesk/releases/tag/v3.3.2"
-    },
-    {
-      "title": "Upstream update: TwinDesk 3.3.1",
-      "identifier": "auto-InukaAsith-TwinDesk-824895534",
-      "caption": "Detected official release v3.3.1 from InukaAsith/TwinDesk. The IPA reports app version 3.3.1 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-12-03T01:37:06Z",
-      "tintColor": "4455AA",
-      "imageURL": "https://github.com/InukaAsith.png",
-      "notify": true,
-      "url": "https://github.com/InukaAsith/TwinDesk/releases/tag/v3.3.1"
-    },
-    {
-      "title": "Upstream update: TwinDesk 3.3.0",
-      "identifier": "auto-InukaAsith-TwinDesk-821988827",
-      "caption": "Detected official release v3.3.0 from InukaAsith/TwinDesk. The IPA reports app version 3.3.0 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-12-02T15:37:31Z",
-      "tintColor": "4455AA",
-      "imageURL": "https://github.com/InukaAsith.png",
-      "notify": true,
-      "url": "https://github.com/InukaAsith/TwinDesk/releases/tag/v3.3.0"
     }
   ],
   "headerURL": "https://kb01111.github.io/Sideload-Sources/assets/og-image.png"
