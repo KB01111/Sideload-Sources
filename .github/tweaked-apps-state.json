@@ -315,14 +315,14 @@
       "downloadURL": "https://github.com/n3d1117/appdb/releases/download/v1.1.6/appdb-v1.1.6-stev3fvcks.ipa"
     },
     "mirarr-app/mirarr": {
-      "releaseId": 465917286,
-      "tag": "3.3.5",
-      "assetId": 821006838,
-      "assetUpdatedAt": "2026-12-02T06:49:37Z",
-      "version": "3.3.5",
+      "releaseId": 475089956,
+      "tag": "3.3.6",
+      "assetId": 855100523,
+      "assetUpdatedAt": "2026-12-09T11:35:49Z",
+      "version": "3.3.6",
       "minOSVersion": "13.0",
-      "size": 11733270,
-      "downloadURL": "https://github.com/mirarr-app/mirarr/releases/download/3.3.5/mirarr.ipa"
+      "size": 11801168,
+      "downloadURL": "https://github.com/mirarr-app/mirarr/releases/download/3.3.6/mirarr.ipa"
     },
     "jonzey231/AerioTV": {
       "releaseId": 447231031,

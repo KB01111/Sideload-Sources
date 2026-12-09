@@ -115,7 +115,7 @@ The catalog currently contains **50 entries** across seven categories. Everythin
 | [**StikDebug**](https://kb01111.github.io/Sideload-Sources/apps/stikdebug.html) | On-device debugger &amp; JIT enabler for iOS 17.4+ | `3.2.2` | 17.4+ | [StikDebug/StikDebug](https://github.com/StikDebug/StikDebug/releases) |
 | **Entertainment** | | | | |
 | [**AerioTV**](https://kb01111.github.io/Sideload-Sources/apps/aeriotv.html) | IPTV player for user-configured servers and playlists | `1.8.45` | 18.0+ | [jonzey231/AerioTV](https://github.com/jonzey231/AerioTV/releases) |
-| [**Mirarr**](https://kb01111.github.io/Sideload-Sources/apps/mirarr.html) | FOSS movie &amp; TV app — watch movies and TV shows | `3.3.5` | 13.0+ | [mirarr-app/mirarr](https://github.com/mirarr-app/mirarr/releases) |
+| [**Mirarr**](https://kb01111.github.io/Sideload-Sources/apps/mirarr.html) | FOSS movie &amp; TV app — watch movies and TV shows | `3.3.6` | 13.0+ | [mirarr-app/mirarr](https://github.com/mirarr-app/mirarr/releases) |
 | [**MusicDL**](https://kb01111.github.io/Sideload-Sources/apps/musicdl.html) | Multi-source music search and download app | `1.0.0` | 13.0+ | [guohuiyuan/go-music-dl](https://github.com/guohuiyuan/go-music-dl/releases) |
 | [**TwitchMods**](https://kb01111.github.io/Sideload-Sources/apps/twitchmods.html) | Unofficial Twitch client modification | `32.4` | 16.4+ | [gunnerkidBT/TwitchAdBlock](https://github.com/gunnerkidBT/TwitchAdBlock/releases) |
 | [**Yattee**](https://kb01111.github.io/Sideload-Sources/apps/yattee.html) | Privacy YouTube frontend for iOS/tvOS/macOS (AGPL) | `2.0.0-beta.278` | 18.0+ | [yattee/yattee](https://github.com/yattee/yattee/releases) |
@@ -211,4 +211,4 @@ If this source saved you a search, a broken download or a sketchy mirror, a star
 
 The catalog tooling, documentation and generated metadata in this repository are released under the [MIT License](LICENSE). App packages remain the property of their upstream authors and are governed by their own licenses. This project is not affiliated with Apple, SideStore, AltStore, or any app vendor.
 
-<!-- seo-state:3ea0b55c7c7e0aa0 -->
+<!-- seo-state:855f895504f3a7f7 -->

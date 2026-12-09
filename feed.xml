@@ -5,12 +5,20 @@
   <id>https://kb01111.github.io/Sideload-Sources/feed.xml</id>
   <link href="https://kb01111.github.io/Sideload-Sources/feed.xml" rel="self"/>
   <link href="https://kb01111.github.io/Sideload-Sources/" rel="alternate" type="text/html"/>
-  <updated>2026-12-09T05:49:34Z</updated>
+  <updated>2026-12-09T11:35:49Z</updated>
   <author><name>KB01111</name><uri>https://github.com/KB01111</uri></author>
   <icon>https://kb01111.github.io/Sideload-Sources/assets/og-image.png</icon>
   <logo>https://kb01111.github.io/Sideload-Sources/assets/og-image.png</logo>
   <rights>Catalog metadata under the MIT License; apps remain under their upstream licenses.</rights>
   <generator uri="https://github.com/KB01111/Sideload-Sources">catalog_docs.py</generator>
+  <entry>
+    <title>Upstream update: Mirarr 3.3.6</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-mirarr-app-mirarr-855100523</id>
+    <link href="https://github.com/mirarr-app/mirarr/releases/tag/3.3.6"/>
+    <updated>2026-12-09T11:35:49Z</updated>
+    <summary>Detected official release 3.3.6 from mirarr-app/mirarr. The IPA reports app version 3.3.6 and requires iOS 13.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
+    <category term="catalog-update"/>
+  </entry>
   <entry>
     <title>Upstream update: Feather 2.10.0</title>
     <id>https://kb01111.github.io/Sideload-Sources/news/auto-claration-feather-853853739</id>
@@ -241,14 +249,6 @@
     <link href="https://github.com/KB01111/Sideload-Sources"/>
     <updated>2026-12-04T00:00:00Z</updated>
     <summary>Every listing is now tracked by the scheduled GitHub Action, including Delta, Provenance, UTM, PPSSPP, AltStore Classic, Code App, Dolphin, Henge, Breeze, Reynard, SideInstaller and BHInstagram. New in this update: 8 apps plus a BHTwitter + NeoFreeBird variant listing. All packages remain first-party GitHub Release assets.</summary>
-    <category term="catalog-update"/>
-  </entry>
-  <entry>
-    <title>Upstream update: Delta 1.6</title>
-    <id>https://kb01111.github.io/Sideload-Sources/news/auto-RileyTestut-Delta-178880081</id>
-    <link href="https://github.com/RileyTestut/Delta/releases/tag/v1.6"/>
-    <updated>2024-07-11T01:08:23Z</updated>
-    <summary>Detected official release v1.6 from RileyTestut/Delta. The IPA reports app version 1.6 and requires iOS 14.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.</summary>
     <category term="catalog-update"/>
   </entry>
 </feed>

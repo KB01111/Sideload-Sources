@@ -1093,13 +1093,21 @@
       "iconURL": "https://github.com/mirarr-app.png",
       "tintColor": "E50914",
       "category": "entertainment",
-      "size": 11733270,
-      "version": "3.3.5",
-      "versionDate": "2026-12-02T06:49:37Z",
-      "versionDescription": "Mirarr upstream release 3.3.5; embedded app version 3.3.5. Requires iOS 13.0 or later.",
-      "downloadURL": "https://github.com/mirarr-app/mirarr/releases/download/3.3.5/mirarr.ipa",
+      "size": 11801168,
+      "version": "3.3.6",
+      "versionDate": "2026-12-09T11:35:49Z",
+      "versionDescription": "Mirarr upstream release 3.3.6; embedded app version 3.3.6. Requires iOS 13.0 or later.",
+      "downloadURL": "https://github.com/mirarr-app/mirarr/releases/download/3.3.6/mirarr.ipa",
       "minOSVersion": "13.0",
       "versions": [
+        {
+          "version": "3.3.6",
+          "date": "2026-12-09T11:35:49Z",
+          "size": 11801168,
+          "downloadURL": "https://github.com/mirarr-app/mirarr/releases/download/3.3.6/mirarr.ipa",
+          "localizedDescription": "Mirarr upstream release 3.3.6; embedded app version 3.3.6. Requires iOS 13.0 or later.",
+          "minOSVersion": "13.0"
+        },
         {
           "version": "3.3.5",
           "date": "2026-12-02T06:49:37Z",
@@ -1850,6 +1858,16 @@
   ],
   "news": [
     {
+      "title": "Upstream update: Mirarr 3.3.6",
+      "identifier": "auto-mirarr-app-mirarr-855100523",
+      "caption": "Detected official release 3.3.6 from mirarr-app/mirarr. The IPA reports app version 3.3.6 and requires iOS 13.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-09T11:35:49Z",
+      "tintColor": "E50914",
+      "imageURL": "https://github.com/mirarr-app.png",
+      "notify": true,
+      "url": "https://github.com/mirarr-app/mirarr/releases/tag/3.3.6"
+    },
+    {
       "title": "Upstream update: Feather 2.10.0",
       "identifier": "auto-claration-feather-853853739",
       "caption": "Detected official release v2.10.1 from claration/feather. The IPA reports app version 2.10.0 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
@@ -2138,16 +2156,6 @@
       "imageURL": "https://github.com/KB01111.png",
       "notify": true,
       "url": "https://github.com/KB01111/Sideload-Sources"
-    },
-    {
-      "title": "Upstream update: Delta 1.6",
-      "identifier": "auto-RileyTestut-Delta-178880081",
-      "caption": "Detected official release v1.6 from RileyTestut/Delta. The IPA reports app version 1.6 and requires iOS 14.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
-      "date": "2024-07-11T01:08:23Z",
-      "tintColor": "5CA9E6",
-      "imageURL": "https://github.com/RileyTestut.png",
-      "notify": true,
-      "url": "https://github.com/RileyTestut/Delta/releases/tag/v1.6"
     }
   ],
   "headerURL": "https://kb01111.github.io/Sideload-Sources/assets/og-image.png"
