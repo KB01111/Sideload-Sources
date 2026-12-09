@@ -596,6 +596,36 @@
       "category": "social",
       "primaryRepo": "shermanko/FullGram",
       "primaryStateKey": "shermanko/FullGram"
+    },
+    "auto-jhaizhou-ops-s2arm": {
+      "name": "S2Arm",
+      "bundleIdentifier": "io.s2arm.games",
+      "developerName": "jhaizhou-ops",
+      "subtitle": "Run your own Switch games natively on iPhone, iPad, Mac and Android (Beta)",
+      "localizedDescription": "Run your own Switch games natively on iPhone, iPad, Mac and Android (Beta): game code rewritten to ARM64, graphics direct to Metal on Apple and Vulkan on Android, one app for the whole library. GitHub discovery signal: 4786 repository stars at addition; this is not a user rating. Automatically discovered using GitHub popularity and recent-activity signals. The package is not security-audited or endorsed; review the upstream project before installing.",
+      "iconURL": "https://github.com/jhaizhou-ops.png",
+      "tintColor": "4455AA",
+      "category": "games",
+      "autoDiscovered": true,
+      "discoveryStars": 4786,
+      "upstreamRepo": "jhaizhou-ops/S2Arm",
+      "primaryRepo": "jhaizhou-ops/S2Arm",
+      "primaryStateKey": "jhaizhou-ops/S2Arm"
+    },
+    "auto-flectar-mail": {
+      "name": "Flectar Mail",
+      "bundleIdentifier": "com.flectar.mail",
+      "developerName": "flectar",
+      "subtitle": "Built from the ground up for speed",
+      "localizedDescription": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle. GitHub discovery signal: 3581 repository stars at addition; this is not a user rating. Automatically discovered using GitHub popularity and recent-activity signals. The package is not security-audited or endorsed; review the upstream project before installing.",
+      "iconURL": "https://github.com/flectar.png",
+      "tintColor": "4455AA",
+      "category": "utilities",
+      "autoDiscovered": true,
+      "discoveryStars": 3581,
+      "upstreamRepo": "flectar/mail",
+      "primaryRepo": "flectar/mail",
+      "primaryStateKey": "flectar/mail"
     }
   },
   "projects": [
@@ -1194,6 +1224,30 @@
       "tagPattern": "^build-",
       "versionTemplate": "{version}-{build}",
       "historyLimit": 5
+    },
+    {
+      "repo": "jhaizhou-ops/S2Arm",
+      "group": "auto-jhaizhou-ops-s2arm",
+      "displayName": "S2Arm",
+      "assetGlob": "*.ipa",
+      "requireSingleIPA": true,
+      "autoDiscovered": true,
+      "expectedBundleIdentifier": "io.s2arm.games",
+      "releasePolicy": "latest-stable-single-ipa-within-45-days",
+      "description": "Automatically tracked IPA from jhaizhou-ops/S2Arm, upstream release {tag} (embedded app version {version}).",
+      "minimumIOSNote": "Read from the bundled app Info.plist."
+    },
+    {
+      "repo": "flectar/mail",
+      "group": "auto-flectar-mail",
+      "displayName": "Flectar Mail",
+      "assetGlob": "*.ipa",
+      "requireSingleIPA": true,
+      "autoDiscovered": true,
+      "expectedBundleIdentifier": "com.flectar.mail",
+      "releasePolicy": "latest-stable-single-ipa-within-45-days",
+      "description": "Automatically tracked IPA from flectar/mail, upstream release {tag} (embedded app version {version}).",
+      "minimumIOSNote": "Read from the bundled app Info.plist."
     }
   ]
 }

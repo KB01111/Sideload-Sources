@@ -1,7 +1,7 @@
 {
   "name": "Kevin's GitHub Sideload Source",
   "short_name": "GitHub Sideload",
-  "description": "48 sideloadable iOS apps. Every IPA links directly to its upstream GitHub Release.",
+  "description": "50 sideloadable iOS apps. Every IPA links directly to its upstream GitHub Release.",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#070b14",

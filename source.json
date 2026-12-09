@@ -2,7 +2,7 @@
   "name": "Kevin's GitHub Sideload Source",
   "identifier": "com.kevin.legit-github-sideload",
   "subtitle": "48 direct GitHub Release IPAs — emulators, tweaked apps and dev tools, auto-updated",
-  "description": "SideStore/AltStore source with 48 direct upstream GitHub Release IPAs. Emulators, open-source apps, modified clients and developer tools — every package links to its original GitHub release, with no repacks. Alpha, beta and nightly builds are labelled previews. All listings are checked by a scheduled updater. Add via SideStore: Settings > Sources > Add Source > https://kb01111.github.io/Sideload-Sources/source.json",
+  "description": "SideStore/AltStore source with 50 direct upstream GitHub Release IPAs. Emulators, open-source apps, modified clients and developer tools — every package links to its original GitHub release, with no repacks. Alpha, beta and nightly builds are labelled previews. All listings are checked by a scheduled updater. Add via SideStore: Settings > Sources > Add Source > https://kb01111.github.io/Sideload-Sources/source.json",
   "iconURL": "https://github.com/KB01111.png",
   "website": "https://kb01111.github.io/Sideload-Sources/",
   "sourceURL": "https://kb01111.github.io/Sideload-Sources/source.json",
@@ -1808,9 +1808,91 @@
           "minOSVersion": "15.0"
         }
       ]
+    },
+    {
+      "name": "S2Arm",
+      "bundleIdentifier": "io.s2arm.games",
+      "developerName": "jhaizhou-ops",
+      "subtitle": "Run your own Switch games natively on iPhone, iPad, Mac and Android (Beta)",
+      "localizedDescription": "Run your own Switch games natively on iPhone, iPad, Mac and Android (Beta): game code rewritten to ARM64, graphics direct to Metal on Apple and Vulkan on Android, one app for the whole library. GitHub discovery signal: 4786 repository stars at addition; this is not a user rating. Automatically discovered using GitHub popularity and recent-activity signals. The package is not security-audited or endorsed; review the upstream project before installing.",
+      "iconURL": "https://github.com/jhaizhou-ops.png",
+      "tintColor": "4455AA",
+      "category": "games",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": []
+      },
+      "screenshots": [],
+      "version": "0.7.3",
+      "versionDate": "2026-12-08T10:04:32Z",
+      "versionDescription": "Automatically tracked IPA from jhaizhou-ops/S2Arm, upstream release v0.7.4 (embedded app version 0.7.3). Requires iOS 18.0 or later. Automatically discovered; review upstream before installing.",
+      "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.7.4/S2Arm.ipa",
+      "size": 23601346,
+      "minOSVersion": "18.0",
+      "versions": [
+        {
+          "version": "0.7.3",
+          "date": "2026-12-08T10:04:32Z",
+          "size": 23601346,
+          "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.7.4/S2Arm.ipa",
+          "localizedDescription": "Automatically tracked IPA from jhaizhou-ops/S2Arm, upstream release v0.7.4 (embedded app version 0.7.3). Requires iOS 18.0 or later. Automatically discovered; review upstream before installing.",
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
+      "name": "Flectar Mail",
+      "bundleIdentifier": "com.flectar.mail",
+      "developerName": "flectar",
+      "subtitle": "Built from the ground up for speed",
+      "localizedDescription": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle. GitHub discovery signal: 3581 repository stars at addition; this is not a user rating. Automatically discovered using GitHub popularity and recent-activity signals. The package is not security-audited or endorsed; review the upstream project before installing.",
+      "iconURL": "https://github.com/flectar.png",
+      "tintColor": "4455AA",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": []
+      },
+      "screenshots": [],
+      "version": "0.1.0",
+      "versionDate": "2026-12-03T22:38:06Z",
+      "versionDescription": "Automatically tracked IPA from flectar/mail, upstream release v0.1.0-beta.1 (embedded app version 0.1.0). Requires iOS 17.0 or later. Automatically discovered; review upstream before installing.",
+      "downloadURL": "https://github.com/flectar/mail/releases/download/v0.1.0-beta.1/flectar-mail-0.1.0-beta.1-ios-arm64.ipa",
+      "size": 50212147,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "date": "2026-12-03T22:38:06Z",
+          "size": 50212147,
+          "downloadURL": "https://github.com/flectar/mail/releases/download/v0.1.0-beta.1/flectar-mail-0.1.0-beta.1-ios-arm64.ipa",
+          "localizedDescription": "Automatically tracked IPA from flectar/mail, upstream release v0.1.0-beta.1 (embedded app version 0.1.0). Requires iOS 17.0 or later. Automatically discovered; review upstream before installing.",
+          "minOSVersion": "17.0"
+        }
+      ]
     }
   ],
   "news": [
+    {
+      "title": "New automatically discovered app: Flectar Mail",
+      "identifier": "discovery-flectar-mail",
+      "caption": "Added from flectar/mail after it met the repository and release filters (3581 GitHub stars). The embedded app version is 0.1.0 and requires iOS 17.0. This is an automated discovery, not a security audit.",
+      "date": "2026-12-03T22:38:06Z",
+      "tintColor": "4455AA",
+      "imageURL": "https://github.com/flectar.png",
+      "notify": false,
+      "url": "https://github.com/flectar/mail/releases/tag/v0.1.0-beta.1"
+    },
+    {
+      "title": "New automatically discovered app: S2Arm",
+      "identifier": "discovery-jhaizhou-ops-s2arm",
+      "caption": "Added from jhaizhou-ops/S2Arm after it met the repository and release filters (4786 GitHub stars). The embedded app version is 0.7.3 and requires iOS 18.0. This is an automated discovery, not a security audit.",
+      "date": "2026-12-08T10:04:32Z",
+      "tintColor": "4455AA",
+      "imageURL": "https://github.com/jhaizhou-ops.png",
+      "notify": false,
+      "url": "https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.7.4"
+    },
     {
       "title": "Upstream update: TwitchMods 32.4",
       "identifier": "auto-gunnerkidBT-TwitchAdBlock-850758985",
@@ -2090,26 +2172,6 @@
       "imageURL": "https://github.com/mrdrvt99.png",
       "notify": true,
       "url": "https://github.com/mrdrvt99/YouProEXTRA/releases/tag/ytl-ipa7"
-    },
-    {
-      "title": "Upstream update: UTM SE 5.0.9",
-      "identifier": "auto-utmapp-UTM-762893604",
-      "caption": "Detected official release v5.0.9-2 from utmapp/UTM. The IPA reports app version 5.0.9 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
-      "date": "2026-11-18T10:11:45Z",
-      "tintColor": "FF9500",
-      "imageURL": "https://github.com/utmapp.png",
-      "notify": true,
-      "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.9-2"
-    },
-    {
-      "title": "Upstream update: TwitchMods 32.3",
-      "identifier": "auto-gunnerkidBT-TwitchAdBlock-828159280",
-      "caption": "Detected official release v32.3-0.1.30 from gunnerkidBT/TwitchAdBlock. The IPA reports app version 32.3 and requires iOS 16.4. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-12-03T17:04:08Z",
-      "tintColor": "9146FF",
-      "imageURL": "https://github.com/gunnerkidBT.png",
-      "notify": true,
-      "url": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/tag/v32.3-0.1.30"
     }
   ],
   "headerURL": "https://kb01111.github.io/Sideload-Sources/assets/og-image.png"

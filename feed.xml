@@ -12,6 +12,22 @@
   <rights>Catalog metadata under the MIT License; apps remain under their upstream licenses.</rights>
   <generator uri="https://github.com/KB01111/Sideload-Sources">catalog_docs.py</generator>
   <entry>
+    <title>New automatically discovered app: Flectar Mail</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/discovery-flectar-mail</id>
+    <link href="https://github.com/flectar/mail/releases/tag/v0.1.0-beta.1"/>
+    <updated>2026-12-03T22:38:06Z</updated>
+    <summary>Added from flectar/mail after it met the repository and release filters (3581 GitHub stars). The embedded app version is 0.1.0 and requires iOS 17.0. This is an automated discovery, not a security audit.</summary>
+    <category term="catalog-update"/>
+  </entry>
+  <entry>
+    <title>New automatically discovered app: S2Arm</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/discovery-jhaizhou-ops-s2arm</id>
+    <link href="https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.7.4"/>
+    <updated>2026-12-08T10:04:32Z</updated>
+    <summary>Added from jhaizhou-ops/S2Arm after it met the repository and release filters (4786 GitHub stars). The embedded app version is 0.7.3 and requires iOS 18.0. This is an automated discovery, not a security audit.</summary>
+    <category term="catalog-update"/>
+  </entry>
+  <entry>
     <title>Upstream update: TwitchMods 32.4</title>
     <id>https://kb01111.github.io/Sideload-Sources/news/auto-gunnerkidBT-TwitchAdBlock-850758985</id>
     <link href="https://github.com/gunnerkidBT/TwitchAdBlock/releases/tag/v32.4-0.1.32"/>
@@ -233,22 +249,6 @@
     <link href="https://github.com/mrdrvt99/YouProEXTRA/releases/tag/ytl-ipa7"/>
     <updated>2026-12-02T20:50:50Z</updated>
     <summary>Detected official release ytl-ipa7 from mrdrvt99/YouProEXTRA. The IPA reports app version 21.47.6 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
-    <category term="catalog-update"/>
-  </entry>
-  <entry>
-    <title>Upstream update: UTM SE 5.0.9</title>
-    <id>https://kb01111.github.io/Sideload-Sources/news/auto-utmapp-UTM-762893604</id>
-    <link href="https://github.com/utmapp/UTM/releases/tag/v5.0.9-2"/>
-    <updated>2026-11-18T10:11:45Z</updated>
-    <summary>Detected official release v5.0.9-2 from utmapp/UTM. The IPA reports app version 5.0.9 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.</summary>
-    <category term="catalog-update"/>
-  </entry>
-  <entry>
-    <title>Upstream update: TwitchMods 32.3</title>
-    <id>https://kb01111.github.io/Sideload-Sources/news/auto-gunnerkidBT-TwitchAdBlock-828159280</id>
-    <link href="https://github.com/gunnerkidBT/TwitchAdBlock/releases/tag/v32.3-0.1.30"/>
-    <updated>2026-12-03T17:04:08Z</updated>
-    <summary>Detected official release v32.3-0.1.30 from gunnerkidBT/TwitchAdBlock. The IPA reports app version 32.3 and requires iOS 16.4. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
     <category term="catalog-update"/>
   </entry>
 </feed>

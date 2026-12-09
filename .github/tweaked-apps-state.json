@@ -513,6 +513,28 @@
       "minOSVersion": "15.0",
       "size": 83210313,
       "downloadURL": "https://github.com/shermanko/FullGram/releases/download/build-3861/Telegram.ipa"
+    },
+    "jhaizhou-ops/S2Arm": {
+      "releaseId": 473532056,
+      "tag": "v0.7.4",
+      "assetId": 849839242,
+      "assetUpdatedAt": "2026-12-08T10:01:38Z",
+      "version": "0.7.3",
+      "minOSVersion": "18.0",
+      "size": 23601346,
+      "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.7.4/S2Arm.ipa",
+      "discoveredAt": "2026-12-09T03:32:11.574204Z"
+    },
+    "flectar/mail": {
+      "releaseId": 468443886,
+      "tag": "v0.1.0-beta.1",
+      "assetId": 829384616,
+      "assetUpdatedAt": "2026-12-03T22:37:50Z",
+      "version": "0.1.0",
+      "minOSVersion": "17.0",
+      "size": 50212147,
+      "downloadURL": "https://github.com/flectar/mail/releases/download/v0.1.0-beta.1/flectar-mail-0.1.0-beta.1-ios-arm64.ipa",
+      "discoveredAt": "2026-12-09T03:32:11.574204Z"
     }
   }
 }
