@@ -5,12 +5,20 @@
   <id>https://kb01111.github.io/Sideload-Sources/feed.xml</id>
   <link href="https://kb01111.github.io/Sideload-Sources/feed.xml" rel="self"/>
   <link href="https://kb01111.github.io/Sideload-Sources/" rel="alternate" type="text/html"/>
-  <updated>2026-12-09T11:35:49Z</updated>
+  <updated>2026-12-09T14:05:46Z</updated>
   <author><name>KB01111</name><uri>https://github.com/KB01111</uri></author>
   <icon>https://kb01111.github.io/Sideload-Sources/assets/og-image.png</icon>
   <logo>https://kb01111.github.io/Sideload-Sources/assets/og-image.png</logo>
   <rights>Catalog metadata under the MIT License; apps remain under their upstream licenses.</rights>
   <generator uri="https://github.com/KB01111/Sideload-Sources">catalog_docs.py</generator>
+  <entry>
+    <title>Upstream update: PPSSPP 20000.0.0</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-hrydgard-ppsspp-855651484</id>
+    <link href="https://github.com/hrydgard/ppsspp/releases/tag/v2.0"/>
+    <updated>2026-12-09T14:05:46Z</updated>
+    <summary>Detected official release v2.0 from hrydgard/ppsspp. The IPA reports app version 20000.0.0 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
+    <category term="catalog-update"/>
+  </entry>
   <entry>
     <title>Upstream update: Mirarr 3.3.6</title>
     <id>https://kb01111.github.io/Sideload-Sources/news/auto-mirarr-app-mirarr-855100523</id>
@@ -241,14 +249,6 @@
     <link href="https://github.com/FrizzleM/SideInstaller/releases/tag/v2.4.1"/>
     <updated>2026-12-04T08:36:13Z</updated>
     <summary>Detected official release v2.4.1 from FrizzleM/SideInstaller. The IPA reports app version 2.4.1 and requires iOS 17.4. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
-    <category term="catalog-update"/>
-  </entry>
-  <entry>
-    <title>Catalog expanded to 47 apps — now fully auto-updated</title>
-    <id>https://kb01111.github.io/Sideload-Sources/news/catalog-2026-12-04-auto-update-all</id>
-    <link href="https://github.com/KB01111/Sideload-Sources"/>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <summary>Every listing is now tracked by the scheduled GitHub Action, including Delta, Provenance, UTM, PPSSPP, AltStore Classic, Code App, Dolphin, Henge, Breeze, Reynard, SideInstaller and BHInstagram. New in this update: 8 apps plus a BHTwitter + NeoFreeBird variant listing. All packages remain first-party GitHub Release assets.</summary>
     <category term="catalog-update"/>
   </entry>
 </feed>

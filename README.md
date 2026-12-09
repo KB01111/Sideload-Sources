@@ -82,7 +82,7 @@ The catalog currently contains **50 entries** across seven categories. Everythin
 | [**Madeira**](https://kb01111.github.io/Sideload-Sources/apps/madeira.html) | Run x86-64 Windows PC games on jailed iOS via FEX-Emu + Wine + DXMT | `0.2.0` | 18.0+ | [willfaust/Madeira](https://github.com/willfaust/Madeira/releases) |
 | [**Pocket8**](https://kb01111.github.io/Sideload-Sources/apps/pocket8.html) | Open-source PICO-8 cartridge player for iOS | `1.6.2` | 15.0+ | [jevonlipsey/pico-ios](https://github.com/jevonlipsey/pico-ios/releases) |
 | [**PojavLauncher**](https://kb01111.github.io/Sideload-Sources/apps/pojavlauncher.html) | Minecraft: Java Edition on iOS (Swift/ObjC + Java) | `2.2` | 12.2+ | [PojavLauncherTeam/PojavLauncher_iOS](https://github.com/PojavLauncherTeam/PojavLauncher_iOS/releases) |
-| [**PPSSPP**](https://kb01111.github.io/Sideload-Sources/apps/ppsspp.html) | PSP emulator (iOS, Android, Desktop) | `1.20.4` | 11.0+ | [hrydgard/ppsspp](https://github.com/hrydgard/ppsspp/releases) |
+| [**PPSSPP**](https://kb01111.github.io/Sideload-Sources/apps/ppsspp.html) | PSP emulator (iOS, Android, Desktop) | `20000.0.0` | 15.0+ | [hrydgard/ppsspp](https://github.com/hrydgard/ppsspp/releases) |
 | [**Provenance Alpha**](https://kb01111.github.io/Sideload-Sources/apps/provenance-alpha.html) | Preview build of the multi-system emulator frontend | `3.4.0` | 17.0+ | [Provenance-Emu/Provenance](https://github.com/Provenance-Emu/Provenance/releases) |
 | [**Provenance**](https://kb01111.github.io/Sideload-Sources/apps/provenance.html) | Multi-system emulator frontend for iOS/tvOS | `3.3.0` | 16.0+ | [Provenance-Emu/Provenance](https://github.com/Provenance-Emu/Provenance/releases) |
 | [**S2Arm**](https://kb01111.github.io/Sideload-Sources/apps/s2arm.html) | Run your own Switch games natively on iPhone, iPad, Mac and Android (Beta) | `0.7.3` | 18.0+ | [jhaizhou-ops/S2Arm](https://github.com/jhaizhou-ops/S2Arm/releases) |
@@ -211,4 +211,4 @@ If this source saved you a search, a broken download or a sketchy mirror, a star
 
 The catalog tooling, documentation and generated metadata in this repository are released under the [MIT License](LICENSE). App packages remain the property of their upstream authors and are governed by their own licenses. This project is not affiliated with Apple, SideStore, AltStore, or any app vendor.
 
-<!-- seo-state:855f895504f3a7f7 -->
+<!-- seo-state:093461758162c64f -->

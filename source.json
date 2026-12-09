@@ -196,13 +196,21 @@
       "iconURL": "https://github.com/hrydgard.png",
       "tintColor": "1ABC9C",
       "category": "games",
-      "size": 31124277,
-      "version": "1.20.4",
-      "versionDate": "2026-05-16T12:42:59Z",
-      "versionDescription": "PPSSPP upstream release v1.20.4; embedded app version 1.20.4. Requires iOS 11.0 or later.",
-      "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v1.20.4/PPSSPP-iOS-v1.20.4.ipa",
-      "minOSVersion": "11.0",
+      "size": 20422762,
+      "version": "20000.0.0",
+      "versionDate": "2026-12-09T14:05:46Z",
+      "versionDescription": "PPSSPP upstream release v2.0; embedded app version 20000.0.0. Requires iOS 15.0 or later.",
+      "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0/PPSSPP-iOS-v2.0.ipa",
+      "minOSVersion": "15.0",
       "versions": [
+        {
+          "version": "20000.0.0",
+          "date": "2026-12-09T14:05:46Z",
+          "size": 20422762,
+          "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0/PPSSPP-iOS-v2.0.ipa",
+          "localizedDescription": "PPSSPP upstream release v2.0; embedded app version 20000.0.0. Requires iOS 15.0 or later.",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "1.20.4",
           "date": "2026-05-16T12:42:59Z",
@@ -1858,6 +1866,16 @@
   ],
   "news": [
     {
+      "title": "Upstream update: PPSSPP 20000.0.0",
+      "identifier": "auto-hrydgard-ppsspp-855651484",
+      "caption": "Detected official release v2.0 from hrydgard/ppsspp. The IPA reports app version 20000.0.0 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-09T14:05:46Z",
+      "tintColor": "1ABC9C",
+      "imageURL": "https://github.com/hrydgard.png",
+      "notify": true,
+      "url": "https://github.com/hrydgard/ppsspp/releases/tag/v2.0"
+    },
+    {
       "title": "Upstream update: Mirarr 3.3.6",
       "identifier": "auto-mirarr-app-mirarr-855100523",
       "caption": "Detected official release 3.3.6 from mirarr-app/mirarr. The IPA reports app version 3.3.6 and requires iOS 13.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
@@ -2146,16 +2164,6 @@
       "imageURL": "https://github.com/FrizzleM.png",
       "notify": true,
       "url": "https://github.com/FrizzleM/SideInstaller/releases/tag/v2.4.1"
-    },
-    {
-      "title": "Catalog expanded to 47 apps — now fully auto-updated",
-      "identifier": "catalog-2026-12-04-auto-update-all",
-      "caption": "Every listing is now tracked by the scheduled GitHub Action, including Delta, Provenance, UTM, PPSSPP, AltStore Classic, Code App, Dolphin, Henge, Breeze, Reynard, SideInstaller and BHInstagram. New in this update: 8 apps plus a BHTwitter + NeoFreeBird variant listing. All packages remain first-party GitHub Release assets.",
-      "date": "2026-12-04T00:00:00Z",
-      "tintColor": "0A84FF",
-      "imageURL": "https://github.com/KB01111.png",
-      "notify": true,
-      "url": "https://github.com/KB01111/Sideload-Sources"
     }
   ],
   "headerURL": "https://kb01111.github.io/Sideload-Sources/assets/og-image.png"
