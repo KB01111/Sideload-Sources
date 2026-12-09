@@ -1,7 +1,7 @@
 {
   "name": "Kevin's GitHub Sideload Source",
   "identifier": "com.kevin.legit-github-sideload",
-  "subtitle": "48 direct GitHub Release IPAs — emulators, tweaked apps and dev tools, auto-updated",
+  "subtitle": "50 direct GitHub Release IPAs — emulators, tweaked apps and dev tools, auto-updated",
   "description": "SideStore/AltStore source with 50 direct upstream GitHub Release IPAs. Emulators, open-source apps, modified clients and developer tools — every package links to its original GitHub release, with no repacks. Alpha, beta and nightly builds are labelled previews. All listings are checked by a scheduled updater. Add via SideStore: Settings > Sources > Add Source > https://kb01111.github.io/Sideload-Sources/source.json",
   "iconURL": "https://github.com/KB01111.png",
   "website": "https://kb01111.github.io/Sideload-Sources/",
@@ -297,13 +297,21 @@
       "iconURL": "https://github.com/khcrysalis.png",
       "tintColor": "848EF9",
       "category": "utilities",
-      "size": 14241853,
-      "version": "2.9.0",
-      "versionDate": "2026-07-05T02:11:53Z",
-      "versionDescription": "Feather upstream release v2.9.0; embedded app version 2.9.0. Requires iOS 16.0 or later.",
-      "downloadURL": "https://github.com/claration/feather/releases/download/v2.9.0/Feather.ipa",
+      "size": 14207944,
+      "version": "2.10.0",
+      "versionDate": "2026-12-09T05:49:34Z",
+      "versionDescription": "Feather upstream release v2.10.1; embedded app version 2.10.0. Requires iOS 16.0 or later.",
+      "downloadURL": "https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa",
       "minOSVersion": "16.0",
       "versions": [
+        {
+          "version": "2.10.0",
+          "date": "2026-12-09T05:49:34Z",
+          "size": 14207944,
+          "downloadURL": "https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa",
+          "localizedDescription": "Feather upstream release v2.10.1; embedded app version 2.10.0. Requires iOS 16.0 or later.",
+          "minOSVersion": "16.0"
+        },
         {
           "version": "2.9.0",
           "date": "2026-07-05T02:11:53Z",
@@ -1215,13 +1223,21 @@
         "privacy": []
       },
       "screenshots": [],
-      "version": "355.0_1.13.1",
-      "versionDate": "2026-11-28T13:33:28Z",
-      "versionDescription": "Unbound official IPA, Discord 355.0_1.13.1, upstream release loader-latest. The current inspected build contains five app extensions; free signing may use multiple App IDs. Discord updates can break compatibility. Requires iOS 16.0 or later.",
+      "version": "355.0_1.13.2",
+      "versionDate": "2026-12-09T04:24:28Z",
+      "versionDescription": "Unbound official IPA, Discord 355.0_1.13.2, upstream release loader-latest. Requires iOS 16.0 or later.",
       "downloadURL": "https://github.com/marioparaschiv/unbound/releases/download/loader-latest/Unbound.ipa",
-      "size": 85569830,
+      "size": 85561973,
       "minOSVersion": "16.0",
       "versions": [
+        {
+          "version": "355.0_1.13.2",
+          "date": "2026-12-09T04:24:28Z",
+          "size": 85561973,
+          "downloadURL": "https://github.com/marioparaschiv/unbound/releases/download/loader-latest/Unbound.ipa",
+          "localizedDescription": "Unbound official IPA, Discord 355.0_1.13.2, upstream release loader-latest. Requires iOS 16.0 or later.",
+          "minOSVersion": "16.0"
+        },
         {
           "version": "355.0_1.13.1",
           "date": "2026-11-28T13:33:28Z",
@@ -1252,46 +1268,6 @@
           "size": 85567823,
           "downloadURL": "https://github.com/marioparaschiv/unbound/releases/download/loader-latest/Unbound.ipa",
           "localizedDescription": "Unbound official IPA, Discord 355.0_1.12.7, upstream release loader-latest. The current inspected build contains five app extensions; free signing may use multiple App IDs. Discord updates can break compatibility. Requires iOS 16.0 or later.",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "355.0_1.12.4",
-          "date": "2026-11-25T19:27:58Z",
-          "size": 85569193,
-          "downloadURL": "https://github.com/marioparaschiv/unbound/releases/download/loader-latest/Unbound.ipa",
-          "localizedDescription": "Unbound official IPA, Discord 355.0_1.12.4, upstream release loader-latest. The current inspected build contains five app extensions; free signing may use multiple App IDs. Discord updates can break compatibility. Requires iOS 16.0 or later.",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "354.0_1.12.4",
-          "date": "2026-11-23T05:36:28Z",
-          "size": 104245417,
-          "downloadURL": "https://github.com/marioparaschiv/unbound/releases/download/discord-354.0-ios/Unbound.ipa",
-          "localizedDescription": "Unbound official IPA, Discord 354.0_1.12.4, upstream release discord-354.0-ios. The current inspected build contains five app extensions; free signing may use multiple App IDs. Discord updates can break compatibility. Requires iOS 16.0 or later.",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "354.0_1.12.2",
-          "date": "2026-11-22T03:49:08Z",
-          "size": 104242152,
-          "downloadURL": "https://github.com/marioparaschiv/unbound/releases/download/loader-latest/Unbound.ipa",
-          "localizedDescription": "Unbound official IPA, Discord 354.0_1.12.2, upstream release loader-latest. The current inspected build contains five app extensions; free signing may use multiple App IDs. Discord updates can break compatibility. Requires iOS 16.0 or later.",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "354.0_1.12.0",
-          "date": "2026-11-21T22:42:24Z",
-          "size": 104241143,
-          "downloadURL": "https://github.com/marioparaschiv/unbound/releases/download/loader-latest/Unbound.ipa",
-          "localizedDescription": "Unbound official IPA, Discord 354.0_1.12.0, upstream release loader-latest. The current inspected build contains five app extensions; free signing may use multiple App IDs. Discord updates can break compatibility. Requires iOS 16.0 or later.",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "354.0_1.11.0",
-          "date": "2026-11-19T02:47:15Z",
-          "size": 104175897,
-          "downloadURL": "https://github.com/marioparaschiv/unbound/releases/download/loader-latest/Unbound.ipa",
-          "localizedDescription": "Unbound official IPA, Discord 354.0_1.11.0, upstream release loader-latest. The current inspected build contains five app extensions; free signing may use multiple App IDs. Discord updates can break compatibility. Requires iOS 16.0 or later.",
           "minOSVersion": "16.0"
         },
         {
@@ -1874,6 +1850,26 @@
   ],
   "news": [
     {
+      "title": "Upstream update: Feather 2.10.0",
+      "identifier": "auto-claration-feather-853853739",
+      "caption": "Detected official release v2.10.1 from claration/feather. The IPA reports app version 2.10.0 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-09T05:49:34Z",
+      "tintColor": "848EF9",
+      "imageURL": "https://github.com/khcrysalis.png",
+      "notify": true,
+      "url": "https://github.com/claration/feather/releases/tag/v2.10.1"
+    },
+    {
+      "title": "Upstream update: Unbound 355.0_1.13.2",
+      "identifier": "auto-marioparaschiv-unbound-853691240",
+      "caption": "Detected official release loader-latest from marioparaschiv/unbound. The IPA reports app version 355.0_1.13.2 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-09T04:24:28Z",
+      "tintColor": "5865F2",
+      "imageURL": "https://github.com/marioparaschiv.png",
+      "notify": true,
+      "url": "https://github.com/marioparaschiv/unbound/releases/tag/loader-latest"
+    },
+    {
       "title": "New automatically discovered app: Flectar Mail",
       "identifier": "discovery-flectar-mail",
       "caption": "Added from flectar/mail after it met the repository and release filters (3581 GitHub stars). The embedded app version is 0.1.0 and requires iOS 17.0. This is an automated discovery, not a security audit.",
@@ -2152,26 +2148,6 @@
       "imageURL": "https://github.com/RileyTestut.png",
       "notify": true,
       "url": "https://github.com/RileyTestut/Delta/releases/tag/v1.6"
-    },
-    {
-      "title": "Upstream update: Feather 2.9.0",
-      "identifier": "auto-claration-feather-466792685",
-      "caption": "Detected official release v2.9.0 from claration/feather. The IPA reports app version 2.9.0 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
-      "date": "2026-07-05T02:11:53Z",
-      "tintColor": "848EF9",
-      "imageURL": "https://github.com/khcrysalis.png",
-      "notify": true,
-      "url": "https://github.com/claration/feather/releases/tag/v2.9.0"
-    },
-    {
-      "title": "Upstream update: YouProEXTRA 21.47.6",
-      "identifier": "auto-mrdrvt99-YouProEXTRA-823620343",
-      "caption": "Detected official release ytl-ipa7 from mrdrvt99/YouProEXTRA. The IPA reports app version 21.47.6 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-12-02T20:50:50Z",
-      "tintColor": "FF0000",
-      "imageURL": "https://github.com/mrdrvt99.png",
-      "notify": true,
-      "url": "https://github.com/mrdrvt99/YouProEXTRA/releases/tag/ytl-ipa7"
     }
   ],
   "headerURL": "https://kb01111.github.io/Sideload-Sources/assets/og-image.png"

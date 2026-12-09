@@ -5,12 +5,28 @@
   <id>https://kb01111.github.io/Sideload-Sources/feed.xml</id>
   <link href="https://kb01111.github.io/Sideload-Sources/feed.xml" rel="self"/>
   <link href="https://kb01111.github.io/Sideload-Sources/" rel="alternate" type="text/html"/>
-  <updated>2026-12-08T14:14:48Z</updated>
+  <updated>2026-12-09T05:49:34Z</updated>
   <author><name>KB01111</name><uri>https://github.com/KB01111</uri></author>
   <icon>https://kb01111.github.io/Sideload-Sources/assets/og-image.png</icon>
   <logo>https://kb01111.github.io/Sideload-Sources/assets/og-image.png</logo>
   <rights>Catalog metadata under the MIT License; apps remain under their upstream licenses.</rights>
   <generator uri="https://github.com/KB01111/Sideload-Sources">catalog_docs.py</generator>
+  <entry>
+    <title>Upstream update: Feather 2.10.0</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-claration-feather-853853739</id>
+    <link href="https://github.com/claration/feather/releases/tag/v2.10.1"/>
+    <updated>2026-12-09T05:49:34Z</updated>
+    <summary>Detected official release v2.10.1 from claration/feather. The IPA reports app version 2.10.0 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
+    <category term="catalog-update"/>
+  </entry>
+  <entry>
+    <title>Upstream update: Unbound 355.0_1.13.2</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-marioparaschiv-unbound-853691240</id>
+    <link href="https://github.com/marioparaschiv/unbound/releases/tag/loader-latest"/>
+    <updated>2026-12-09T04:24:28Z</updated>
+    <summary>Detected official release loader-latest from marioparaschiv/unbound. The IPA reports app version 355.0_1.13.2 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
+    <category term="catalog-update"/>
+  </entry>
   <entry>
     <title>New automatically discovered app: Flectar Mail</title>
     <id>https://kb01111.github.io/Sideload-Sources/news/discovery-flectar-mail</id>
@@ -233,22 +249,6 @@
     <link href="https://github.com/RileyTestut/Delta/releases/tag/v1.6"/>
     <updated>2024-07-11T01:08:23Z</updated>
     <summary>Detected official release v1.6 from RileyTestut/Delta. The IPA reports app version 1.6 and requires iOS 14.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.</summary>
-    <category term="catalog-update"/>
-  </entry>
-  <entry>
-    <title>Upstream update: Feather 2.9.0</title>
-    <id>https://kb01111.github.io/Sideload-Sources/news/auto-claration-feather-466792685</id>
-    <link href="https://github.com/claration/feather/releases/tag/v2.9.0"/>
-    <updated>2026-07-05T02:11:53Z</updated>
-    <summary>Detected official release v2.9.0 from claration/feather. The IPA reports app version 2.9.0 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.</summary>
-    <category term="catalog-update"/>
-  </entry>
-  <entry>
-    <title>Upstream update: YouProEXTRA 21.47.6</title>
-    <id>https://kb01111.github.io/Sideload-Sources/news/auto-mrdrvt99-YouProEXTRA-823620343</id>
-    <link href="https://github.com/mrdrvt99/YouProEXTRA/releases/tag/ytl-ipa7"/>
-    <updated>2026-12-02T20:50:50Z</updated>
-    <summary>Detected official release ytl-ipa7 from mrdrvt99/YouProEXTRA. The IPA reports app version 21.47.6 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
     <category term="catalog-update"/>
   </entry>
 </feed>

@@ -13,11 +13,11 @@
     "marioparaschiv/unbound": {
       "releaseId": 459833691,
       "tag": "loader-latest",
-      "assetId": 804683786,
-      "assetUpdatedAt": "2026-11-28T13:33:28Z",
-      "version": "355.0_1.13.1",
+      "assetId": 853691240,
+      "assetUpdatedAt": "2026-12-09T04:24:28Z",
+      "version": "355.0_1.13.2",
       "minOSVersion": "16.0",
-      "size": 85569830,
+      "size": 85561973,
       "downloadURL": "https://github.com/marioparaschiv/unbound/releases/download/loader-latest/Unbound.ipa"
     },
     "C0C0B01/KettuTweak": {
@@ -135,14 +135,14 @@
       "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.3.0-1/iTorrent.ipa"
     },
     "claration/feather": {
-      "releaseId": 349074542,
-      "tag": "v2.9.0",
-      "assetId": 466792685,
-      "assetUpdatedAt": "2026-07-05T02:11:19Z",
-      "version": "2.9.0",
+      "releaseId": 474717469,
+      "tag": "v2.10.1",
+      "assetId": 853853739,
+      "assetUpdatedAt": "2026-12-09T05:18:26Z",
+      "version": "2.10.0",
       "minOSVersion": "16.0",
-      "size": 14241853,
-      "downloadURL": "https://github.com/claration/feather/releases/download/v2.9.0/Feather.ipa"
+      "size": 14207944,
+      "downloadURL": "https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa"
     },
     "LiveContainer/LiveContainer": {
       "releaseId": 210969496,

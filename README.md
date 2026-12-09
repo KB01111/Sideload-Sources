@@ -91,7 +91,7 @@ The catalog currently contains **50 entries** across seven categories. Everythin
 | [**AltStore Classic**](https://kb01111.github.io/Sideload-Sources/apps/altstore-classic.html) | Official AltStore Classic — sideload apps from your iPhone | `2.3.1` | 17.4+ | [altstoreio/AltStore](https://github.com/altstoreio/AltStore/releases) |
 | [**AppDB**](https://kb01111.github.io/Sideload-Sources/apps/appdb.html) | Full client for appdb.to — sideloaded apps database | `1.1.6` | 12.0+ | [n3d1117/appdb](https://github.com/n3d1117/appdb/releases) |
 | [**Cowabunga**](https://kb01111.github.io/Sideload-Sources/apps/cowabunga.html) | iOS 14-16.1.2 MacDirtyCow toolbox — themes, tweaks, no jailbreak | `10.3.2` | 14.0+ | [leminlimez/Cowabunga](https://github.com/leminlimez/Cowabunga/releases) |
-| [**Feather**](https://kb01111.github.io/Sideload-Sources/apps/feather.html) | On-device IPA signer &amp; installer | `2.9.0` | 16.0+ | [claration/feather](https://github.com/claration/feather/releases) |
+| [**Feather**](https://kb01111.github.io/Sideload-Sources/apps/feather.html) | On-device IPA signer &amp; installer | `2.10.0` | 16.0+ | [claration/feather](https://github.com/claration/feather/releases) |
 | [**Flectar Mail**](https://kb01111.github.io/Sideload-Sources/apps/flectar-mail.html) | Built from the ground up for speed | `0.1.0` | 17.0+ | [flectar/mail](https://github.com/flectar/mail/releases) |
 | [**GuoApp**](https://kb01111.github.io/Sideload-Sources/apps/guoapp.html) | Community-maintained iOS app | `2.0.6` | 15.5+ | [Xanerix/guoapp](https://github.com/Xanerix/guoapp/releases) |
 | [**Henge**](https://kb01111.github.io/Sideload-Sources/apps/henge.html) | Run macOS on iOS and iPadOS | `0.3.0` | 17.0+ | [Leviidev/Henge](https://github.com/Leviidev/Henge/releases) |
@@ -126,7 +126,7 @@ The catalog currently contains **50 entries** across seven categories. Everythin
 | **Social** | | | | |
 | [**Apollo (Patched)**](https://kb01111.github.io/Sideload-Sources/apps/apollo-patched.html) | Reddit's Apollo — revived with custom API key (tweaked) | `1.15.11-0.1.3` | 15.0+ | [ichitaso/ApolloPatcher](https://github.com/ichitaso/ApolloPatcher/releases) |
 | [**BHInstagram**](https://kb01111.github.io/Sideload-Sources/apps/bhinstagram.html) | Modified Instagram with ad blocking and media downloads (tweaked) | `1.2` | 15.1+ | [BandarHL/BHInstagram](https://github.com/BandarHL/BHInstagram/releases) |
-| [**Discord Mods (Unbound / KettuTweak)**](https://kb01111.github.io/Sideload-Sources/apps/discord-mods-unbound-kettutweak.html) | Choose a community-modified Discord build | `355.0_1.13.1` | 16.0+ | [marioparaschiv/unbound](https://github.com/marioparaschiv/unbound/releases) |
+| [**Discord Mods (Unbound / KettuTweak)**](https://kb01111.github.io/Sideload-Sources/apps/discord-mods-unbound-kettutweak.html) | Choose a community-modified Discord build | `355.0_1.13.2` | 16.0+ | [marioparaschiv/unbound](https://github.com/marioparaschiv/unbound/releases) |
 | [**FullGram**](https://kb01111.github.io/Sideload-Sources/apps/fullgram.html) | Unofficial Telegram client — use a secondary account | `13.3-3861` | 15.0+ | [shermanko/FullGram](https://github.com/shermanko/FullGram/releases) |
 | [**Twitter/X Mods (BHTwitter + NeoFreeBird)**](https://kb01111.github.io/Sideload-Sources/apps/twitter-x-mods-bhtwitter-plus-neofreebird.html) | Modified X/Twitter builds with ad blocking and downloads | `7.4.0` | 15.0+ | [NeoFreeBird/app](https://github.com/NeoFreeBird/app/releases) |
 | **Books & reading** | | | | |
@@ -211,4 +211,4 @@ If this source saved you a search, a broken download or a sketchy mirror, a star
 
 The catalog tooling, documentation and generated metadata in this repository are released under the [MIT License](LICENSE). App packages remain the property of their upstream authors and are governed by their own licenses. This project is not affiliated with Apple, SideStore, AltStore, or any app vendor.
 
-<!-- seo-state:7acd945b70a18c45 -->
+<!-- seo-state:3ea0b55c7c7e0aa0 -->
