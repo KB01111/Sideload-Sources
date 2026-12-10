@@ -1535,13 +1535,21 @@
         "privacy": []
       },
       "screenshots": [],
-      "version": "2.4.2",
-      "versionDate": "2026-12-07T09:15:00Z",
-      "versionDescription": "SideInstaller upstream release v2.4.2; embedded app version 2.4.2. Requires iOS 17.4 or later.",
-      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.4.2/SideInstaller.ipa",
-      "size": 12014652,
+      "version": "2.5.0",
+      "versionDate": "2026-12-10T11:15:15Z",
+      "versionDescription": "SideInstaller upstream release v2.5.0; embedded app version 2.5.0. Requires iOS 17.4 or later.",
+      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.5.0/SideInstaller.ipa",
+      "size": 12088921,
       "minOSVersion": "17.4",
       "versions": [
+        {
+          "version": "2.5.0",
+          "date": "2026-12-10T11:15:15Z",
+          "size": 12088921,
+          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.5.0/SideInstaller.ipa",
+          "localizedDescription": "SideInstaller upstream release v2.5.0; embedded app version 2.5.0. Requires iOS 17.4 or later.",
+          "minOSVersion": "17.4"
+        },
         {
           "version": "2.4.2",
           "date": "2026-12-07T09:15:00Z",
@@ -1556,14 +1564,6 @@
           "size": 11996821,
           "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.4.1/SideInstaller.ipa",
           "localizedDescription": "SideInstaller upstream release v2.4.1; embedded app version 2.4.1. Requires iOS 17.4 or later.",
-          "minOSVersion": "17.4"
-        },
-        {
-          "version": "2.4.0",
-          "date": "2026-11-30T22:11:26Z",
-          "size": 11989802,
-          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.4.0/SideInstaller.ipa",
-          "localizedDescription": "SideInstaller upstream release v2.4.0; embedded app version 2.4.0. Requires iOS 17.4 or later.",
           "minOSVersion": "17.4"
         }
       ]
@@ -1905,6 +1905,16 @@
   ],
   "news": [
     {
+      "title": "Upstream update: SideInstaller 2.5.0",
+      "identifier": "auto-FrizzleM-SideInstaller-860021037",
+      "caption": "Detected official release v2.5.0 from FrizzleM/SideInstaller. The IPA reports app version 2.5.0 and requires iOS 17.4. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-10T11:15:15Z",
+      "tintColor": "00C7BE",
+      "imageURL": "https://github.com/FrizzleM.png",
+      "notify": true,
+      "url": "https://github.com/FrizzleM/SideInstaller/releases/tag/v2.5.0"
+    },
+    {
       "title": "Upstream update: StikDebug 3.3.0",
       "identifier": "auto-StikDebug-StikDebug-858114292",
       "caption": "Detected official release 3.3.0 from StikDebug/StikDebug. The IPA reports app version 3.3.0 and requires iOS 17.4. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
@@ -2193,16 +2203,6 @@
       "imageURL": "https://github.com/breeze-project-org.png",
       "notify": true,
       "url": "https://github.com/breeze-project-org/Breeze/releases/tag/v3.1.3"
-    },
-    {
-      "title": "Upstream update: MusicDL 1.0.0",
-      "identifier": "auto-guohuiyuan-go-music-dl-837204493",
-      "caption": "Detected official release v1.1.9 from guohuiyuan/go-music-dl. The IPA reports app version 1.0.0 and requires iOS 13.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
-      "date": "2026-12-05T15:36:24Z",
-      "tintColor": "4455AA",
-      "imageURL": "https://raw.githubusercontent.com/guohuiyuan/go-music-dl/main/internal/web/templates/static/images/icon.png",
-      "notify": true,
-      "url": "https://github.com/guohuiyuan/go-music-dl/releases/tag/v1.1.9"
     }
   ],
   "headerURL": "https://kb01111.github.io/Sideload-Sources/assets/og-image.png"

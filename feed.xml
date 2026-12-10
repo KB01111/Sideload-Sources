@@ -5,12 +5,20 @@
   <id>https://kb01111.github.io/Sideload-Sources/feed.xml</id>
   <link href="https://kb01111.github.io/Sideload-Sources/feed.xml" rel="self"/>
   <link href="https://kb01111.github.io/Sideload-Sources/" rel="alternate" type="text/html"/>
-  <updated>2026-12-10T04:11:02Z</updated>
+  <updated>2026-12-10T11:15:15Z</updated>
   <author><name>KB01111</name><uri>https://github.com/KB01111</uri></author>
   <icon>https://kb01111.github.io/Sideload-Sources/assets/og-image.png</icon>
   <logo>https://kb01111.github.io/Sideload-Sources/assets/og-image.png</logo>
   <rights>Catalog metadata under the MIT License; apps remain under their upstream licenses.</rights>
   <generator uri="https://github.com/KB01111/Sideload-Sources">catalog_docs.py</generator>
+  <entry>
+    <title>Upstream update: SideInstaller 2.5.0</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-FrizzleM-SideInstaller-860021037</id>
+    <link href="https://github.com/FrizzleM/SideInstaller/releases/tag/v2.5.0"/>
+    <updated>2026-12-10T11:15:15Z</updated>
+    <summary>Detected official release v2.5.0 from FrizzleM/SideInstaller. The IPA reports app version 2.5.0 and requires iOS 17.4. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
+    <category term="catalog-update"/>
+  </entry>
   <entry>
     <title>Upstream update: StikDebug 3.3.0</title>
     <id>https://kb01111.github.io/Sideload-Sources/news/auto-StikDebug-StikDebug-858114292</id>
@@ -241,14 +249,6 @@
     <link href="https://github.com/breeze-project-org/Breeze/releases/tag/v3.1.3"/>
     <updated>2026-12-06T05:42:29Z</updated>
     <summary>Detected official release v3.1.3 from breeze-project-org/Breeze. The IPA reports app version 3.1.3 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
-    <category term="catalog-update"/>
-  </entry>
-  <entry>
-    <title>Upstream update: MusicDL 1.0.0</title>
-    <id>https://kb01111.github.io/Sideload-Sources/news/auto-guohuiyuan-go-music-dl-837204493</id>
-    <link href="https://github.com/guohuiyuan/go-music-dl/releases/tag/v1.1.9"/>
-    <updated>2026-12-05T15:36:24Z</updated>
-    <summary>Detected official release v1.1.9 from guohuiyuan/go-music-dl. The IPA reports app version 1.0.0 and requires iOS 13.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.</summary>
     <category term="catalog-update"/>
   </entry>
 </feed>
