@@ -626,6 +626,21 @@
       "upstreamRepo": "flectar/mail",
       "primaryRepo": "flectar/mail",
       "primaryStateKey": "flectar/mail"
+    },
+    "auto-huami1314-gestaltx": {
+      "name": "GestaltX",
+      "bundleIdentifier": "com.huami.gestultx",
+      "developerName": "huami1314",
+      "subtitle": "An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device",
+      "localizedDescription": "An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device presets, backups. GitHub discovery signal: 9469 repository stars at addition; this is not a user rating. Automatically discovered using GitHub popularity and recent-activity signals. The package is not security-audited or endorsed; review the upstream project before installing.",
+      "iconURL": "https://github.com/huami1314.png",
+      "tintColor": "4455AA",
+      "category": "utilities",
+      "autoDiscovered": true,
+      "discoveryStars": 9469,
+      "upstreamRepo": "huami1314/GestaltX",
+      "primaryRepo": "huami1314/GestaltX",
+      "primaryStateKey": "huami1314/GestaltX"
     }
   },
   "projects": [
@@ -1247,6 +1262,18 @@
       "expectedBundleIdentifier": "com.flectar.mail",
       "releasePolicy": "latest-stable-single-ipa-within-45-days",
       "description": "Automatically tracked IPA from flectar/mail, upstream release {tag} (embedded app version {version}).",
+      "minimumIOSNote": "Read from the bundled app Info.plist."
+    },
+    {
+      "repo": "huami1314/GestaltX",
+      "group": "auto-huami1314-gestaltx",
+      "displayName": "GestaltX",
+      "assetGlob": "*.ipa",
+      "requireSingleIPA": true,
+      "autoDiscovered": true,
+      "expectedBundleIdentifier": "com.huami.gestultx",
+      "releasePolicy": "latest-stable-single-ipa-within-45-days",
+      "description": "Automatically tracked IPA from huami1314/GestaltX, upstream release {tag} (embedded app version {version}).",
       "minimumIOSNote": "Read from the bundled app Info.plist."
     }
   ]

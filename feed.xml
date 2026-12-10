@@ -12,6 +12,14 @@
   <rights>Catalog metadata under the MIT License; apps remain under their upstream licenses.</rights>
   <generator uri="https://github.com/KB01111/Sideload-Sources">catalog_docs.py</generator>
   <entry>
+    <title>New automatically discovered app: GestaltX</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/discovery-huami1314-gestaltx</id>
+    <link href="https://github.com/huami1314/GestaltX/releases/tag/v1.1.1"/>
+    <updated>2026-11-13T16:46:07Z</updated>
+    <summary>Added from huami1314/GestaltX after it met the repository and release filters (9469 GitHub stars). The embedded app version is 1.1.1 and requires iOS 26.0. This is an automated discovery, not a security audit.</summary>
+    <category term="catalog-update"/>
+  </entry>
+  <entry>
     <title>Upstream update: PPSSPP 20000.0.0</title>
     <id>https://kb01111.github.io/Sideload-Sources/news/auto-hrydgard-ppsspp-855651484</id>
     <link href="https://github.com/hrydgard/ppsspp/releases/tag/v2.0"/>
@@ -241,14 +249,6 @@
     <link href="https://github.com/guohuiyuan/go-music-dl/releases/tag/v1.1.8"/>
     <updated>2026-12-04T16:33:55Z</updated>
     <summary>Detected official release v1.1.8 from guohuiyuan/go-music-dl. The IPA reports app version 1.0.0 and requires iOS 13.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.</summary>
-    <category term="catalog-update"/>
-  </entry>
-  <entry>
-    <title>Upstream update: SideInstaller 2.4.1</title>
-    <id>https://kb01111.github.io/Sideload-Sources/news/auto-FrizzleM-SideInstaller-831236031</id>
-    <link href="https://github.com/FrizzleM/SideInstaller/releases/tag/v2.4.1"/>
-    <updated>2026-12-04T08:36:13Z</updated>
-    <summary>Detected official release v2.4.1 from FrizzleM/SideInstaller. The IPA reports app version 2.4.1 and requires iOS 17.4. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
     <category term="catalog-update"/>
   </entry>
 </feed>

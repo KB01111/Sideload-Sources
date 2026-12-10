@@ -2,7 +2,7 @@
   "name": "Kevin's GitHub Sideload Source",
   "identifier": "com.kevin.legit-github-sideload",
   "subtitle": "50 direct GitHub Release IPAs — emulators, tweaked apps and dev tools, auto-updated",
-  "description": "SideStore/AltStore source with 50 direct upstream GitHub Release IPAs. Emulators, open-source apps, modified clients and developer tools — every package links to its original GitHub release, with no repacks. Alpha, beta and nightly builds are labelled previews. All listings are checked by a scheduled updater. Add via SideStore: Settings > Sources > Add Source > https://kb01111.github.io/Sideload-Sources/source.json",
+  "description": "SideStore/AltStore source with 51 direct upstream GitHub Release IPAs. Emulators, open-source apps, modified clients and developer tools — every package links to its original GitHub release, with no repacks. Alpha, beta and nightly builds are labelled previews. All listings are checked by a scheduled updater. Add via SideStore: Settings > Sources > Add Source > https://kb01111.github.io/Sideload-Sources/source.json",
   "iconURL": "https://github.com/KB01111.png",
   "website": "https://kb01111.github.io/Sideload-Sources/",
   "sourceURL": "https://kb01111.github.io/Sideload-Sources/source.json",
@@ -1862,9 +1862,50 @@
           "minOSVersion": "17.0"
         }
       ]
+    },
+    {
+      "name": "GestaltX",
+      "bundleIdentifier": "com.huami.gestultx",
+      "developerName": "huami1314",
+      "subtitle": "An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device",
+      "localizedDescription": "An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device presets, backups. GitHub discovery signal: 9469 repository stars at addition; this is not a user rating. Automatically discovered using GitHub popularity and recent-activity signals. The package is not security-audited or endorsed; review the upstream project before installing.",
+      "iconURL": "https://github.com/huami1314.png",
+      "tintColor": "4455AA",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": []
+      },
+      "screenshots": [],
+      "version": "1.1.1",
+      "versionDate": "2026-11-13T16:46:07Z",
+      "versionDescription": "Automatically tracked IPA from huami1314/GestaltX, upstream release v1.1.1 (embedded app version 1.1.1). Requires iOS 26.0 or later. Automatically discovered; review upstream before installing.",
+      "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.1.1/GestaltX_1.1.1.ipa",
+      "size": 6774794,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.1.1",
+          "date": "2026-11-13T16:46:07Z",
+          "size": 6774794,
+          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.1.1/GestaltX_1.1.1.ipa",
+          "localizedDescription": "Automatically tracked IPA from huami1314/GestaltX, upstream release v1.1.1 (embedded app version 1.1.1). Requires iOS 26.0 or later. Automatically discovered; review upstream before installing.",
+          "minOSVersion": "26.0"
+        }
+      ]
     }
   ],
   "news": [
+    {
+      "title": "New automatically discovered app: GestaltX",
+      "identifier": "discovery-huami1314-gestaltx",
+      "caption": "Added from huami1314/GestaltX after it met the repository and release filters (9469 GitHub stars). The embedded app version is 1.1.1 and requires iOS 26.0. This is an automated discovery, not a security audit.",
+      "date": "2026-11-13T16:46:07Z",
+      "tintColor": "4455AA",
+      "imageURL": "https://github.com/huami1314.png",
+      "notify": false,
+      "url": "https://github.com/huami1314/GestaltX/releases/tag/v1.1.1"
+    },
     {
       "title": "Upstream update: PPSSPP 20000.0.0",
       "identifier": "auto-hrydgard-ppsspp-855651484",
@@ -2154,16 +2195,6 @@
       "imageURL": "https://raw.githubusercontent.com/guohuiyuan/go-music-dl/main/internal/web/templates/static/images/icon.png",
       "notify": true,
       "url": "https://github.com/guohuiyuan/go-music-dl/releases/tag/v1.1.8"
-    },
-    {
-      "title": "Upstream update: SideInstaller 2.4.1",
-      "identifier": "auto-FrizzleM-SideInstaller-831236031",
-      "caption": "Detected official release v2.4.1 from FrizzleM/SideInstaller. The IPA reports app version 2.4.1 and requires iOS 17.4. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-12-04T08:36:13Z",
-      "tintColor": "00C7BE",
-      "imageURL": "https://github.com/FrizzleM.png",
-      "notify": true,
-      "url": "https://github.com/FrizzleM/SideInstaller/releases/tag/v2.4.1"
     }
   ],
   "headerURL": "https://kb01111.github.io/Sideload-Sources/assets/og-image.png"

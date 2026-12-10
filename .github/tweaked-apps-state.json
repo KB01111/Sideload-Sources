@@ -535,6 +535,17 @@
       "size": 50212147,
       "downloadURL": "https://github.com/flectar/mail/releases/download/v0.1.0-beta.1/flectar-mail-0.1.0-beta.1-ios-arm64.ipa",
       "discoveredAt": "2026-12-09T03:32:11.574204Z"
+    },
+    "huami1314/GestaltX": {
+      "releaseId": 444479280,
+      "tag": "v1.1.1",
+      "assetId": 744397028,
+      "assetUpdatedAt": "2026-11-13T16:46:07Z",
+      "version": "1.1.1",
+      "minOSVersion": "26.0",
+      "size": 6774794,
+      "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.1.1/GestaltX_1.1.1.ipa",
+      "discoveredAt": "2026-12-10T03:32:59.177403Z"
     }
   }
 }

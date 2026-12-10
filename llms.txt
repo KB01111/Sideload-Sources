@@ -1,6 +1,6 @@
 # Kevin's GitHub Sideload Source
 
-> A SideStore and AltStore source with 50 sideloadable iOS apps. Every IPA links directly to the developer's own GitHub Release; the catalog never hosts or repacks packages.
+> A SideStore and AltStore source with 51 sideloadable iOS apps. Every IPA links directly to the developer's own GitHub Release; the catalog never hosts or repacks packages.
 
 Kevin's GitHub Sideload Source is a free, community-maintained catalog for sideloading iOS apps on iPhone and iPad. It focuses on provenance: each listing points to a first-party IPA asset on the upstream project's GitHub Releases, and package metadata is read from the IPA itself. The catalog is refreshed by a scheduled GitHub Action every six hours.
 
@@ -13,7 +13,7 @@ Kevin's GitHub Sideload Source is a free, community-maintained catalog for sidel
 
 ## Start here
 
-- [Browse all 50 apps](https://kb01111.github.io/Sideload-Sources/apps/)
+- [Browse all 51 apps](https://kb01111.github.io/Sideload-Sources/apps/)
 - [Search and filter the catalog](https://kb01111.github.io/Sideload-Sources/#catalog)
 - [How the automatic updater works](https://kb01111.github.io/Sideload-Sources/#how)
 - [Safety and expectations](https://kb01111.github.io/Sideload-Sources/#safety)
@@ -22,7 +22,7 @@ Kevin's GitHub Sideload Source is a free, community-maintained catalog for sidel
 ## Categories
 
 - [Games & emulators](https://kb01111.github.io/Sideload-Sources/apps/#games) — 10 apps. Emulators, game ports and launchers that publish their own IPA on GitHub Releases.
-- [Utilities](https://kb01111.github.io/Sideload-Sources/apps/#utilities) — 20 apps. Sideloading helpers, system customisation, browsers and everyday tools.
+- [Utilities](https://kb01111.github.io/Sideload-Sources/apps/#utilities) — 21 apps. Sideloading helpers, system customisation, browsers and everyday tools.
 - [Developer tools](https://kb01111.github.io/Sideload-Sources/apps/#developer) — 5 apps. Editors, debuggers, IPA tooling and utilities for people who build or modify apps.
 - [Entertainment](https://kb01111.github.io/Sideload-Sources/apps/#entertainment) — 6 apps. Video players, modified clients and media frontends.
 - [Music](https://kb01111.github.io/Sideload-Sources/apps/#music) — 2 apps. Open-source music clients and players.
