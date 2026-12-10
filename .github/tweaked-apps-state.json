@@ -175,14 +175,14 @@
       "downloadURL": "https://github.com/ish-app/ish/releases/download/builds/813/iSH.ipa"
     },
     "StikDebug/StikDebug": {
-      "releaseId": 438554072,
-      "tag": "3.2.2",
-      "assetId": 725349136,
-      "assetUpdatedAt": "2026-11-08T22:07:37Z",
-      "version": "3.2.2",
+      "releaseId": 476045704,
+      "tag": "3.3.0",
+      "assetId": 858114292,
+      "assetUpdatedAt": "2026-12-10T01:28:35Z",
+      "version": "3.3.0",
       "minOSVersion": "17.4",
-      "size": 16924687,
-      "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.2.2/StikDebug-3.2.2.ipa"
+      "size": 17353262,
+      "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.3.0/StikDebug-3.3.0.ipa"
     },
     "seanhowarthdev/Roam-Control": {
       "releaseId": 418792118,
@@ -205,14 +205,14 @@
       "downloadURL": "https://github.com/BandarHL/BHTwitter/releases/download/4.4/BHTwitter-sideloaded.ipa"
     },
     "NeoFreeBird/app": {
-      "releaseId": 463713185,
-      "tag": "v7.4.0",
-      "assetId": 813729841,
-      "assetUpdatedAt": "2026-11-30T17:36:35Z",
-      "version": "7.4.0",
-      "minOSVersion": "15.0",
-      "size": 296052296,
-      "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.4.0/NeoFreeBird-sideloaded-X_7.4.0_12.46.1.ipa"
+      "releaseId": 476151618,
+      "tag": "v6.11.1",
+      "assetId": 858577292,
+      "assetUpdatedAt": "2026-12-10T04:02:17Z",
+      "version": "6.11.1",
+      "minOSVersion": "15.4",
+      "size": 268396838,
+      "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v6.11.1/NeoFreeBird-sideloaded-X_6.11.1_12.51.ipa"
     },
     "PojavLauncherTeam/PojavLauncher_iOS": {
       "releaseId": 102105575,

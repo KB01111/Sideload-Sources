@@ -5,12 +5,28 @@
   <id>https://kb01111.github.io/Sideload-Sources/feed.xml</id>
   <link href="https://kb01111.github.io/Sideload-Sources/feed.xml" rel="self"/>
   <link href="https://kb01111.github.io/Sideload-Sources/" rel="alternate" type="text/html"/>
-  <updated>2026-12-09T14:05:46Z</updated>
+  <updated>2026-12-10T04:11:02Z</updated>
   <author><name>KB01111</name><uri>https://github.com/KB01111</uri></author>
   <icon>https://kb01111.github.io/Sideload-Sources/assets/og-image.png</icon>
   <logo>https://kb01111.github.io/Sideload-Sources/assets/og-image.png</logo>
   <rights>Catalog metadata under the MIT License; apps remain under their upstream licenses.</rights>
   <generator uri="https://github.com/KB01111/Sideload-Sources">catalog_docs.py</generator>
+  <entry>
+    <title>Upstream update: StikDebug 3.3.0</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-StikDebug-StikDebug-858114292</id>
+    <link href="https://github.com/StikDebug/StikDebug/releases/tag/3.3.0"/>
+    <updated>2026-12-10T01:28:35Z</updated>
+    <summary>Detected official release 3.3.0 from StikDebug/StikDebug. The IPA reports app version 3.3.0 and requires iOS 17.4. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
+    <category term="catalog-update"/>
+  </entry>
+  <entry>
+    <title>Upstream update: NeoFreeBird 6.11.1</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-NeoFreeBird-app-858577292</id>
+    <link href="https://github.com/NeoFreeBird/app/releases/tag/v6.11.1"/>
+    <updated>2026-12-10T04:11:02Z</updated>
+    <summary>Detected official release v6.11.1 from NeoFreeBird/app. The IPA reports app version 6.11.1 and requires iOS 15.4. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
+    <category term="catalog-update"/>
+  </entry>
   <entry>
     <title>New automatically discovered app: GestaltX</title>
     <id>https://kb01111.github.io/Sideload-Sources/news/discovery-huami1314-gestaltx</id>
@@ -233,22 +249,6 @@
     <link href="https://github.com/guohuiyuan/go-music-dl/releases/tag/v1.1.9"/>
     <updated>2026-12-05T15:36:24Z</updated>
     <summary>Detected official release v1.1.9 from guohuiyuan/go-music-dl. The IPA reports app version 1.0.0 and requires iOS 13.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.</summary>
-    <category term="catalog-update"/>
-  </entry>
-  <entry>
-    <title>Upstream update: LiveContainer 3.8.15</title>
-    <id>https://kb01111.github.io/Sideload-Sources/news/auto-LiveContainer-LiveContainer-835469895</id>
-    <link href="https://github.com/LiveContainer/LiveContainer/releases/tag/nightly"/>
-    <updated>2026-12-05T05:58:10Z</updated>
-    <summary>Detected official release nightly from LiveContainer/LiveContainer. The IPA reports app version 3.8.15 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
-    <category term="catalog-update"/>
-  </entry>
-  <entry>
-    <title>Upstream update: MusicDL 1.0.0</title>
-    <id>https://kb01111.github.io/Sideload-Sources/news/auto-guohuiyuan-go-music-dl-832996076</id>
-    <link href="https://github.com/guohuiyuan/go-music-dl/releases/tag/v1.1.8"/>
-    <updated>2026-12-04T16:33:55Z</updated>
-    <summary>Detected official release v1.1.8 from guohuiyuan/go-music-dl. The IPA reports app version 1.0.0 and requires iOS 13.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.</summary>
     <category term="catalog-update"/>
   </entry>
 </feed>

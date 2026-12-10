@@ -1,7 +1,7 @@
 {
   "name": "Kevin's GitHub Sideload Source",
   "identifier": "com.kevin.legit-github-sideload",
-  "subtitle": "50 direct GitHub Release IPAs — emulators, tweaked apps and dev tools, auto-updated",
+  "subtitle": "51 direct GitHub Release IPAs — emulators, tweaked apps and dev tools, auto-updated",
   "description": "SideStore/AltStore source with 51 direct upstream GitHub Release IPAs. Emulators, open-source apps, modified clients and developer tools — every package links to its original GitHub release, with no repacks. Alpha, beta and nightly builds are labelled previews. All listings are checked by a scheduled updater. Add via SideStore: Settings > Sources > Add Source > https://kb01111.github.io/Sideload-Sources/source.json",
   "iconURL": "https://github.com/KB01111.png",
   "website": "https://kb01111.github.io/Sideload-Sources/",
@@ -453,13 +453,21 @@
       "iconURL": "https://github.com/StiKDebug.png",
       "tintColor": "FF2D55",
       "category": "developer",
-      "size": 16924687,
-      "version": "3.2.2",
-      "versionDate": "2026-11-08T22:07:37Z",
-      "versionDescription": "StikDebug upstream release 3.2.2; embedded app version 3.2.2. Requires iOS 17.4 or later.",
-      "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.2.2/StikDebug-3.2.2.ipa",
+      "size": 17353262,
+      "version": "3.3.0",
+      "versionDate": "2026-12-10T01:28:35Z",
+      "versionDescription": "StikDebug upstream release 3.3.0; embedded app version 3.3.0. Requires iOS 17.4 or later.",
+      "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.3.0/StikDebug-3.3.0.ipa",
       "minOSVersion": "17.4",
       "versions": [
+        {
+          "version": "3.3.0",
+          "date": "2026-12-10T01:28:35Z",
+          "size": 17353262,
+          "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.3.0/StikDebug-3.3.0.ipa",
+          "localizedDescription": "StikDebug upstream release 3.3.0; embedded app version 3.3.0. Requires iOS 17.4 or later.",
+          "minOSVersion": "17.4"
+        },
         {
           "version": "3.2.2",
           "date": "2026-11-08T22:07:37Z",
@@ -601,20 +609,20 @@
       "iconURL": "https://github.com/BandarHL.png",
       "tintColor": "1DA1F2",
       "category": "social",
-      "size": 296052296,
-      "version": "7.4.0",
-      "versionDate": "2026-11-30T17:48:50Z",
-      "versionDescription": "NeoFreeBird v7.4.0 modified X/Twitter build; embedded app version 12.46.1. Requires iOS 15.0 or later.",
-      "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.4.0/NeoFreeBird-sideloaded-X_7.4.0_12.46.1.ipa",
-      "minOSVersion": "15.0",
+      "size": 268396838,
+      "version": "6.11.1",
+      "versionDate": "2026-12-10T04:11:02Z",
+      "versionDescription": "NeoFreeBird v6.11.1 modified X/Twitter build; embedded app version 12.51. Requires iOS 15.4 or later.",
+      "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v6.11.1/NeoFreeBird-sideloaded-X_6.11.1_12.51.ipa",
+      "minOSVersion": "15.4",
       "versions": [
         {
-          "version": "7.4.0",
-          "date": "2026-11-30T17:48:50Z",
-          "size": 296052296,
-          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.4.0/NeoFreeBird-sideloaded-X_7.4.0_12.46.1.ipa",
-          "localizedDescription": "NeoFreeBird v7.4.0 modified X/Twitter build; embedded app version 12.46.1. Requires iOS 15.0 or later.",
-          "minOSVersion": "15.0"
+          "version": "6.11.1",
+          "date": "2026-12-10T04:11:02Z",
+          "size": 268396838,
+          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v6.11.1/NeoFreeBird-sideloaded-X_6.11.1_12.51.ipa",
+          "localizedDescription": "NeoFreeBird v6.11.1 modified X/Twitter build; embedded app version 12.51. Requires iOS 15.4 or later.",
+          "minOSVersion": "15.4"
         },
         {
           "version": "4.4",
@@ -1897,6 +1905,26 @@
   ],
   "news": [
     {
+      "title": "Upstream update: StikDebug 3.3.0",
+      "identifier": "auto-StikDebug-StikDebug-858114292",
+      "caption": "Detected official release 3.3.0 from StikDebug/StikDebug. The IPA reports app version 3.3.0 and requires iOS 17.4. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-10T01:28:35Z",
+      "tintColor": "FF2D55",
+      "imageURL": "https://github.com/StiKDebug.png",
+      "notify": true,
+      "url": "https://github.com/StikDebug/StikDebug/releases/tag/3.3.0"
+    },
+    {
+      "title": "Upstream update: NeoFreeBird 6.11.1",
+      "identifier": "auto-NeoFreeBird-app-858577292",
+      "caption": "Detected official release v6.11.1 from NeoFreeBird/app. The IPA reports app version 6.11.1 and requires iOS 15.4. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-10T04:11:02Z",
+      "tintColor": "1DA1F2",
+      "imageURL": "https://github.com/BandarHL.png",
+      "notify": true,
+      "url": "https://github.com/NeoFreeBird/app/releases/tag/v6.11.1"
+    },
+    {
       "title": "New automatically discovered app: GestaltX",
       "identifier": "discovery-huami1314-gestaltx",
       "caption": "Added from huami1314/GestaltX after it met the repository and release filters (9469 GitHub stars). The embedded app version is 1.1.1 and requires iOS 26.0. This is an automated discovery, not a security audit.",
@@ -2175,26 +2203,6 @@
       "imageURL": "https://raw.githubusercontent.com/guohuiyuan/go-music-dl/main/internal/web/templates/static/images/icon.png",
       "notify": true,
       "url": "https://github.com/guohuiyuan/go-music-dl/releases/tag/v1.1.9"
-    },
-    {
-      "title": "Upstream update: LiveContainer 3.8.15",
-      "identifier": "auto-LiveContainer-LiveContainer-835469895",
-      "caption": "Detected official release nightly from LiveContainer/LiveContainer. The IPA reports app version 3.8.15 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-12-05T05:58:10Z",
-      "tintColor": "AF52DE",
-      "imageURL": "https://github.com/LiveContainer.png",
-      "notify": true,
-      "url": "https://github.com/LiveContainer/LiveContainer/releases/tag/nightly"
-    },
-    {
-      "title": "Upstream update: MusicDL 1.0.0",
-      "identifier": "auto-guohuiyuan-go-music-dl-832996076",
-      "caption": "Detected official release v1.1.8 from guohuiyuan/go-music-dl. The IPA reports app version 1.0.0 and requires iOS 13.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
-      "date": "2026-12-04T16:33:55Z",
-      "tintColor": "4455AA",
-      "imageURL": "https://raw.githubusercontent.com/guohuiyuan/go-music-dl/main/internal/web/templates/static/images/icon.png",
-      "notify": true,
-      "url": "https://github.com/guohuiyuan/go-music-dl/releases/tag/v1.1.8"
     }
   ],
   "headerURL": "https://kb01111.github.io/Sideload-Sources/assets/og-image.png"
