@@ -5,12 +5,20 @@
   <id>https://kb01111.github.io/Sideload-Sources/feed.xml</id>
   <link href="https://kb01111.github.io/Sideload-Sources/feed.xml" rel="self"/>
   <link href="https://kb01111.github.io/Sideload-Sources/" rel="alternate" type="text/html"/>
-  <updated>2026-12-10T11:15:15Z</updated>
+  <updated>2026-12-10T22:04:15Z</updated>
   <author><name>KB01111</name><uri>https://github.com/KB01111</uri></author>
   <icon>https://kb01111.github.io/Sideload-Sources/assets/og-image.png</icon>
   <logo>https://kb01111.github.io/Sideload-Sources/assets/og-image.png</logo>
   <rights>Catalog metadata under the MIT License; apps remain under their upstream licenses.</rights>
   <generator uri="https://github.com/KB01111/Sideload-Sources">catalog_docs.py</generator>
+  <entry>
+    <title>Upstream update: NeoFreeBird 7.4.2</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-NeoFreeBird-app-862528646</id>
+    <link href="https://github.com/NeoFreeBird/app/releases/tag/v7.4.2"/>
+    <updated>2026-12-10T22:04:15Z</updated>
+    <summary>Detected official release v7.4.2 from NeoFreeBird/app. The IPA reports app version 7.4.2 and requires iOS 15.4. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
+    <category term="catalog-update"/>
+  </entry>
   <entry>
     <title>Upstream update: SideInstaller 2.5.0</title>
     <id>https://kb01111.github.io/Sideload-Sources/news/auto-FrizzleM-SideInstaller-860021037</id>
@@ -241,14 +249,6 @@
     <link href="https://github.com/gunnerkidBT/TwitchAdBlock/releases/tag/v32.3-0.1.31"/>
     <updated>2026-12-06T06:10:24Z</updated>
     <summary>Detected official release v32.3-0.1.31 from gunnerkidBT/TwitchAdBlock. The IPA reports app version 32.3 and requires iOS 16.4. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.</summary>
-    <category term="catalog-update"/>
-  </entry>
-  <entry>
-    <title>Upstream update: Breeze 3.1.3</title>
-    <id>https://kb01111.github.io/Sideload-Sources/news/auto-breeze-project-org-Breeze-839665303</id>
-    <link href="https://github.com/breeze-project-org/Breeze/releases/tag/v3.1.3"/>
-    <updated>2026-12-06T05:42:29Z</updated>
-    <summary>Detected official release v3.1.3 from breeze-project-org/Breeze. The IPA reports app version 3.1.3 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
     <category term="catalog-update"/>
   </entry>
 </feed>

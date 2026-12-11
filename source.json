@@ -609,19 +609,19 @@
       "iconURL": "https://github.com/BandarHL.png",
       "tintColor": "1DA1F2",
       "category": "social",
-      "size": 268396838,
-      "version": "6.11.1",
-      "versionDate": "2026-12-10T04:11:02Z",
-      "versionDescription": "NeoFreeBird v6.11.1 modified X/Twitter build; embedded app version 12.51. Requires iOS 15.4 or later.",
-      "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v6.11.1/NeoFreeBird-sideloaded-X_6.11.1_12.51.ipa",
+      "size": 268423146,
+      "version": "7.4.2",
+      "versionDate": "2026-12-10T22:04:15Z",
+      "versionDescription": "NeoFreeBird v7.4.2 modified X/Twitter build; embedded app version 12.51. Requires iOS 15.4 or later.",
+      "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.4.2/NeoFreeBird-sideloaded-X_7.4.2_12.51.ipa",
       "minOSVersion": "15.4",
       "versions": [
         {
-          "version": "6.11.1",
-          "date": "2026-12-10T04:11:02Z",
-          "size": 268396838,
-          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v6.11.1/NeoFreeBird-sideloaded-X_6.11.1_12.51.ipa",
-          "localizedDescription": "NeoFreeBird v6.11.1 modified X/Twitter build; embedded app version 12.51. Requires iOS 15.4 or later.",
+          "version": "7.4.2",
+          "date": "2026-12-10T22:04:15Z",
+          "size": 268423146,
+          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.4.2/NeoFreeBird-sideloaded-X_7.4.2_12.51.ipa",
+          "localizedDescription": "NeoFreeBird v7.4.2 modified X/Twitter build; embedded app version 12.51. Requires iOS 15.4 or later.",
           "minOSVersion": "15.4"
         },
         {
@@ -1905,6 +1905,16 @@
   ],
   "news": [
     {
+      "title": "Upstream update: NeoFreeBird 7.4.2",
+      "identifier": "auto-NeoFreeBird-app-862528646",
+      "caption": "Detected official release v7.4.2 from NeoFreeBird/app. The IPA reports app version 7.4.2 and requires iOS 15.4. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-10T22:04:15Z",
+      "tintColor": "1DA1F2",
+      "imageURL": "https://github.com/BandarHL.png",
+      "notify": true,
+      "url": "https://github.com/NeoFreeBird/app/releases/tag/v7.4.2"
+    },
+    {
       "title": "Upstream update: SideInstaller 2.5.0",
       "identifier": "auto-FrizzleM-SideInstaller-860021037",
       "caption": "Detected official release v2.5.0 from FrizzleM/SideInstaller. The IPA reports app version 2.5.0 and requires iOS 17.4. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
@@ -2193,16 +2203,6 @@
       "imageURL": "https://github.com/gunnerkidBT.png",
       "notify": true,
       "url": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/tag/v32.3-0.1.31"
-    },
-    {
-      "title": "Upstream update: Breeze 3.1.3",
-      "identifier": "auto-breeze-project-org-Breeze-839665303",
-      "caption": "Detected official release v3.1.3 from breeze-project-org/Breeze. The IPA reports app version 3.1.3 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-12-06T05:42:29Z",
-      "tintColor": "FF9F0A",
-      "imageURL": "https://github.com/breeze-project-org.png",
-      "notify": true,
-      "url": "https://github.com/breeze-project-org/Breeze/releases/tag/v3.1.3"
     }
   ],
   "headerURL": "https://kb01111.github.io/Sideload-Sources/assets/og-image.png"
