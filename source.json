@@ -1,8 +1,8 @@
 {
   "name": "Kevin's GitHub Sideload Source",
   "identifier": "com.kevin.legit-github-sideload",
-  "subtitle": "51 direct GitHub Release IPAs — emulators, tweaked apps and dev tools, auto-updated",
-  "description": "SideStore/AltStore source with 51 direct upstream GitHub Release IPAs. Emulators, open-source apps, modified clients and developer tools — every package links to its original GitHub release, with no repacks. Alpha, beta and nightly builds are labelled previews. All listings are checked by a scheduled updater. Add via SideStore: Settings > Sources > Add Source > https://kb01111.github.io/Sideload-Sources/source.json",
+  "subtitle": "52 direct GitHub Release IPAs — emulators, tweaked apps and dev tools, auto-updated",
+  "description": "SideStore/AltStore source with 52 direct upstream GitHub Release IPAs. Emulators, open-source apps, modified clients and developer tools — every package links to its original GitHub release, with no repacks. Alpha, beta and nightly builds are labelled previews. All listings are checked by a scheduled updater. Add via SideStore: Settings > Sources > Add Source > https://kb01111.github.io/Sideload-Sources/source.json",
   "iconURL": "https://github.com/KB01111.png",
   "website": "https://kb01111.github.io/Sideload-Sources/",
   "sourceURL": "https://kb01111.github.io/Sideload-Sources/source.json",
@@ -1899,6 +1899,37 @@
           "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.1.1/GestaltX_1.1.1.ipa",
           "localizedDescription": "Automatically tracked IPA from huami1314/GestaltX, upstream release v1.1.1 (embedded app version 1.1.1). Requires iOS 26.0 or later. Automatically discovered; review upstream before installing.",
           "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
+      "name": "IPA Watch",
+      "bundleIdentifier": "org.ipawatch.app",
+      "developerName": "Amer Alotaibi",
+      "subtitle": "Track GitHub releases for sideloaded iOS apps",
+      "localizedDescription": "IPA Watch tracks GitHub releases for sideloaded iOS apps and hands IPAs to SideStore, AltStore, Feather or LCSign. Unsigned IPA; sideload/sign it with SideStore, AltStore, Feather or a compatible installer. MIT licensed and open source. Requires iOS 16.0 or later. An optional GitHub token is stored in the Keychain; no signing credentials are requested. The optional Local Network permission is used only for the optional device-pairing/installed-apps scan. The optional beta update-source search contacts the developer's search service (closed backend).",
+      "iconURL": "https://raw.githubusercontent.com/ahalotaibi/IPA-Watch/v1.3.1/ios/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "59A6FF",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": []
+      },
+      "screenshots": [],
+      "version": "1.3.3",
+      "versionDate": "2026-12-12T11:13:45Z",
+      "versionDescription": "IPA Watch upstream release v1.3.3; embedded app version 1.3.3. Requires iOS 16.0 or later.",
+      "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.3/IPA-Watch-1.3.3-unsigned.ipa",
+      "size": 6633185,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "1.3.3",
+          "date": "2026-12-12T11:13:45Z",
+          "size": 6633185,
+          "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.3/IPA-Watch-1.3.3-unsigned.ipa",
+          "localizedDescription": "IPA Watch upstream release v1.3.3; embedded app version 1.3.3. Requires iOS 16.0 or later.",
+          "minOSVersion": "16.0"
         }
       ]
     }
