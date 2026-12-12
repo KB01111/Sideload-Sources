@@ -213,4 +213,4 @@ If this source saved you a search, a broken download or a sketchy mirror, a star
 
 The catalog tooling, documentation and generated metadata in this repository are released under the [MIT License](LICENSE). App packages remain the property of their upstream authors and are governed by their own licenses. This project is not affiliated with Apple, SideStore, AltStore, or any app vendor.
 
-<!-- seo-state:8632ad37b1418832 -->
+<!-- seo-state:1504ac1de3051f43 -->
