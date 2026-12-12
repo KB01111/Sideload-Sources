@@ -546,6 +546,16 @@
       "size": 6774794,
       "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.1.1/GestaltX_1.1.1.ipa",
       "discoveredAt": "2026-12-10T03:32:59.177403Z"
+    },
+    "ahalotaibi/IPA-Watch": {
+      "releaseId": 479404633,
+      "tag": "v1.3.3",
+      "assetId": 869770032,
+      "assetUpdatedAt": "2026-12-12T11:13:43Z",
+      "version": "1.3.3",
+      "minOSVersion": "16.0",
+      "size": 6633185,
+      "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.3/IPA-Watch-1.3.3-unsigned.ipa"
     }
   }
 }

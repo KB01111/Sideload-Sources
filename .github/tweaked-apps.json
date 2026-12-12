@@ -641,6 +641,18 @@
       "upstreamRepo": "huami1314/GestaltX",
       "primaryRepo": "huami1314/GestaltX",
       "primaryStateKey": "huami1314/GestaltX"
+    },
+    "ipa-watch": {
+      "name": "IPA Watch",
+      "bundleIdentifier": "org.ipawatch.app",
+      "developerName": "Amer Alotaibi",
+      "subtitle": "Track GitHub releases for sideloaded iOS apps",
+      "localizedDescription": "IPA Watch tracks GitHub releases for sideloaded iOS apps and hands IPAs to SideStore, AltStore, Feather or LCSign. Unsigned IPA; sideload/sign it with SideStore, AltStore, Feather or a compatible installer. MIT licensed and open source. Requires iOS 16.0 or later. An optional GitHub token is stored in the Keychain; no signing credentials are requested. The optional Local Network permission is used only for the optional device-pairing/installed-apps scan. The optional beta update-source search contacts the developer's search service (closed backend).",
+      "iconURL": "https://raw.githubusercontent.com/ahalotaibi/IPA-Watch/v1.3.1/ios/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "59A6FF",
+      "category": "utilities",
+      "primaryRepo": "ahalotaibi/IPA-Watch",
+      "primaryStateKey": "ahalotaibi/IPA-Watch"
     }
   },
   "projects": [
@@ -1274,6 +1286,16 @@
       "expectedBundleIdentifier": "com.huami.gestultx",
       "releasePolicy": "latest-stable-single-ipa-within-45-days",
       "description": "Automatically tracked IPA from huami1314/GestaltX, upstream release {tag} (embedded app version {version}).",
+      "minimumIOSNote": "Read from the bundled app Info.plist."
+    },
+    {
+      "repo": "ahalotaibi/IPA-Watch",
+      "group": "ipa-watch",
+      "displayName": "IPA Watch",
+      "assetGlob": "IPA-Watch-*-unsigned.ipa",
+      "expectedBundleIdentifier": "org.ipawatch.app",
+      "releasePolicy": "latest-matching-release-ipa",
+      "description": "IPA Watch upstream release {tag}; embedded app version {version}.",
       "minimumIOSNote": "Read from the bundled app Info.plist."
     }
   ]
