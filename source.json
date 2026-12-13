@@ -1201,18 +1201,18 @@
       },
       "screenshots": [],
       "version": "32.4",
-      "versionDate": "2026-12-08T14:14:48Z",
-      "versionDescription": "TwitchAdBlock fork v32.4-0.1.32; bundled Twitch 32.4. No-plugins IPA. Requires iOS 16.4 or later.",
-      "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.4-0.1.32/tv.twitch-32.4-TwitchAdBlock-0.1.32-no-plugins.ipa",
-      "size": 188579172,
+      "versionDate": "2026-12-13T05:09:28Z",
+      "versionDescription": "TwitchAdBlock fork v32.4-0.1.33; bundled Twitch 32.4. No-plugins IPA. Requires iOS 16.4 or later.",
+      "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.4-0.1.33/tv.twitch-32.4-TwitchAdBlock-0.1.33-no-plugins.ipa",
+      "size": 188683339,
       "minOSVersion": "16.4",
       "versions": [
         {
           "version": "32.4",
-          "date": "2026-12-08T14:14:48Z",
-          "size": 188579172,
-          "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.4-0.1.32/tv.twitch-32.4-TwitchAdBlock-0.1.32-no-plugins.ipa",
-          "localizedDescription": "TwitchAdBlock fork v32.4-0.1.32; bundled Twitch 32.4. No-plugins IPA. Requires iOS 16.4 or later.",
+          "date": "2026-12-13T05:09:28Z",
+          "size": 188683339,
+          "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.4-0.1.33/tv.twitch-32.4-TwitchAdBlock-0.1.33-no-plugins.ipa",
+          "localizedDescription": "TwitchAdBlock fork v32.4-0.1.33; bundled Twitch 32.4. No-plugins IPA. Requires iOS 16.4 or later.",
           "minOSVersion": "16.4"
         },
         {
@@ -1936,6 +1936,16 @@
   ],
   "news": [
     {
+      "title": "Upstream update: TwitchMods 32.4",
+      "identifier": "auto-gunnerkidBT-TwitchAdBlock-873146812",
+      "caption": "Detected official release v32.4-0.1.33 from gunnerkidBT/TwitchAdBlock. The IPA reports app version 32.4 and requires iOS 16.4. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
+      "date": "2026-12-13T05:09:28Z",
+      "tintColor": "9146FF",
+      "imageURL": "https://github.com/gunnerkidBT.png",
+      "notify": true,
+      "url": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/tag/v32.4-0.1.33"
+    },
+    {
       "title": "Upstream update: NeoFreeBird 7.4.2",
       "identifier": "auto-NeoFreeBird-app-862528646",
       "caption": "Detected official release v7.4.2 from NeoFreeBird/app. The IPA reports app version 7.4.2 and requires iOS 15.4. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
@@ -2224,16 +2234,6 @@
       "imageURL": "https://github.com/Provenance-Emu.png",
       "notify": true,
       "url": "https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"
-    },
-    {
-      "title": "Upstream update: TwitchMods 32.3",
-      "identifier": "auto-gunnerkidBT-TwitchAdBlock-839735842",
-      "caption": "Detected official release v32.3-0.1.31 from gunnerkidBT/TwitchAdBlock. The IPA reports app version 32.3 and requires iOS 16.4. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
-      "date": "2026-12-06T06:10:24Z",
-      "tintColor": "9146FF",
-      "imageURL": "https://github.com/gunnerkidBT.png",
-      "notify": true,
-      "url": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/tag/v32.3-0.1.31"
     }
   ],
   "headerURL": "https://kb01111.github.io/Sideload-Sources/assets/og-image.png"
