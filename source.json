@@ -1208,18 +1208,18 @@
       },
       "screenshots": [],
       "version": "32.4",
-      "versionDate": "2026-12-13T05:09:28Z",
-      "versionDescription": "TwitchAdBlock fork v32.4-0.1.33; bundled Twitch 32.4. No-plugins IPA. Requires iOS 16.4 or later.",
-      "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.4-0.1.33/tv.twitch-32.4-TwitchAdBlock-0.1.33-no-plugins.ipa",
-      "size": 188683339,
+      "versionDate": "2026-12-14T15:18:49Z",
+      "versionDescription": "TwitchAdBlock fork v32.4-0.1.34; bundled Twitch 32.4. No-plugins IPA. Requires iOS 16.4 or later.",
+      "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.4-0.1.34/tv.twitch-32.4-TwitchAdBlock-0.1.34-no-plugins.ipa",
+      "size": 188704441,
       "minOSVersion": "16.4",
       "versions": [
         {
           "version": "32.4",
-          "date": "2026-12-13T05:09:28Z",
-          "size": 188683339,
-          "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.4-0.1.33/tv.twitch-32.4-TwitchAdBlock-0.1.33-no-plugins.ipa",
-          "localizedDescription": "TwitchAdBlock fork v32.4-0.1.33; bundled Twitch 32.4. No-plugins IPA. Requires iOS 16.4 or later.",
+          "date": "2026-12-14T15:18:49Z",
+          "size": 188704441,
+          "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.4-0.1.34/tv.twitch-32.4-TwitchAdBlock-0.1.34-no-plugins.ipa",
+          "localizedDescription": "TwitchAdBlock fork v32.4-0.1.34; bundled Twitch 32.4. No-plugins IPA. Requires iOS 16.4 or later.",
           "minOSVersion": "16.4"
         },
         {
@@ -1991,6 +1991,16 @@
   ],
   "news": [
     {
+      "title": "Upstream update: TwitchMods 32.4",
+      "identifier": "auto-gunnerkidBT-TwitchAdBlock-880296882",
+      "caption": "Detected official release v32.4-0.1.34 from gunnerkidBT/TwitchAdBlock. The IPA reports app version 32.4 and requires iOS 16.4. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
+      "date": "2026-12-14T15:18:49Z",
+      "tintColor": "9146FF",
+      "imageURL": "https://github.com/gunnerkidBT.png",
+      "notify": true,
+      "url": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/tag/v32.4-0.1.34"
+    },
+    {
       "title": "Upstream update: Provenance Alpha 3.4.0",
       "identifier": "auto-Provenance-Emu-Provenance-878309788",
       "caption": "Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
@@ -2279,16 +2289,6 @@
       "imageURL": "https://github.com/Provenance-Emu.png",
       "notify": true,
       "url": "https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"
-    },
-    {
-      "title": "Upstream update: YTKACE 1.2.1",
-      "identifier": "auto-itzzace-ytkace-847278884",
-      "caption": "Detected official release v1.2.1 from itzzace/ytkace. The IPA reports app version 1.2.1 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
-      "date": "2026-12-07T20:38:00Z",
-      "tintColor": "FF0000",
-      "imageURL": "https://github.com/mrdrvt99.png",
-      "notify": true,
-      "url": "https://github.com/itzzace/ytkace/releases/tag/v1.2.1"
     }
   ],
   "headerURL": "https://kb01111.github.io/Sideload-Sources/assets/og-image.png"
