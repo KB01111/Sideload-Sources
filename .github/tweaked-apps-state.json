@@ -265,24 +265,24 @@
       "downloadURL": "https://github.com/yattee/yattee/releases/download/2.0.0-beta.278/Yattee-2.0.0-iOS.ipa"
     },
     "mrdrvt99/YouProEXTRA": {
-      "releaseId": 472049626,
-      "tag": "ytl-ipa8",
-      "assetId": 844788867,
-      "assetUpdatedAt": "2026-12-07T09:19:41Z",
-      "version": "21.49.5",
-      "minOSVersion": "17.0",
-      "size": 156325581,
-      "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa8/YouTubePlus_21.49.5_6.0.1.ipa"
+      "releaseId": 466763487,
+      "tag": "ytl-ipa6",
+      "assetId": 823680495,
+      "assetUpdatedAt": "2026-12-02T19:16:21Z",
+      "version": "21.33.6",
+      "minOSVersion": "16.0",
+      "size": 145365676,
+      "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa6/YouTubePlus_21.33.6_6.0.1.ipa"
     },
     "itzzace/ytkace": {
-      "releaseId": 472693222,
-      "tag": "v1.2.1",
-      "assetId": 847278884,
-      "assetUpdatedAt": "2026-12-07T20:38:00Z",
-      "version": "1.2.1",
+      "releaseId": 480814525,
+      "tag": "v1.2.2",
+      "assetId": 876432987,
+      "assetUpdatedAt": "2026-12-13T21:15:42Z",
+      "version": "1.2.2",
       "minOSVersion": "17.0",
-      "size": 145153499,
-      "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.2.1/YTKACE_1.2.1_YouTube_21.49.5.ipa"
+      "size": 146182910,
+      "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.2.2/YTKACE_1.2.2_YouTube_21.50.4.ipa"
     },
     "sourcelocation/DebToIPA": {
       "releaseId": 80245362,
@@ -515,14 +515,14 @@
       "downloadURL": "https://github.com/shermanko/FullGram/releases/download/build-3861/Telegram.ipa"
     },
     "jhaizhou-ops/S2Arm": {
-      "releaseId": 480351284,
-      "tag": "v0.8.1",
-      "assetId": 874371793,
-      "assetUpdatedAt": "2026-12-13T11:45:19Z",
-      "version": "0.8.1",
+      "releaseId": 480710086,
+      "tag": "v0.8.2",
+      "assetId": 876771553,
+      "assetUpdatedAt": "2026-12-13T22:53:15Z",
+      "version": "0.8.2",
       "minOSVersion": "18.0",
-      "size": 75449277,
-      "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.1/S2Arm.ipa"
+      "size": 75901048,
+      "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.2/S2Arm.ipa"
     },
     "flectar/mail": {
       "releaseId": 468443886,

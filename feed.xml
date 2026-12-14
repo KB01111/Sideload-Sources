@@ -5,12 +5,36 @@
   <id>https://kb01111.github.io/Sideload-Sources/feed.xml</id>
   <link href="https://kb01111.github.io/Sideload-Sources/feed.xml" rel="self"/>
   <link href="https://kb01111.github.io/Sideload-Sources/" rel="alternate" type="text/html"/>
-  <updated>2026-12-13T12:15:39Z</updated>
+  <updated>2026-12-13T23:36:37Z</updated>
   <author><name>KB01111</name><uri>https://github.com/KB01111</uri></author>
   <icon>https://kb01111.github.io/Sideload-Sources/assets/og-image.png</icon>
   <logo>https://kb01111.github.io/Sideload-Sources/assets/og-image.png</logo>
   <rights>Catalog metadata under the MIT License; apps remain under their upstream licenses.</rights>
   <generator uri="https://github.com/KB01111/Sideload-Sources">catalog_docs.py</generator>
+  <entry>
+    <title>Upstream update: YouProEXTRA 21.33.6</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-mrdrvt99-YouProEXTRA-823680495</id>
+    <link href="https://github.com/mrdrvt99/YouProEXTRA/releases/tag/ytl-ipa6"/>
+    <updated>2026-12-02T20:51:54Z</updated>
+    <summary>Detected official release ytl-ipa6 from mrdrvt99/YouProEXTRA. The IPA reports app version 21.33.6 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
+    <category term="catalog-update"/>
+  </entry>
+  <entry>
+    <title>Upstream update: YTKACE 1.2.2</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-itzzace-ytkace-876432987</id>
+    <link href="https://github.com/itzzace/ytkace/releases/tag/v1.2.2"/>
+    <updated>2026-12-13T21:15:42Z</updated>
+    <summary>Detected official release v1.2.2 from itzzace/ytkace. The IPA reports app version 1.2.2 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
+    <category term="catalog-update"/>
+  </entry>
+  <entry>
+    <title>Upstream update: S2Arm 0.8.2</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-jhaizhou-ops-S2Arm-876771553</id>
+    <link href="https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.8.2"/>
+    <updated>2026-12-13T23:36:37Z</updated>
+    <summary>Detected official release v0.8.2 from jhaizhou-ops/S2Arm. The IPA reports app version 0.8.2 and requires iOS 18.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
+    <category term="catalog-update"/>
+  </entry>
   <entry>
     <title>Upstream update: Reynard Browser 0.25.0</title>
     <id>https://kb01111.github.io/Sideload-Sources/news/auto-minh-ton-reynard-browser-873934210</id>
@@ -225,30 +249,6 @@
     <link href="https://github.com/FrizzleM/SideInstaller/releases/tag/v2.4.2"/>
     <updated>2026-12-07T09:15:00Z</updated>
     <summary>Detected official release v2.4.2 from FrizzleM/SideInstaller. The IPA reports app version 2.4.2 and requires iOS 17.4. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
-    <category term="catalog-update"/>
-  </entry>
-  <entry>
-    <title>Upstream update: Provenance Alpha 3.4.0</title>
-    <id>https://kb01111.github.io/Sideload-Sources/news/auto-Provenance-Emu-Provenance-843988306</id>
-    <link href="https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"/>
-    <updated>2026-12-07T05:11:34Z</updated>
-    <summary>Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.</summary>
-    <category term="catalog-update"/>
-  </entry>
-  <entry>
-    <title>Upstream update: Provenance Alpha 3.4.0</title>
-    <id>https://kb01111.github.io/Sideload-Sources/news/auto-Provenance-Emu-Provenance-843158806</id>
-    <link href="https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"/>
-    <updated>2026-12-07T00:19:52Z</updated>
-    <summary>Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.</summary>
-    <category term="catalog-update"/>
-  </entry>
-  <entry>
-    <title>Upstream update: Reynard Browser 0.24.3</title>
-    <id>https://kb01111.github.io/Sideload-Sources/news/auto-minh-ton-reynard-browser-842034306</id>
-    <link href="https://github.com/minh-ton/reynard-browser/releases/tag/0.24.3"/>
-    <updated>2026-12-06T23:57:57Z</updated>
-    <summary>Detected official release 0.24.3 from minh-ton/reynard-browser. The IPA reports app version 0.24.3 and requires iOS 13.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
     <category term="catalog-update"/>
   </entry>
 </feed>
