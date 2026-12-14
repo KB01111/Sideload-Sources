@@ -31,14 +31,14 @@
       "downloadURL": "https://github.com/C0C0B01/KettuTweak/releases/download/v305.1/KettuTweak.ipa"
     },
     "guohuiyuan/go-music-dl": {
-      "releaseId": 470435664,
-      "tag": "v1.1.9",
-      "assetId": 837204493,
-      "assetUpdatedAt": "2026-12-05T15:36:24Z",
+      "releaseId": 481019263,
+      "tag": "v1.1.10",
+      "assetId": 877418913,
+      "assetUpdatedAt": "2026-12-14T02:23:11Z",
       "version": "1.0.0",
       "minOSVersion": "13.0",
-      "size": 15530502,
-      "downloadURL": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.9/music-dl-ios-unsigned.ipa"
+      "size": 15612406,
+      "downloadURL": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl-ios-unsigned.ipa"
     },
     "InukaAsith/TwinDesk": {
       "releaseId": 473152160,
@@ -147,11 +147,11 @@
     "LiveContainer/LiveContainer": {
       "releaseId": 210969496,
       "tag": "nightly",
-      "assetId": 835469895,
-      "assetUpdatedAt": "2026-12-05T05:58:10Z",
+      "assetId": 877520972,
+      "assetUpdatedAt": "2026-12-14T02:54:47Z",
       "version": "3.8.15",
       "minOSVersion": "15.0",
-      "size": 3073442,
+      "size": 3074007,
       "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa"
     },
     "SideStore/SideStore": {
@@ -365,14 +365,14 @@
       "downloadURL": "https://github.com/Leviidev/Henge/releases/download/0.3/Henge.ipa"
     },
     "breeze-project-org/Breeze": {
-      "releaseId": 470934616,
-      "tag": "v3.1.3",
-      "assetId": 839665303,
-      "assetUpdatedAt": "2026-12-06T05:42:28Z",
-      "version": "3.1.3",
+      "releaseId": 481056825,
+      "tag": "v3.1.4",
+      "assetId": 877581550,
+      "assetUpdatedAt": "2026-12-14T03:13:44Z",
+      "version": "3.1.4",
       "minOSVersion": "15.0",
-      "size": 28853719,
-      "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.3/Breeze-iOS-v3.1.3.ipa"
+      "size": 29177806,
+      "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.4/Breeze-iOS-v3.1.4.ipa"
     },
     "minh-ton/reynard-browser": {
       "releaseId": 480251941,
@@ -515,14 +515,14 @@
       "downloadURL": "https://github.com/shermanko/FullGram/releases/download/build-3861/Telegram.ipa"
     },
     "jhaizhou-ops/S2Arm": {
-      "releaseId": 480710086,
-      "tag": "v0.8.2",
-      "assetId": 876771553,
-      "assetUpdatedAt": "2026-12-13T22:53:15Z",
-      "version": "0.8.2",
+      "releaseId": 481089304,
+      "tag": "v0.8.3",
+      "assetId": 877720295,
+      "assetUpdatedAt": "2026-12-14T04:02:10Z",
+      "version": "0.8.3",
       "minOSVersion": "18.0",
-      "size": 75901048,
-      "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.2/S2Arm.ipa"
+      "size": 75903170,
+      "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.3/S2Arm.ipa"
     },
     "flectar/mail": {
       "releaseId": 468443886,

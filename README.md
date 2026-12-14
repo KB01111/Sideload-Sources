@@ -85,7 +85,7 @@ The catalog currently contains **52 entries** across seven categories. Everythin
 | [**PPSSPP**](https://kb01111.github.io/Sideload-Sources/apps/ppsspp.html) | PSP emulator (iOS, Android, Desktop) | `20000.0.0` | 15.0+ | [hrydgard/ppsspp](https://github.com/hrydgard/ppsspp/releases) |
 | [**Provenance Alpha**](https://kb01111.github.io/Sideload-Sources/apps/provenance-alpha.html) | Preview build of the multi-system emulator frontend | `3.4.0` | 17.0+ | [Provenance-Emu/Provenance](https://github.com/Provenance-Emu/Provenance/releases) |
 | [**Provenance**](https://kb01111.github.io/Sideload-Sources/apps/provenance.html) | Multi-system emulator frontend for iOS/tvOS | `3.3.0` | 16.0+ | [Provenance-Emu/Provenance](https://github.com/Provenance-Emu/Provenance/releases) |
-| [**S2Arm**](https://kb01111.github.io/Sideload-Sources/apps/s2arm.html) | Run your own Switch games natively on iPhone, iPad, Mac and Android (Beta) | `0.8.2` | 18.0+ | [jhaizhou-ops/S2Arm](https://github.com/jhaizhou-ops/S2Arm/releases) |
+| [**S2Arm**](https://kb01111.github.io/Sideload-Sources/apps/s2arm.html) | Run your own Switch games natively on iPhone, iPad, Mac and Android (Beta) | `0.8.3` | 18.0+ | [jhaizhou-ops/S2Arm](https://github.com/jhaizhou-ops/S2Arm/releases) |
 | **Utilities** | | | | |
 | [**Aidoku**](https://kb01111.github.io/Sideload-Sources/apps/aidoku.html) | Manga reading app for iOS, iPadOS, and macOS | `0.9.1` | 15.0+ | [Aidoku/Aidoku](https://github.com/Aidoku/Aidoku/releases) |
 | [**AltStore Classic**](https://kb01111.github.io/Sideload-Sources/apps/altstore-classic.html) | Official AltStore Classic — sideload apps from your iPhone | `2.3.1` | 17.4+ | [altstoreio/AltStore](https://github.com/altstoreio/AltStore/releases) |
@@ -132,7 +132,7 @@ The catalog currently contains **52 entries** across seven categories. Everythin
 | [**FullGram**](https://kb01111.github.io/Sideload-Sources/apps/fullgram.html) | Unofficial Telegram client — use a secondary account | `13.3-3861` | 15.0+ | [shermanko/FullGram](https://github.com/shermanko/FullGram/releases) |
 | [**Twitter/X Mods (BHTwitter + NeoFreeBird)**](https://kb01111.github.io/Sideload-Sources/apps/twitter-x-mods-bhtwitter-plus-neofreebird.html) | Modified X/Twitter builds with ad blocking and downloads | `7.4.2` | 15.4+ | [NeoFreeBird/app](https://github.com/NeoFreeBird/app/releases) |
 | **Books & reading** | | | | |
-| [**Breeze**](https://kb01111.github.io/Sideload-Sources/apps/breeze.html) | Flutter manga and comic reader with plugin sources | `3.1.3` | 15.0+ | [breeze-project-org/Breeze](https://github.com/breeze-project-org/Breeze/releases) |
+| [**Breeze**](https://kb01111.github.io/Sideload-Sources/apps/breeze.html) | Flutter manga and comic reader with plugin sources | `3.1.4` | 15.0+ | [breeze-project-org/Breeze](https://github.com/breeze-project-org/Breeze/releases) |
 | [**Paperback**](https://kb01111.github.io/Sideload-Sources/apps/paperback.html) | Manga reader — extensions, tracking &amp; downloads | `0.8.11` | 13.0+ | [Paperback-iOS/app](https://github.com/Paperback-iOS/app/releases) |
 <!-- CATALOG:END -->
 
@@ -213,4 +213,4 @@ If this source saved you a search, a broken download or a sketchy mirror, a star
 
 The catalog tooling, documentation and generated metadata in this repository are released under the [MIT License](LICENSE). App packages remain the property of their upstream authors and are governed by their own licenses. This project is not affiliated with Apple, SideStore, AltStore, or any app vendor.
 
-<!-- seo-state:55093993c6d54a37 -->
+<!-- seo-state:2a8df2d8830574a2 -->

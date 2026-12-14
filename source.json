@@ -344,17 +344,17 @@
       "iconURL": "https://github.com/LiveContainer.png",
       "tintColor": "AF52DE",
       "category": "utilities",
-      "size": 3073442,
+      "size": 3074007,
       "version": "3.8.15",
-      "versionDate": "2026-12-05T05:58:10Z",
+      "versionDate": "2026-12-14T02:54:47Z",
       "versionDescription": "LiveContainer upstream release nightly; embedded app version 3.8.15. Requires iOS 15.0 or later.",
       "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
       "minOSVersion": "15.0",
       "versions": [
         {
           "version": "3.8.15",
-          "date": "2026-12-05T05:58:10Z",
-          "size": 3073442,
+          "date": "2026-12-14T02:54:47Z",
+          "size": 3074007,
           "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
           "localizedDescription": "LiveContainer upstream release nightly; embedded app version 3.8.15. Requires iOS 15.0 or later.",
           "minOSVersion": "15.0"
@@ -1326,18 +1326,18 @@
       },
       "screenshots": [],
       "version": "1.0.0",
-      "versionDate": "2026-12-05T15:36:24Z",
-      "versionDescription": "Automatically tracked IPA from guohuiyuan/go-music-dl, upstream release v1.1.9 (embedded app version 1.0.0). Requires iOS 13.0 or later.",
-      "downloadURL": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.9/music-dl-ios-unsigned.ipa",
-      "size": 15530502,
+      "versionDate": "2026-12-14T02:23:11Z",
+      "versionDescription": "Automatically tracked IPA from guohuiyuan/go-music-dl, upstream release v1.1.10 (embedded app version 1.0.0). Requires iOS 13.0 or later.",
+      "downloadURL": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl-ios-unsigned.ipa",
+      "size": 15612406,
       "minOSVersion": "13.0",
       "versions": [
         {
           "version": "1.0.0",
-          "date": "2026-12-05T15:36:24Z",
-          "size": 15530502,
-          "downloadURL": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.9/music-dl-ios-unsigned.ipa",
-          "localizedDescription": "Automatically tracked IPA from guohuiyuan/go-music-dl, upstream release v1.1.9 (embedded app version 1.0.0). Requires iOS 13.0 or later.",
+          "date": "2026-12-14T02:23:11Z",
+          "size": 15612406,
+          "downloadURL": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl-ios-unsigned.ipa",
+          "localizedDescription": "Automatically tracked IPA from guohuiyuan/go-music-dl, upstream release v1.1.10 (embedded app version 1.0.0). Requires iOS 13.0 or later.",
           "minOSVersion": "13.0"
         }
       ]
@@ -1620,13 +1620,21 @@
         "privacy": []
       },
       "screenshots": [],
-      "version": "3.1.3",
-      "versionDate": "2026-12-06T05:42:29Z",
-      "versionDescription": "Breeze upstream release v3.1.3; embedded app version 3.1.3. Requires iOS 15.0 or later.",
-      "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.3/Breeze-iOS-v3.1.3.ipa",
-      "size": 28853719,
+      "version": "3.1.4",
+      "versionDate": "2026-12-14T03:13:46Z",
+      "versionDescription": "Breeze upstream release v3.1.4; embedded app version 3.1.4. Requires iOS 15.0 or later.",
+      "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.4/Breeze-iOS-v3.1.4.ipa",
+      "size": 29177806,
       "minOSVersion": "15.0",
       "versions": [
+        {
+          "version": "3.1.4",
+          "date": "2026-12-14T03:13:46Z",
+          "size": 29177806,
+          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.4/Breeze-iOS-v3.1.4.ipa",
+          "localizedDescription": "Breeze upstream release v3.1.4; embedded app version 3.1.4. Requires iOS 15.0 or later.",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "3.1.3",
           "date": "2026-12-06T05:42:29Z",
@@ -1838,13 +1846,21 @@
         "privacy": []
       },
       "screenshots": [],
-      "version": "0.8.2",
-      "versionDate": "2026-12-13T23:36:37Z",
-      "versionDescription": "Automatically tracked IPA from jhaizhou-ops/S2Arm, upstream release v0.8.2 (embedded app version 0.8.2). Requires iOS 18.0 or later.",
-      "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.2/S2Arm.ipa",
-      "size": 75901048,
+      "version": "0.8.3",
+      "versionDate": "2026-12-14T04:29:05Z",
+      "versionDescription": "Automatically tracked IPA from jhaizhou-ops/S2Arm, upstream release v0.8.3 (embedded app version 0.8.3). Requires iOS 18.0 or later.",
+      "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.3/S2Arm.ipa",
+      "size": 75903170,
       "minOSVersion": "18.0",
       "versions": [
+        {
+          "version": "0.8.3",
+          "date": "2026-12-14T04:29:05Z",
+          "size": 75903170,
+          "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.3/S2Arm.ipa",
+          "localizedDescription": "Automatically tracked IPA from jhaizhou-ops/S2Arm, upstream release v0.8.3 (embedded app version 0.8.3). Requires iOS 18.0 or later.",
+          "minOSVersion": "18.0"
+        },
         {
           "version": "0.8.2",
           "date": "2026-12-13T23:36:37Z",
@@ -1974,6 +1990,46 @@
     }
   ],
   "news": [
+    {
+      "title": "Upstream update: LiveContainer 3.8.15",
+      "identifier": "auto-LiveContainer-LiveContainer-877520972",
+      "caption": "Detected official release nightly from LiveContainer/LiveContainer. The IPA reports app version 3.8.15 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
+      "date": "2026-12-14T02:54:47Z",
+      "tintColor": "AF52DE",
+      "imageURL": "https://github.com/LiveContainer.png",
+      "notify": true,
+      "url": "https://github.com/LiveContainer/LiveContainer/releases/tag/nightly"
+    },
+    {
+      "title": "Upstream update: MusicDL 1.0.0",
+      "identifier": "auto-guohuiyuan-go-music-dl-877418913",
+      "caption": "Detected official release v1.1.10 from guohuiyuan/go-music-dl. The IPA reports app version 1.0.0 and requires iOS 13.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
+      "date": "2026-12-14T02:23:11Z",
+      "tintColor": "4455AA",
+      "imageURL": "https://raw.githubusercontent.com/guohuiyuan/go-music-dl/main/internal/web/templates/static/images/icon.png",
+      "notify": true,
+      "url": "https://github.com/guohuiyuan/go-music-dl/releases/tag/v1.1.10"
+    },
+    {
+      "title": "Upstream update: Breeze 3.1.4",
+      "identifier": "auto-breeze-project-org-Breeze-877581550",
+      "caption": "Detected official release v3.1.4 from breeze-project-org/Breeze. The IPA reports app version 3.1.4 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-14T03:13:46Z",
+      "tintColor": "FF9F0A",
+      "imageURL": "https://github.com/breeze-project-org.png",
+      "notify": true,
+      "url": "https://github.com/breeze-project-org/Breeze/releases/tag/v3.1.4"
+    },
+    {
+      "title": "Upstream update: S2Arm 0.8.3",
+      "identifier": "auto-jhaizhou-ops-S2Arm-877720295",
+      "caption": "Detected official release v0.8.3 from jhaizhou-ops/S2Arm. The IPA reports app version 0.8.3 and requires iOS 18.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-14T04:29:05Z",
+      "tintColor": "4455AA",
+      "imageURL": "https://github.com/jhaizhou-ops.png",
+      "notify": true,
+      "url": "https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.8.3"
+    },
     {
       "title": "Upstream update: YouProEXTRA 21.33.6",
       "identifier": "auto-mrdrvt99-YouProEXTRA-823680495",
@@ -2233,46 +2289,6 @@
       "imageURL": "https://github.com/Provenance-Emu.png",
       "notify": true,
       "url": "https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"
-    },
-    {
-      "title": "Upstream update: YTKACE 1.2.1",
-      "identifier": "auto-itzzace-ytkace-846749445",
-      "caption": "Detected official release v1.2.1 from itzzace/ytkace. The IPA reports app version 1.2.1 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-12-07T17:57:10Z",
-      "tintColor": "FF0000",
-      "imageURL": "https://github.com/mrdrvt99.png",
-      "notify": true,
-      "url": "https://github.com/itzzace/ytkace/releases/tag/v1.2.1"
-    },
-    {
-      "title": "Upstream update: Provenance Alpha 3.4.0",
-      "identifier": "auto-Provenance-Emu-Provenance-845399586",
-      "caption": "Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
-      "date": "2026-12-07T12:12:39Z",
-      "tintColor": "6E5CE6",
-      "imageURL": "https://github.com/Provenance-Emu.png",
-      "notify": true,
-      "url": "https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"
-    },
-    {
-      "title": "Upstream update: YouProEXTRA 21.49.5",
-      "identifier": "auto-mrdrvt99-YouProEXTRA-844788867",
-      "caption": "Detected official release ytl-ipa8 from mrdrvt99/YouProEXTRA. The IPA reports app version 21.49.5 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-12-07T09:28:54Z",
-      "tintColor": "FF0000",
-      "imageURL": "https://github.com/mrdrvt99.png",
-      "notify": true,
-      "url": "https://github.com/mrdrvt99/YouProEXTRA/releases/tag/ytl-ipa8"
-    },
-    {
-      "title": "Upstream update: SideInstaller 2.4.2",
-      "identifier": "auto-FrizzleM-SideInstaller-844772629",
-      "caption": "Detected official release v2.4.2 from FrizzleM/SideInstaller. The IPA reports app version 2.4.2 and requires iOS 17.4. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-12-07T09:15:00Z",
-      "tintColor": "00C7BE",
-      "imageURL": "https://github.com/FrizzleM.png",
-      "notify": true,
-      "url": "https://github.com/FrizzleM/SideInstaller/releases/tag/v2.4.2"
     }
   ],
   "headerURL": "https://kb01111.github.io/Sideload-Sources/assets/og-image.png"
