@@ -87,17 +87,17 @@
       "iconURL": "https://github.com/Provenance-Emu.png",
       "tintColor": "6E5CE6",
       "category": "games",
-      "size": 792996527,
+      "size": 797926672,
       "version": "3.4.0",
-      "versionDate": "2026-12-14T07:03:29Z",
+      "versionDate": "2026-12-15T08:06:04Z",
       "versionDescription": "Provenance Alpha upstream release alpha; embedded app version 3.4.0. Requires iOS 17.0 or later.",
       "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
       "minOSVersion": "17.0",
       "versions": [
         {
           "version": "3.4.0",
-          "date": "2026-12-14T07:03:29Z",
-          "size": 792996527,
+          "date": "2026-12-15T08:06:04Z",
+          "size": 797926672,
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
           "localizedDescription": "Provenance Alpha upstream release alpha; embedded app version 3.4.0. Requires iOS 17.0 or later.",
           "minOSVersion": "17.0"
@@ -2007,6 +2007,16 @@
   ],
   "news": [
     {
+      "title": "Upstream update: Provenance Alpha 3.4.0",
+      "identifier": "auto-Provenance-Emu-Provenance-884022323",
+      "caption": "Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
+      "date": "2026-12-15T08:06:04Z",
+      "tintColor": "6E5CE6",
+      "imageURL": "https://github.com/Provenance-Emu.png",
+      "notify": true,
+      "url": "https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"
+    },
+    {
       "title": "Upstream update: MusicDL 1.1.10",
       "identifier": "auto-guohuiyuan-go-music-dl-883376608",
       "caption": "Detected official release v1.1.10 from guohuiyuan/go-music-dl. The IPA reports app version 1.1.10 and requires iOS 13.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
@@ -2291,16 +2301,6 @@
       "identifier": "auto-Provenance-Emu-Provenance-849207794",
       "caption": "Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
       "date": "2026-12-08T07:03:23Z",
-      "tintColor": "6E5CE6",
-      "imageURL": "https://github.com/Provenance-Emu.png",
-      "notify": true,
-      "url": "https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"
-    },
-    {
-      "title": "Upstream update: Provenance Alpha 3.4.0",
-      "identifier": "auto-Provenance-Emu-Provenance-848781449",
-      "caption": "Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
-      "date": "2026-12-08T04:47:22Z",
       "tintColor": "6E5CE6",
       "imageURL": "https://github.com/Provenance-Emu.png",
       "notify": true,
