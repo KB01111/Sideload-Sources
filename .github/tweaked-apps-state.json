@@ -31,13 +31,13 @@
       "downloadURL": "https://github.com/C0C0B01/KettuTweak/releases/download/v305.1/KettuTweak.ipa"
     },
     "guohuiyuan/go-music-dl": {
-      "releaseId": 482699456,
+      "releaseId": 483339748,
       "tag": "v1.1.10",
-      "assetId": 883376608,
-      "assetUpdatedAt": "2026-12-15T05:00:54Z",
+      "assetId": 885465867,
+      "assetUpdatedAt": "2026-12-15T14:18:09Z",
       "version": "1.1.10",
       "minOSVersion": "13.0",
-      "size": 15619016,
+      "size": 15638047,
       "downloadURL": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl-ios-unsigned.ipa"
     },
     "InukaAsith/TwinDesk": {
@@ -375,14 +375,14 @@
       "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.4/Breeze-iOS-v3.1.4.ipa"
     },
     "minh-ton/reynard-browser": {
-      "releaseId": 480251941,
-      "tag": "0.25.0",
-      "assetId": 873934210,
-      "assetUpdatedAt": "2026-12-13T09:32:24Z",
-      "version": "0.25.0",
+      "releaseId": 483426512,
+      "tag": "0.25.1",
+      "assetId": 885705109,
+      "assetUpdatedAt": "2026-12-15T15:13:21Z",
+      "version": "0.25.1",
       "minOSVersion": "13.0",
-      "size": 111142431,
-      "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.25.0/Reynard.ipa"
+      "size": 111138226,
+      "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.25.1/Reynard.ipa"
     },
     "thebaselab/codeapp": {
       "releaseId": 455238606,
