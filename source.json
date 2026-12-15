@@ -1325,13 +1325,21 @@
         "privacy": []
       },
       "screenshots": [],
-      "version": "1.0.0",
-      "versionDate": "2026-12-14T02:23:11Z",
-      "versionDescription": "Automatically tracked IPA from guohuiyuan/go-music-dl, upstream release v1.1.10 (embedded app version 1.0.0). Requires iOS 13.0 or later.",
+      "version": "1.1.10",
+      "versionDate": "2026-12-15T05:00:54Z",
+      "versionDescription": "Automatically tracked IPA from guohuiyuan/go-music-dl, upstream release v1.1.10 (embedded app version 1.1.10). Requires iOS 13.0 or later.",
       "downloadURL": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl-ios-unsigned.ipa",
-      "size": 15612406,
+      "size": 15619016,
       "minOSVersion": "13.0",
       "versions": [
+        {
+          "version": "1.1.10",
+          "date": "2026-12-15T05:00:54Z",
+          "size": 15619016,
+          "downloadURL": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl-ios-unsigned.ipa",
+          "localizedDescription": "Automatically tracked IPA from guohuiyuan/go-music-dl, upstream release v1.1.10 (embedded app version 1.1.10). Requires iOS 13.0 or later.",
+          "minOSVersion": "13.0"
+        },
         {
           "version": "1.0.0",
           "date": "2026-12-14T02:23:11Z",
@@ -1356,19 +1364,19 @@
         "privacy": []
       },
       "screenshots": [],
-      "version": "3.3.4",
-      "versionDate": "2026-12-08T04:06:06Z",
-      "versionDescription": "Automatically tracked IPA from InukaAsith/TwinDesk, upstream release v3.3.4 (embedded app version 3.3.4). Requires iOS 16.0 or later.",
-      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.4/TwinDesk.ipa",
-      "size": 4414945,
+      "version": "3.3.5",
+      "versionDate": "2026-12-15T04:14:39Z",
+      "versionDescription": "Automatically tracked IPA from InukaAsith/TwinDesk, upstream release v3.3.5 (embedded app version 3.3.5). Requires iOS 16.0 or later.",
+      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.5/TwinDesk.ipa",
+      "size": 4517062,
       "minOSVersion": "16.0",
       "versions": [
         {
-          "version": "3.3.4",
-          "date": "2026-12-08T04:06:06Z",
-          "size": 4414945,
-          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.4/TwinDesk.ipa",
-          "localizedDescription": "Automatically tracked IPA from InukaAsith/TwinDesk, upstream release v3.3.4 (embedded app version 3.3.4). Requires iOS 16.0 or later.",
+          "version": "3.3.5",
+          "date": "2026-12-15T04:14:39Z",
+          "size": 4517062,
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.5/TwinDesk.ipa",
+          "localizedDescription": "Automatically tracked IPA from InukaAsith/TwinDesk, upstream release v3.3.5 (embedded app version 3.3.5). Requires iOS 16.0 or later.",
           "minOSVersion": "16.0"
         }
       ]
@@ -1963,13 +1971,21 @@
         "privacy": []
       },
       "screenshots": [],
-      "version": "1.3.4",
-      "versionDate": "2026-12-13T11:28:51Z",
-      "versionDescription": "IPA Watch upstream release v1.3.4; embedded app version 1.3.4. Requires iOS 16.0 or later.",
-      "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.4/IPA-Watch-1.3.4-unsigned.ipa",
-      "size": 6591045,
+      "version": "1.3.5",
+      "versionDate": "2026-12-15T05:57:07Z",
+      "versionDescription": "IPA Watch upstream release v1.3.5; embedded app version 1.3.5. Requires iOS 16.0 or later.",
+      "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.5/IPA-Watch-1.3.5-unsigned.ipa",
+      "size": 6871426,
       "minOSVersion": "16.0",
       "versions": [
+        {
+          "version": "1.3.5",
+          "date": "2026-12-15T05:57:07Z",
+          "size": 6871426,
+          "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.5/IPA-Watch-1.3.5-unsigned.ipa",
+          "localizedDescription": "IPA Watch upstream release v1.3.5; embedded app version 1.3.5. Requires iOS 16.0 or later.",
+          "minOSVersion": "16.0"
+        },
         {
           "version": "1.3.4",
           "date": "2026-12-13T11:28:51Z",
@@ -1990,6 +2006,36 @@
     }
   ],
   "news": [
+    {
+      "title": "Upstream update: MusicDL 1.1.10",
+      "identifier": "auto-guohuiyuan-go-music-dl-883376608",
+      "caption": "Detected official release v1.1.10 from guohuiyuan/go-music-dl. The IPA reports app version 1.1.10 and requires iOS 13.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-15T05:00:54Z",
+      "tintColor": "4455AA",
+      "imageURL": "https://raw.githubusercontent.com/guohuiyuan/go-music-dl/main/internal/web/templates/static/images/icon.png",
+      "notify": true,
+      "url": "https://github.com/guohuiyuan/go-music-dl/releases/tag/v1.1.10"
+    },
+    {
+      "title": "Upstream update: TwinDesk 3.3.5",
+      "identifier": "auto-InukaAsith-TwinDesk-883048481",
+      "caption": "Detected official release v3.3.5 from InukaAsith/TwinDesk. The IPA reports app version 3.3.5 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-15T04:14:39Z",
+      "tintColor": "4455AA",
+      "imageURL": "https://github.com/InukaAsith.png",
+      "notify": true,
+      "url": "https://github.com/InukaAsith/TwinDesk/releases/tag/v3.3.5"
+    },
+    {
+      "title": "Upstream update: IPA Watch 1.3.5",
+      "identifier": "auto-ahalotaibi-IPA-Watch-883570050",
+      "caption": "Detected official release v1.3.5 from ahalotaibi/IPA-Watch. The IPA reports app version 1.3.5 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-15T05:57:07Z",
+      "tintColor": "59A6FF",
+      "imageURL": "https://raw.githubusercontent.com/ahalotaibi/IPA-Watch/v1.3.1/ios/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "notify": true,
+      "url": "https://github.com/ahalotaibi/IPA-Watch/releases/tag/v1.3.5"
+    },
     {
       "title": "Upstream update: TwitchMods 32.4",
       "identifier": "auto-gunnerkidBT-TwitchAdBlock-880296882",
@@ -2255,36 +2301,6 @@
       "identifier": "auto-Provenance-Emu-Provenance-848781449",
       "caption": "Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
       "date": "2026-12-08T04:47:22Z",
-      "tintColor": "6E5CE6",
-      "imageURL": "https://github.com/Provenance-Emu.png",
-      "notify": true,
-      "url": "https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"
-    },
-    {
-      "title": "Upstream update: Spotube 6 6.2.0",
-      "identifier": "auto-team-spotube-spotube-845710849",
-      "caption": "Detected official release v6.2.0 from team-spotube/spotube. The IPA reports app version 6.2.0 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-12-08T03:28:41Z",
-      "tintColor": "AF52DE",
-      "imageURL": "https://github.com/team-spotube.png",
-      "notify": true,
-      "url": "https://github.com/team-spotube/spotube/releases/tag/v6.2.0"
-    },
-    {
-      "title": "Upstream update: TwinDesk 3.3.4",
-      "identifier": "auto-InukaAsith-TwinDesk-848395026",
-      "caption": "Detected official release v3.3.4 from InukaAsith/TwinDesk. The IPA reports app version 3.3.4 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-12-08T04:06:06Z",
-      "tintColor": "4455AA",
-      "imageURL": "https://github.com/InukaAsith.png",
-      "notify": true,
-      "url": "https://github.com/InukaAsith/TwinDesk/releases/tag/v3.3.4"
-    },
-    {
-      "title": "Upstream update: Provenance Alpha 3.4.0",
-      "identifier": "auto-Provenance-Emu-Provenance-847738341",
-      "caption": "Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
-      "date": "2026-12-07T22:59:04Z",
       "tintColor": "6E5CE6",
       "imageURL": "https://github.com/Provenance-Emu.png",
       "notify": true,

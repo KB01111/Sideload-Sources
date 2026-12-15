@@ -96,7 +96,7 @@ The catalog currently contains **52 entries** across seven categories. Everythin
 | [**GestaltX**](https://kb01111.github.io/Sideload-Sources/apps/gestaltx.html) | An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device | `1.1.1` | 26.0+ | [huami1314/GestaltX](https://github.com/huami1314/GestaltX/releases) |
 | [**GuoApp**](https://kb01111.github.io/Sideload-Sources/apps/guoapp.html) | Community-maintained iOS app | `2.0.6` | 15.5+ | [Xanerix/guoapp](https://github.com/Xanerix/guoapp/releases) |
 | [**Henge**](https://kb01111.github.io/Sideload-Sources/apps/henge.html) | Run macOS on iOS and iPadOS | `0.3.0` | 17.0+ | [Leviidev/Henge](https://github.com/Leviidev/Henge/releases) |
-| [**IPA Watch**](https://kb01111.github.io/Sideload-Sources/apps/ipa-watch.html) | Track GitHub releases for sideloaded iOS apps | `1.3.4` | 16.0+ | [ahalotaibi/IPA-Watch](https://github.com/ahalotaibi/IPA-Watch/releases) |
+| [**IPA Watch**](https://kb01111.github.io/Sideload-Sources/apps/ipa-watch.html) | Track GitHub releases for sideloaded iOS apps | `1.3.5` | 16.0+ | [ahalotaibi/IPA-Watch](https://github.com/ahalotaibi/IPA-Watch/releases) |
 | [**iSH**](https://kb01111.github.io/Sideload-Sources/apps/ish.html) | Linux shell on iOS - Alpine via usermode x86 emulation | `1.3.3` | 11.0+ | [ish-app/ish](https://github.com/ish-app/ish/releases) |
 | [**iTorrent**](https://kb01111.github.io/Sideload-Sources/apps/itorrent.html) | Torrent client for iOS 16+ | `2.3.0` | 16.0+ | [XITRIX/iTorrent](https://github.com/XITRIX/iTorrent/releases) |
 | [**LBox**](https://kb01111.github.io/Sideload-Sources/apps/lbox.html) | SwiftUI repo manager for LiveContainer (NEW 2025) | `1.2` | 17.6+ | [Lolendor/LBox](https://github.com/Lolendor/LBox/releases) |
@@ -106,7 +106,7 @@ The catalog currently contains **52 entries** across seven categories. Everythin
 | [**Reynard Browser**](https://kb01111.github.io/Sideload-Sources/apps/reynard-browser.html) | Gecko-based browser for iOS 13+ | `0.25.0` | 13.0+ | [minh-ton/reynard-browser](https://github.com/minh-ton/reynard-browser/releases) |
 | [**SideInstaller**](https://kb01111.github.io/Sideload-Sources/apps/sideinstaller.html) | Install SideStore on iOS 27, fully on-device | `2.5.0` | 17.4+ | [FrizzleM/SideInstaller](https://github.com/FrizzleM/SideInstaller/releases) |
 | [**SideStore**](https://kb01111.github.io/Sideload-Sources/apps/sidestore.html) | AltStore fork - no AltServer required | `0.7.0-20260911.328+6032424a` | 15.0+ | [SideStore/SideStore](https://github.com/SideStore/SideStore/releases) |
-| [**TwinDesk**](https://kb01111.github.io/Sideload-Sources/apps/twindesk.html) | All your computers and your phone/iPhone, working as one desk. | `3.3.4` | 16.0+ | [InukaAsith/TwinDesk](https://github.com/InukaAsith/TwinDesk/releases) |
+| [**TwinDesk**](https://kb01111.github.io/Sideload-Sources/apps/twindesk.html) | All your computers and your phone/iPhone, working as one desk. | `3.3.5` | 16.0+ | [InukaAsith/TwinDesk](https://github.com/InukaAsith/TwinDesk/releases) |
 | [**UTM SE**](https://kb01111.github.io/Sideload-Sources/apps/utm-se.html) | UTM Slow Edition — no JIT required, App Store compliant | `5.0.9` | 15.0+ | [utmapp/UTM](https://github.com/utmapp/UTM/releases) |
 | [**UTM**](https://kb01111.github.io/Sideload-Sources/apps/utm.html) | Virtual machines for iOS &amp; macOS (QEMU) | `5.0.9` | 15.0+ | [utmapp/UTM](https://github.com/utmapp/UTM/releases) |
 | **Developer tools** | | | | |
@@ -118,7 +118,7 @@ The catalog currently contains **52 entries** across seven categories. Everythin
 | **Entertainment** | | | | |
 | [**AerioTV**](https://kb01111.github.io/Sideload-Sources/apps/aeriotv.html) | IPTV player for user-configured servers and playlists | `1.8.45` | 18.0+ | [jonzey231/AerioTV](https://github.com/jonzey231/AerioTV/releases) |
 | [**Mirarr**](https://kb01111.github.io/Sideload-Sources/apps/mirarr.html) | FOSS movie &amp; TV app — watch movies and TV shows | `3.3.6` | 13.0+ | [mirarr-app/mirarr](https://github.com/mirarr-app/mirarr/releases) |
-| [**MusicDL**](https://kb01111.github.io/Sideload-Sources/apps/musicdl.html) | Multi-source music search and download app | `1.0.0` | 13.0+ | [guohuiyuan/go-music-dl](https://github.com/guohuiyuan/go-music-dl/releases) |
+| [**MusicDL**](https://kb01111.github.io/Sideload-Sources/apps/musicdl.html) | Multi-source music search and download app | `1.1.10` | 13.0+ | [guohuiyuan/go-music-dl](https://github.com/guohuiyuan/go-music-dl/releases) |
 | [**TwitchMods**](https://kb01111.github.io/Sideload-Sources/apps/twitchmods.html) | Unofficial Twitch client modification | `32.4` | 16.4+ | [gunnerkidBT/TwitchAdBlock](https://github.com/gunnerkidBT/TwitchAdBlock/releases) |
 | [**Yattee**](https://kb01111.github.io/Sideload-Sources/apps/yattee.html) | Privacy YouTube frontend for iOS/tvOS/macOS (AGPL) | `2.0.0-beta.278` | 18.0+ | [yattee/yattee](https://github.com/yattee/yattee/releases) |
 | [**YouProEXTRA / YTKACE**](https://kb01111.github.io/Sideload-Sources/apps/youproextra-ytkace.html) | Modified YouTube builds; choose a compatible version | `21.33.6` | 16.0+ | [mrdrvt99/YouProEXTRA](https://github.com/mrdrvt99/YouProEXTRA/releases) |
@@ -213,4 +213,4 @@ If this source saved you a search, a broken download or a sketchy mirror, a star
 
 The catalog tooling, documentation and generated metadata in this repository are released under the [MIT License](LICENSE). App packages remain the property of their upstream authors and are governed by their own licenses. This project is not affiliated with Apple, SideStore, AltStore, or any app vendor.
 
-<!-- seo-state:01e4f96afa62e2c1 -->
+<!-- seo-state:136d27b173b2614c -->
