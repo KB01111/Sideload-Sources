@@ -87,17 +87,17 @@
       "iconURL": "https://github.com/Provenance-Emu.png",
       "tintColor": "6E5CE6",
       "category": "games",
-      "size": 797926672,
+      "size": 798087615,
       "version": "3.4.0",
-      "versionDate": "2026-12-15T08:06:04Z",
+      "versionDate": "2026-12-15T23:39:42Z",
       "versionDescription": "Provenance Alpha upstream release alpha; embedded app version 3.4.0. Requires iOS 17.0 or later.",
       "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
       "minOSVersion": "17.0",
       "versions": [
         {
           "version": "3.4.0",
-          "date": "2026-12-15T08:06:04Z",
-          "size": 797926672,
+          "date": "2026-12-15T23:39:42Z",
+          "size": 798087615,
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
           "localizedDescription": "Provenance Alpha upstream release alpha; embedded app version 3.4.0. Requires iOS 17.0 or later.",
           "minOSVersion": "17.0"
@@ -2015,6 +2015,16 @@
   ],
   "news": [
     {
+      "title": "Upstream update: Provenance Alpha 3.4.0",
+      "identifier": "auto-Provenance-Emu-Provenance-887701118",
+      "caption": "Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
+      "date": "2026-12-15T23:39:42Z",
+      "tintColor": "6E5CE6",
+      "imageURL": "https://github.com/Provenance-Emu.png",
+      "notify": true,
+      "url": "https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"
+    },
+    {
       "title": "Upstream update: MusicDL 1.1.10",
       "identifier": "auto-guohuiyuan-go-music-dl-885465867",
       "caption": "Detected official release v1.1.10 from guohuiyuan/go-music-dl. The IPA reports app version 1.1.10 and requires iOS 13.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
@@ -2303,16 +2313,6 @@
       "imageURL": "https://github.com/flectar.png",
       "notify": false,
       "url": "https://github.com/flectar/mail/releases/tag/v0.1.0-beta.1"
-    },
-    {
-      "title": "New automatically discovered app: S2Arm",
-      "identifier": "discovery-jhaizhou-ops-s2arm",
-      "caption": "Added from jhaizhou-ops/S2Arm after it met the repository and release filters (4786 GitHub stars). The embedded app version is 0.7.3 and requires iOS 18.0. This is an automated discovery, not a security audit.",
-      "date": "2026-12-08T10:04:32Z",
-      "tintColor": "4455AA",
-      "imageURL": "https://github.com/jhaizhou-ops.png",
-      "notify": false,
-      "url": "https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.7.4"
     }
   ],
   "headerURL": "https://kb01111.github.io/Sideload-Sources/assets/og-image.png"

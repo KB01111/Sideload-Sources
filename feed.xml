@@ -5,12 +5,20 @@
   <id>https://kb01111.github.io/Sideload-Sources/feed.xml</id>
   <link href="https://kb01111.github.io/Sideload-Sources/feed.xml" rel="self"/>
   <link href="https://kb01111.github.io/Sideload-Sources/" rel="alternate" type="text/html"/>
-  <updated>2026-12-15T15:21:21Z</updated>
+  <updated>2026-12-15T23:39:42Z</updated>
   <author><name>KB01111</name><uri>https://github.com/KB01111</uri></author>
   <icon>https://kb01111.github.io/Sideload-Sources/assets/og-image.png</icon>
   <logo>https://kb01111.github.io/Sideload-Sources/assets/og-image.png</logo>
   <rights>Catalog metadata under the MIT License; apps remain under their upstream licenses.</rights>
   <generator uri="https://github.com/KB01111/Sideload-Sources">catalog_docs.py</generator>
+  <entry>
+    <title>Upstream update: Provenance Alpha 3.4.0</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-Provenance-Emu-Provenance-887701118</id>
+    <link href="https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"/>
+    <updated>2026-12-15T23:39:42Z</updated>
+    <summary>Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.</summary>
+    <category term="catalog-update"/>
+  </entry>
   <entry>
     <title>Upstream update: MusicDL 1.1.10</title>
     <id>https://kb01111.github.io/Sideload-Sources/news/auto-guohuiyuan-go-music-dl-885465867</id>
@@ -241,14 +249,6 @@
     <link href="https://github.com/flectar/mail/releases/tag/v0.1.0-beta.1"/>
     <updated>2026-12-03T22:38:06Z</updated>
     <summary>Added from flectar/mail after it met the repository and release filters (3581 GitHub stars). The embedded app version is 0.1.0 and requires iOS 17.0. This is an automated discovery, not a security audit.</summary>
-    <category term="catalog-update"/>
-  </entry>
-  <entry>
-    <title>New automatically discovered app: S2Arm</title>
-    <id>https://kb01111.github.io/Sideload-Sources/news/discovery-jhaizhou-ops-s2arm</id>
-    <link href="https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.7.4"/>
-    <updated>2026-12-08T10:04:32Z</updated>
-    <summary>Added from jhaizhou-ops/S2Arm after it met the repository and release filters (4786 GitHub stars). The embedded app version is 0.7.3 and requires iOS 18.0. This is an automated discovery, not a security audit.</summary>
     <category term="catalog-update"/>
   </entry>
 </feed>
