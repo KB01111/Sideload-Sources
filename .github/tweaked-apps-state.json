@@ -175,14 +175,14 @@
       "downloadURL": "https://github.com/ish-app/ish/releases/download/builds/813/iSH.ipa"
     },
     "StikDebug/StikDebug": {
-      "releaseId": 476045704,
-      "tag": "3.3.0",
-      "assetId": 858114292,
-      "assetUpdatedAt": "2026-12-10T01:28:35Z",
-      "version": "3.3.0",
+      "releaseId": 484340077,
+      "tag": "3.4.0",
+      "assetId": 888973432,
+      "assetUpdatedAt": "2026-12-16T06:09:21Z",
+      "version": "3.4.0",
       "minOSVersion": "17.4",
-      "size": 17353262,
-      "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.3.0/StikDebug-3.3.0.ipa"
+      "size": 17399661,
+      "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.4.0/StikDebug-3.4.0.ipa"
     },
     "seanhowarthdev/Roam-Control": {
       "releaseId": 418792118,
@@ -415,13 +415,13 @@
       "downloadURL": "https://github.com/BandarHL/BHInstagram/releases/download/1.2/bhinsta_sideloaded.ipa"
     },
     "Provenance-Emu/Provenance#alpha": {
-      "releaseId": 484039904,
+      "releaseId": 484257333,
       "tag": "alpha",
-      "assetId": 887701118,
-      "assetUpdatedAt": "2026-12-15T23:39:41Z",
+      "assetId": 888612236,
+      "assetUpdatedAt": "2026-12-16T04:19:41Z",
       "version": "3.4.0",
       "minOSVersion": "17.0",
-      "size": 798087615,
+      "size": 798040558,
       "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa"
     },
     "utmapp/UTM#hv": {

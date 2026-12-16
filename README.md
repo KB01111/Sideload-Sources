@@ -114,7 +114,7 @@ The catalog currently contains **52 entries** across seven categories. Everythin
 | [**Code App**](https://kb01111.github.io/Sideload-Sources/apps/code-app.html) | VS Code-style editor, terminal and runtimes for iPad/iPhone | `1.12.4` | 16.0+ | [thebaselab/codeapp](https://github.com/thebaselab/codeapp/releases) |
 | [**DebToIPA**](https://kb01111.github.io/Sideload-Sources/apps/debtoipa.html) | Convert .deb tweaks to .ipa on-device (SwiftUI) | `1.0.2` | 15.0+ | [sourcelocation/DebToIPA](https://github.com/sourcelocation/DebToIPA/releases) |
 | [**Roam Control**](https://kb01111.github.io/Sideload-Sources/apps/roam-control.html) | Location testing and route simulation for developers | `0.9.9` | 27.0+ | [seanhowarthdev/Roam-Control](https://github.com/seanhowarthdev/Roam-Control/releases) |
-| [**StikDebug**](https://kb01111.github.io/Sideload-Sources/apps/stikdebug.html) | On-device debugger &amp; JIT enabler for iOS 17.4+ | `3.3.0` | 17.4+ | [StikDebug/StikDebug](https://github.com/StikDebug/StikDebug/releases) |
+| [**StikDebug**](https://kb01111.github.io/Sideload-Sources/apps/stikdebug.html) | On-device debugger &amp; JIT enabler for iOS 17.4+ | `3.4.0` | 17.4+ | [StikDebug/StikDebug](https://github.com/StikDebug/StikDebug/releases) |
 | **Entertainment** | | | | |
 | [**AerioTV**](https://kb01111.github.io/Sideload-Sources/apps/aeriotv.html) | IPTV player for user-configured servers and playlists | `1.8.45` | 18.0+ | [jonzey231/AerioTV](https://github.com/jonzey231/AerioTV/releases) |
 | [**Mirarr**](https://kb01111.github.io/Sideload-Sources/apps/mirarr.html) | FOSS movie &amp; TV app — watch movies and TV shows | `3.3.6` | 13.0+ | [mirarr-app/mirarr](https://github.com/mirarr-app/mirarr/releases) |
@@ -213,4 +213,4 @@ If this source saved you a search, a broken download or a sketchy mirror, a star
 
 The catalog tooling, documentation and generated metadata in this repository are released under the [MIT License](LICENSE). App packages remain the property of their upstream authors and are governed by their own licenses. This project is not affiliated with Apple, SideStore, AltStore, or any app vendor.
 
-<!-- seo-state:c7e9570254ab0493 -->
+<!-- seo-state:44ccdadcf63e2332 -->

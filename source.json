@@ -87,17 +87,17 @@
       "iconURL": "https://github.com/Provenance-Emu.png",
       "tintColor": "6E5CE6",
       "category": "games",
-      "size": 798087615,
+      "size": 798040558,
       "version": "3.4.0",
-      "versionDate": "2026-12-15T23:39:42Z",
+      "versionDate": "2026-12-16T04:19:42Z",
       "versionDescription": "Provenance Alpha upstream release alpha; embedded app version 3.4.0. Requires iOS 17.0 or later.",
       "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
       "minOSVersion": "17.0",
       "versions": [
         {
           "version": "3.4.0",
-          "date": "2026-12-15T23:39:42Z",
-          "size": 798087615,
+          "date": "2026-12-16T04:19:42Z",
+          "size": 798040558,
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
           "localizedDescription": "Provenance Alpha upstream release alpha; embedded app version 3.4.0. Requires iOS 17.0 or later.",
           "minOSVersion": "17.0"
@@ -453,13 +453,21 @@
       "iconURL": "https://github.com/StiKDebug.png",
       "tintColor": "FF2D55",
       "category": "developer",
-      "size": 17353262,
-      "version": "3.3.0",
-      "versionDate": "2026-12-10T01:28:35Z",
-      "versionDescription": "StikDebug upstream release 3.3.0; embedded app version 3.3.0. Requires iOS 17.4 or later.",
-      "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.3.0/StikDebug-3.3.0.ipa",
+      "size": 17399661,
+      "version": "3.4.0",
+      "versionDate": "2026-12-16T06:09:21Z",
+      "versionDescription": "StikDebug upstream release 3.4.0; embedded app version 3.4.0. Requires iOS 17.4 or later.",
+      "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.4.0/StikDebug-3.4.0.ipa",
       "minOSVersion": "17.4",
       "versions": [
+        {
+          "version": "3.4.0",
+          "date": "2026-12-16T06:09:21Z",
+          "size": 17399661,
+          "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.4.0/StikDebug-3.4.0.ipa",
+          "localizedDescription": "StikDebug upstream release 3.4.0; embedded app version 3.4.0. Requires iOS 17.4 or later.",
+          "minOSVersion": "17.4"
+        },
         {
           "version": "3.3.0",
           "date": "2026-12-10T01:28:35Z",
@@ -2016,6 +2024,26 @@
   "news": [
     {
       "title": "Upstream update: Provenance Alpha 3.4.0",
+      "identifier": "auto-Provenance-Emu-Provenance-888612236",
+      "caption": "Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
+      "date": "2026-12-16T04:19:42Z",
+      "tintColor": "6E5CE6",
+      "imageURL": "https://github.com/Provenance-Emu.png",
+      "notify": true,
+      "url": "https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"
+    },
+    {
+      "title": "Upstream update: StikDebug 3.4.0",
+      "identifier": "auto-StikDebug-StikDebug-888973432",
+      "caption": "Detected official release 3.4.0 from StikDebug/StikDebug. The IPA reports app version 3.4.0 and requires iOS 17.4. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-16T06:09:21Z",
+      "tintColor": "FF2D55",
+      "imageURL": "https://github.com/StiKDebug.png",
+      "notify": true,
+      "url": "https://github.com/StikDebug/StikDebug/releases/tag/3.4.0"
+    },
+    {
+      "title": "Upstream update: Provenance Alpha 3.4.0",
       "identifier": "auto-Provenance-Emu-Provenance-887701118",
       "caption": "Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
       "date": "2026-12-15T23:39:42Z",
@@ -2293,26 +2321,6 @@
       "imageURL": "https://github.com/khcrysalis.png",
       "notify": true,
       "url": "https://github.com/claration/feather/releases/tag/v2.10.1"
-    },
-    {
-      "title": "Upstream update: Unbound 355.0_1.13.2",
-      "identifier": "auto-marioparaschiv-unbound-853691240",
-      "caption": "Detected official release loader-latest from marioparaschiv/unbound. The IPA reports app version 355.0_1.13.2 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-12-09T04:24:28Z",
-      "tintColor": "5865F2",
-      "imageURL": "https://github.com/marioparaschiv.png",
-      "notify": true,
-      "url": "https://github.com/marioparaschiv/unbound/releases/tag/loader-latest"
-    },
-    {
-      "title": "New automatically discovered app: Flectar Mail",
-      "identifier": "discovery-flectar-mail",
-      "caption": "Added from flectar/mail after it met the repository and release filters (3581 GitHub stars). The embedded app version is 0.1.0 and requires iOS 17.0. This is an automated discovery, not a security audit.",
-      "date": "2026-12-03T22:38:06Z",
-      "tintColor": "4455AA",
-      "imageURL": "https://github.com/flectar.png",
-      "notify": false,
-      "url": "https://github.com/flectar/mail/releases/tag/v0.1.0-beta.1"
     }
   ],
   "headerURL": "https://kb01111.github.io/Sideload-Sources/assets/og-image.png"
