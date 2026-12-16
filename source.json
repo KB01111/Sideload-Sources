@@ -87,17 +87,17 @@
       "iconURL": "https://github.com/Provenance-Emu.png",
       "tintColor": "6E5CE6",
       "category": "games",
-      "size": 798040558,
+      "size": 798046326,
       "version": "3.4.0",
-      "versionDate": "2026-12-16T04:19:42Z",
+      "versionDate": "2026-12-16T09:35:24Z",
       "versionDescription": "Provenance Alpha upstream release alpha; embedded app version 3.4.0. Requires iOS 17.0 or later.",
       "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
       "minOSVersion": "17.0",
       "versions": [
         {
           "version": "3.4.0",
-          "date": "2026-12-16T04:19:42Z",
-          "size": 798040558,
+          "date": "2026-12-16T09:35:24Z",
+          "size": 798046326,
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
           "localizedDescription": "Provenance Alpha upstream release alpha; embedded app version 3.4.0. Requires iOS 17.0 or later.",
           "minOSVersion": "17.0"
@@ -858,20 +858,20 @@
       "iconURL": "https://github.com/mrdrvt99.png",
       "tintColor": "FF0000",
       "category": "entertainment",
-      "size": 145365676,
-      "version": "21.33.6",
-      "versionDate": "2026-12-02T20:51:54Z",
-      "versionDescription": "YouProEXTRA / YouTubePlus ytl-ipa6 on YouTube 21.33.6. Requires iOS 16.0 or later.",
-      "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa6/YouTubePlus_21.33.6_6.0.1.ipa",
-      "minOSVersion": "16.0",
+      "size": 157269119,
+      "version": "21.50.4",
+      "versionDate": "2026-12-16T10:13:13Z",
+      "versionDescription": "YouProEXTRA / YouTubePlus ytl-ipa7 on YouTube 21.50.4. Requires iOS 17.0 or later.",
+      "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa7/YouTubePlus_21.50.4_6.0.2.ipa",
+      "minOSVersion": "17.0",
       "versions": [
         {
-          "version": "21.33.6",
-          "date": "2026-12-02T20:51:54Z",
-          "size": 145365676,
-          "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa6/YouTubePlus_21.33.6_6.0.1.ipa",
-          "localizedDescription": "YouProEXTRA / YouTubePlus ytl-ipa6 on YouTube 21.33.6. Requires iOS 16.0 or later.",
-          "minOSVersion": "16.0"
+          "version": "21.50.4",
+          "date": "2026-12-16T10:13:13Z",
+          "size": 157269119,
+          "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa7/YouTubePlus_21.50.4_6.0.2.ipa",
+          "localizedDescription": "YouProEXTRA / YouTubePlus ytl-ipa7 on YouTube 21.50.4. Requires iOS 17.0 or later.",
+          "minOSVersion": "17.0"
         },
         {
           "version": "1.2.2",
@@ -904,6 +904,14 @@
           "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa5/YouTubePlus_20.21.6_6.0.1.ipa",
           "localizedDescription": "YouProEXTRA / YouTubePlus ytl-ipa5 on YouTube 20.21.6. Requires iOS 15.0 or later.",
           "minOSVersion": "15.0"
+        },
+        {
+          "version": "21.33.6",
+          "date": "2026-12-02T20:51:54Z",
+          "size": 145365676,
+          "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa6/YouTubePlus_21.33.6_6.0.1.ipa",
+          "localizedDescription": "YouProEXTRA / YouTubePlus ytl-ipa6 on YouTube 21.33.6. Requires iOS 16.0 or later.",
+          "minOSVersion": "16.0"
         },
         {
           "version": "21.47.6",
@@ -1987,13 +1995,21 @@
         "privacy": []
       },
       "screenshots": [],
-      "version": "1.3.5",
-      "versionDate": "2026-12-15T05:57:07Z",
-      "versionDescription": "IPA Watch upstream release v1.3.5; embedded app version 1.3.5. Requires iOS 16.0 or later.",
-      "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.5/IPA-Watch-1.3.5-unsigned.ipa",
-      "size": 6871426,
+      "version": "1.3.6",
+      "versionDate": "2026-12-16T12:15:59Z",
+      "versionDescription": "IPA Watch upstream release v1.3.6; embedded app version 1.3.6. Requires iOS 16.0 or later.",
+      "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.6/IPA-Watch-1.3.6-unsigned.ipa",
+      "size": 6921220,
       "minOSVersion": "16.0",
       "versions": [
+        {
+          "version": "1.3.6",
+          "date": "2026-12-16T12:15:59Z",
+          "size": 6921220,
+          "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.6/IPA-Watch-1.3.6-unsigned.ipa",
+          "localizedDescription": "IPA Watch upstream release v1.3.6; embedded app version 1.3.6. Requires iOS 16.0 or later.",
+          "minOSVersion": "16.0"
+        },
         {
           "version": "1.3.5",
           "date": "2026-12-15T05:57:07Z",
@@ -2022,6 +2038,36 @@
     }
   ],
   "news": [
+    {
+      "title": "Upstream update: Provenance Alpha 3.4.0",
+      "identifier": "auto-Provenance-Emu-Provenance-889703531",
+      "caption": "Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
+      "date": "2026-12-16T09:35:24Z",
+      "tintColor": "6E5CE6",
+      "imageURL": "https://github.com/Provenance-Emu.png",
+      "notify": true,
+      "url": "https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"
+    },
+    {
+      "title": "Upstream update: YouProEXTRA 21.50.4",
+      "identifier": "auto-mrdrvt99-YouProEXTRA-889816392",
+      "caption": "Detected official release ytl-ipa7 from mrdrvt99/YouProEXTRA. The IPA reports app version 21.50.4 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-16T10:13:13Z",
+      "tintColor": "FF0000",
+      "imageURL": "https://github.com/mrdrvt99.png",
+      "notify": true,
+      "url": "https://github.com/mrdrvt99/YouProEXTRA/releases/tag/ytl-ipa7"
+    },
+    {
+      "title": "Upstream update: IPA Watch 1.3.6",
+      "identifier": "auto-ahalotaibi-IPA-Watch-890325996",
+      "caption": "Detected official release v1.3.6 from ahalotaibi/IPA-Watch. The IPA reports app version 1.3.6 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-16T12:15:59Z",
+      "tintColor": "59A6FF",
+      "imageURL": "https://raw.githubusercontent.com/ahalotaibi/IPA-Watch/v1.3.1/ios/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "notify": true,
+      "url": "https://github.com/ahalotaibi/IPA-Watch/releases/tag/v1.3.6"
+    },
     {
       "title": "Upstream update: Provenance Alpha 3.4.0",
       "identifier": "auto-Provenance-Emu-Provenance-888612236",
@@ -2291,36 +2337,6 @@
       "imageURL": "https://github.com/huami1314.png",
       "notify": false,
       "url": "https://github.com/huami1314/GestaltX/releases/tag/v1.1.1"
-    },
-    {
-      "title": "Upstream update: PPSSPP 20000.0.0",
-      "identifier": "auto-hrydgard-ppsspp-855651484",
-      "caption": "Detected official release v2.0 from hrydgard/ppsspp. The IPA reports app version 20000.0.0 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-12-09T14:05:46Z",
-      "tintColor": "1ABC9C",
-      "imageURL": "https://github.com/hrydgard.png",
-      "notify": true,
-      "url": "https://github.com/hrydgard/ppsspp/releases/tag/v2.0"
-    },
-    {
-      "title": "Upstream update: Mirarr 3.3.6",
-      "identifier": "auto-mirarr-app-mirarr-855100523",
-      "caption": "Detected official release 3.3.6 from mirarr-app/mirarr. The IPA reports app version 3.3.6 and requires iOS 13.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-12-09T11:35:49Z",
-      "tintColor": "E50914",
-      "imageURL": "https://github.com/mirarr-app.png",
-      "notify": true,
-      "url": "https://github.com/mirarr-app/mirarr/releases/tag/3.3.6"
-    },
-    {
-      "title": "Upstream update: Feather 2.10.0",
-      "identifier": "auto-claration-feather-853853739",
-      "caption": "Detected official release v2.10.1 from claration/feather. The IPA reports app version 2.10.0 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-12-09T05:49:34Z",
-      "tintColor": "848EF9",
-      "imageURL": "https://github.com/khcrysalis.png",
-      "notify": true,
-      "url": "https://github.com/claration/feather/releases/tag/v2.10.1"
     }
   ],
   "headerURL": "https://kb01111.github.io/Sideload-Sources/assets/og-image.png"

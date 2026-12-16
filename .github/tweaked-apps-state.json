@@ -265,14 +265,14 @@
       "downloadURL": "https://github.com/yattee/yattee/releases/download/2.0.0-beta.278/Yattee-2.0.0-iOS.ipa"
     },
     "mrdrvt99/YouProEXTRA": {
-      "releaseId": 466763487,
-      "tag": "ytl-ipa6",
-      "assetId": 823680495,
-      "assetUpdatedAt": "2026-12-02T19:16:21Z",
-      "version": "21.33.6",
-      "minOSVersion": "16.0",
-      "size": 145365676,
-      "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa6/YouTubePlus_21.33.6_6.0.1.ipa"
+      "releaseId": 484583316,
+      "tag": "ytl-ipa7",
+      "assetId": 889816392,
+      "assetUpdatedAt": "2026-12-16T10:02:20Z",
+      "version": "21.50.4",
+      "minOSVersion": "17.0",
+      "size": 157269119,
+      "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa7/YouTubePlus_21.50.4_6.0.2.ipa"
     },
     "itzzace/ytkace": {
       "releaseId": 480814525,
@@ -415,13 +415,13 @@
       "downloadURL": "https://github.com/BandarHL/BHInstagram/releases/download/1.2/bhinsta_sideloaded.ipa"
     },
     "Provenance-Emu/Provenance#alpha": {
-      "releaseId": 484257333,
+      "releaseId": 484548769,
       "tag": "alpha",
-      "assetId": 888612236,
-      "assetUpdatedAt": "2026-12-16T04:19:41Z",
+      "assetId": 889703531,
+      "assetUpdatedAt": "2026-12-16T09:34:57Z",
       "version": "3.4.0",
       "minOSVersion": "17.0",
-      "size": 798040558,
+      "size": 798046326,
       "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa"
     },
     "utmapp/UTM#hv": {
@@ -547,14 +547,14 @@
       "discoveredAt": "2026-12-10T03:32:59.177403Z"
     },
     "ahalotaibi/IPA-Watch": {
-      "releaseId": 482744375,
-      "tag": "v1.3.5",
-      "assetId": 883570050,
-      "assetUpdatedAt": "2026-12-15T05:57:06Z",
-      "version": "1.3.5",
+      "releaseId": 484749747,
+      "tag": "v1.3.6",
+      "assetId": 890325996,
+      "assetUpdatedAt": "2026-12-16T12:15:58Z",
+      "version": "1.3.6",
       "minOSVersion": "16.0",
-      "size": 6871426,
-      "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.5/IPA-Watch-1.3.5-unsigned.ipa"
+      "size": 6921220,
+      "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.6/IPA-Watch-1.3.6-unsigned.ipa"
     }
   }
 }
