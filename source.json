@@ -1224,18 +1224,18 @@
       },
       "screenshots": [],
       "version": "32.4",
-      "versionDate": "2026-12-14T15:18:49Z",
-      "versionDescription": "TwitchAdBlock fork v32.4-0.1.34; bundled Twitch 32.4. No-plugins IPA. Requires iOS 16.4 or later.",
-      "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.4-0.1.34/tv.twitch-32.4-TwitchAdBlock-0.1.34-no-plugins.ipa",
-      "size": 188704441,
+      "versionDate": "2026-12-16T15:06:39Z",
+      "versionDescription": "TwitchAdBlock fork v32.4-0.1.35; bundled Twitch 32.4. No-plugins IPA. Requires iOS 16.4 or later.",
+      "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.4-0.1.35/tv.twitch-32.4-TwitchAdBlock-0.1.35-no-plugins.ipa",
+      "size": 188716432,
       "minOSVersion": "16.4",
       "versions": [
         {
           "version": "32.4",
-          "date": "2026-12-14T15:18:49Z",
-          "size": 188704441,
-          "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.4-0.1.34/tv.twitch-32.4-TwitchAdBlock-0.1.34-no-plugins.ipa",
-          "localizedDescription": "TwitchAdBlock fork v32.4-0.1.34; bundled Twitch 32.4. No-plugins IPA. Requires iOS 16.4 or later.",
+          "date": "2026-12-16T15:06:39Z",
+          "size": 188716432,
+          "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.4-0.1.35/tv.twitch-32.4-TwitchAdBlock-0.1.35-no-plugins.ipa",
+          "localizedDescription": "TwitchAdBlock fork v32.4-0.1.35; bundled Twitch 32.4. No-plugins IPA. Requires iOS 16.4 or later.",
           "minOSVersion": "16.4"
         },
         {
@@ -2039,6 +2039,16 @@
   ],
   "news": [
     {
+      "title": "Upstream update: TwitchMods 32.4",
+      "identifier": "auto-gunnerkidBT-TwitchAdBlock-891015567",
+      "caption": "Detected official release v32.4-0.1.35 from gunnerkidBT/TwitchAdBlock. The IPA reports app version 32.4 and requires iOS 16.4. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
+      "date": "2026-12-16T15:06:39Z",
+      "tintColor": "9146FF",
+      "imageURL": "https://github.com/gunnerkidBT.png",
+      "notify": true,
+      "url": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/tag/v32.4-0.1.35"
+    },
+    {
       "title": "Upstream update: Provenance Alpha 3.4.0",
       "identifier": "auto-Provenance-Emu-Provenance-889703531",
       "caption": "Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
@@ -2327,16 +2337,6 @@
       "imageURL": "https://github.com/BandarHL.png",
       "notify": true,
       "url": "https://github.com/NeoFreeBird/app/releases/tag/v6.11.1"
-    },
-    {
-      "title": "New automatically discovered app: GestaltX",
-      "identifier": "discovery-huami1314-gestaltx",
-      "caption": "Added from huami1314/GestaltX after it met the repository and release filters (9469 GitHub stars). The embedded app version is 1.1.1 and requires iOS 26.0. This is an automated discovery, not a security audit.",
-      "date": "2026-11-13T16:46:07Z",
-      "tintColor": "4455AA",
-      "imageURL": "https://github.com/huami1314.png",
-      "notify": false,
-      "url": "https://github.com/huami1314/GestaltX/releases/tag/v1.1.1"
     }
   ],
   "headerURL": "https://kb01111.github.io/Sideload-Sources/assets/og-image.png"

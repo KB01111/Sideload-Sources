@@ -5,12 +5,20 @@
   <id>https://kb01111.github.io/Sideload-Sources/feed.xml</id>
   <link href="https://kb01111.github.io/Sideload-Sources/feed.xml" rel="self"/>
   <link href="https://kb01111.github.io/Sideload-Sources/" rel="alternate" type="text/html"/>
-  <updated>2026-12-16T12:15:59Z</updated>
+  <updated>2026-12-16T15:06:39Z</updated>
   <author><name>KB01111</name><uri>https://github.com/KB01111</uri></author>
   <icon>https://kb01111.github.io/Sideload-Sources/assets/og-image.png</icon>
   <logo>https://kb01111.github.io/Sideload-Sources/assets/og-image.png</logo>
   <rights>Catalog metadata under the MIT License; apps remain under their upstream licenses.</rights>
   <generator uri="https://github.com/KB01111/Sideload-Sources">catalog_docs.py</generator>
+  <entry>
+    <title>Upstream update: TwitchMods 32.4</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-gunnerkidBT-TwitchAdBlock-891015567</id>
+    <link href="https://github.com/gunnerkidBT/TwitchAdBlock/releases/tag/v32.4-0.1.35"/>
+    <updated>2026-12-16T15:06:39Z</updated>
+    <summary>Detected official release v32.4-0.1.35 from gunnerkidBT/TwitchAdBlock. The IPA reports app version 32.4 and requires iOS 16.4. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.</summary>
+    <category term="catalog-update"/>
+  </entry>
   <entry>
     <title>Upstream update: Provenance Alpha 3.4.0</title>
     <id>https://kb01111.github.io/Sideload-Sources/news/auto-Provenance-Emu-Provenance-889703531</id>
@@ -241,14 +249,6 @@
     <link href="https://github.com/NeoFreeBird/app/releases/tag/v6.11.1"/>
     <updated>2026-12-10T04:11:02Z</updated>
     <summary>Detected official release v6.11.1 from NeoFreeBird/app. The IPA reports app version 6.11.1 and requires iOS 15.4. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
-    <category term="catalog-update"/>
-  </entry>
-  <entry>
-    <title>New automatically discovered app: GestaltX</title>
-    <id>https://kb01111.github.io/Sideload-Sources/news/discovery-huami1314-gestaltx</id>
-    <link href="https://github.com/huami1314/GestaltX/releases/tag/v1.1.1"/>
-    <updated>2026-11-13T16:46:07Z</updated>
-    <summary>Added from huami1314/GestaltX after it met the repository and release filters (9469 GitHub stars). The embedded app version is 1.1.1 and requires iOS 26.0. This is an automated discovery, not a security audit.</summary>
     <category term="catalog-update"/>
   </entry>
 </feed>

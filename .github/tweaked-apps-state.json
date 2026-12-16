@@ -1,14 +1,14 @@
 {
   "projects": {
     "gunnerkidBT/TwitchAdBlock": {
-      "releaseId": 481848532,
-      "tag": "v32.4-0.1.34",
-      "assetId": 880296882,
-      "assetUpdatedAt": "2026-12-14T15:18:48Z",
+      "releaseId": 484990441,
+      "tag": "v32.4-0.1.35",
+      "assetId": 891015567,
+      "assetUpdatedAt": "2026-12-16T15:06:38Z",
       "version": "32.4",
       "minOSVersion": "16.4",
-      "size": 188704441,
-      "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.4-0.1.34/tv.twitch-32.4-TwitchAdBlock-0.1.34-no-plugins.ipa"
+      "size": 188716432,
+      "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.4-0.1.35/tv.twitch-32.4-TwitchAdBlock-0.1.35-no-plugins.ipa"
     },
     "marioparaschiv/unbound": {
       "releaseId": 459833691,
