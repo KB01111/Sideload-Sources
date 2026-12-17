@@ -87,17 +87,17 @@
       "iconURL": "https://github.com/Provenance-Emu.png",
       "tintColor": "6E5CE6",
       "category": "games",
-      "size": 798046326,
+      "size": 798042704,
       "version": "3.4.0",
-      "versionDate": "2026-12-16T09:35:24Z",
+      "versionDate": "2026-12-17T00:06:04Z",
       "versionDescription": "Provenance Alpha upstream release alpha; embedded app version 3.4.0. Requires iOS 17.0 or later.",
       "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
       "minOSVersion": "17.0",
       "versions": [
         {
           "version": "3.4.0",
-          "date": "2026-12-16T09:35:24Z",
-          "size": 798046326,
+          "date": "2026-12-17T00:06:04Z",
+          "size": 798042704,
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
           "localizedDescription": "Provenance Alpha upstream release alpha; embedded app version 3.4.0. Requires iOS 17.0 or later.",
           "minOSVersion": "17.0"
@@ -196,13 +196,21 @@
       "iconURL": "https://github.com/hrydgard.png",
       "tintColor": "1ABC9C",
       "category": "games",
-      "size": 20422762,
-      "version": "20000.0.0",
-      "versionDate": "2026-12-09T14:05:46Z",
-      "versionDescription": "PPSSPP upstream release v2.0; embedded app version 20000.0.0. Requires iOS 15.0 or later.",
-      "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0/PPSSPP-iOS-v2.0.ipa",
+      "size": 20507061,
+      "version": "20000.1.0",
+      "versionDate": "2026-12-16T21:12:14Z",
+      "versionDescription": "PPSSPP upstream release v2.0.1; embedded app version 20000.1.0. Requires iOS 15.0 or later.",
+      "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0.1/PPSSPP-iOS-v2.0.1.ipa",
       "minOSVersion": "15.0",
       "versions": [
+        {
+          "version": "20000.1.0",
+          "date": "2026-12-16T21:12:14Z",
+          "size": 20507061,
+          "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0.1/PPSSPP-iOS-v2.0.1.ipa",
+          "localizedDescription": "PPSSPP upstream release v2.0.1; embedded app version 20000.1.0. Requires iOS 15.0 or later.",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "20000.0.0",
           "date": "2026-12-09T14:05:46Z",
@@ -2039,6 +2047,26 @@
   ],
   "news": [
     {
+      "title": "Upstream update: Provenance Alpha 3.4.0",
+      "identifier": "auto-Provenance-Emu-Provenance-893097069",
+      "caption": "Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
+      "date": "2026-12-17T00:06:04Z",
+      "tintColor": "6E5CE6",
+      "imageURL": "https://github.com/Provenance-Emu.png",
+      "notify": true,
+      "url": "https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"
+    },
+    {
+      "title": "Upstream update: PPSSPP 20000.1.0",
+      "identifier": "auto-hrydgard-ppsspp-892480313",
+      "caption": "Detected official release v2.0.1 from hrydgard/ppsspp. The IPA reports app version 20000.1.0 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-16T21:12:14Z",
+      "tintColor": "1ABC9C",
+      "imageURL": "https://github.com/hrydgard.png",
+      "notify": true,
+      "url": "https://github.com/hrydgard/ppsspp/releases/tag/v2.0.1"
+    },
+    {
       "title": "Upstream update: TwitchMods 32.4",
       "identifier": "auto-gunnerkidBT-TwitchAdBlock-891015567",
       "caption": "Detected official release v32.4-0.1.35 from gunnerkidBT/TwitchAdBlock. The IPA reports app version 32.4 and requires iOS 16.4. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
@@ -2317,26 +2345,6 @@
       "imageURL": "https://github.com/FrizzleM.png",
       "notify": true,
       "url": "https://github.com/FrizzleM/SideInstaller/releases/tag/v2.5.0"
-    },
-    {
-      "title": "Upstream update: StikDebug 3.3.0",
-      "identifier": "auto-StikDebug-StikDebug-858114292",
-      "caption": "Detected official release 3.3.0 from StikDebug/StikDebug. The IPA reports app version 3.3.0 and requires iOS 17.4. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-12-10T01:28:35Z",
-      "tintColor": "FF2D55",
-      "imageURL": "https://github.com/StiKDebug.png",
-      "notify": true,
-      "url": "https://github.com/StikDebug/StikDebug/releases/tag/3.3.0"
-    },
-    {
-      "title": "Upstream update: NeoFreeBird 6.11.1",
-      "identifier": "auto-NeoFreeBird-app-858577292",
-      "caption": "Detected official release v6.11.1 from NeoFreeBird/app. The IPA reports app version 6.11.1 and requires iOS 15.4. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-12-10T04:11:02Z",
-      "tintColor": "1DA1F2",
-      "imageURL": "https://github.com/BandarHL.png",
-      "notify": true,
-      "url": "https://github.com/NeoFreeBird/app/releases/tag/v6.11.1"
     }
   ],
   "headerURL": "https://kb01111.github.io/Sideload-Sources/assets/og-image.png"
