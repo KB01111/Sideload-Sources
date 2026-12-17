@@ -2,7 +2,7 @@
   "name": "Kevin's GitHub Sideload Source",
   "identifier": "com.kevin.legit-github-sideload",
   "subtitle": "52 direct GitHub Release IPAs — emulators, tweaked apps and dev tools, auto-updated",
-  "description": "SideStore/AltStore source with 52 direct upstream GitHub Release IPAs. Emulators, open-source apps, modified clients and developer tools — every package links to its original GitHub release, with no repacks. Alpha, beta and nightly builds are labelled previews. All listings are checked by a scheduled updater. Add via SideStore: Settings > Sources > Add Source > https://kb01111.github.io/Sideload-Sources/source.json",
+  "description": "SideStore/AltStore source with 53 direct upstream GitHub Release IPAs. Emulators, open-source apps, modified clients and developer tools — every package links to its original GitHub release, with no repacks. Alpha, beta and nightly builds are labelled previews. All listings are checked by a scheduled updater. Add via SideStore: Settings > Sources > Add Source > https://kb01111.github.io/Sideload-Sources/source.json",
   "iconURL": "https://github.com/KB01111.png",
   "website": "https://kb01111.github.io/Sideload-Sources/",
   "sourceURL": "https://kb01111.github.io/Sideload-Sources/source.json",
@@ -2043,9 +2043,50 @@
           "minOSVersion": "16.0"
         }
       ]
+    },
+    {
+      "name": "MyDouyin",
+      "bundleIdentifier": "dev.margbug.mydouyin.ios",
+      "developerName": "margbug01",
+      "subtitle": "Community-maintained iOS app",
+      "localizedDescription": "A community iOS app distributed as a stable upstream IPA. GitHub discovery signal: 4946 repository stars at addition; this is not a user rating. Automatically discovered using GitHub popularity and recent-activity signals. The package is not security-audited or endorsed; review the upstream project before installing.",
+      "iconURL": "https://github.com/margbug01.png",
+      "tintColor": "4455AA",
+      "category": "entertainment",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": []
+      },
+      "screenshots": [],
+      "version": "0.4.0",
+      "versionDate": "2026-12-16T15:08:39Z",
+      "versionDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-latest (embedded app version 0.4.0). Requires iOS 17.0 or later. Automatically discovered; review upstream before installing.",
+      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-latest/mydouyin-ios-0.4.0-unsigned.ipa",
+      "size": 19012694,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "0.4.0",
+          "date": "2026-12-16T15:08:39Z",
+          "size": 19012694,
+          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-latest/mydouyin-ios-0.4.0-unsigned.ipa",
+          "localizedDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-latest (embedded app version 0.4.0). Requires iOS 17.0 or later. Automatically discovered; review upstream before installing.",
+          "minOSVersion": "17.0"
+        }
+      ]
     }
   ],
   "news": [
+    {
+      "title": "New automatically discovered app: MyDouyin",
+      "identifier": "discovery-margbug01-mydouyin",
+      "caption": "Added from margbug01/MyDouyin after it met the repository and release filters (4946 GitHub stars). The embedded app version is 0.4.0 and requires iOS 17.0. This is an automated discovery, not a security audit.",
+      "date": "2026-12-16T15:08:39Z",
+      "tintColor": "4455AA",
+      "imageURL": "https://github.com/margbug01.png",
+      "notify": false,
+      "url": "https://github.com/margbug01/MyDouyin/releases/tag/mobile-latest"
+    },
     {
       "title": "Upstream update: Provenance Alpha 3.4.0",
       "identifier": "auto-Provenance-Emu-Provenance-893097069",
@@ -2335,16 +2376,6 @@
       "imageURL": "https://github.com/BandarHL.png",
       "notify": true,
       "url": "https://github.com/NeoFreeBird/app/releases/tag/v7.4.2"
-    },
-    {
-      "title": "Upstream update: SideInstaller 2.5.0",
-      "identifier": "auto-FrizzleM-SideInstaller-860021037",
-      "caption": "Detected official release v2.5.0 from FrizzleM/SideInstaller. The IPA reports app version 2.5.0 and requires iOS 17.4. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-12-10T11:15:15Z",
-      "tintColor": "00C7BE",
-      "imageURL": "https://github.com/FrizzleM.png",
-      "notify": true,
-      "url": "https://github.com/FrizzleM/SideInstaller/releases/tag/v2.5.0"
     }
   ],
   "headerURL": "https://kb01111.github.io/Sideload-Sources/assets/og-image.png"

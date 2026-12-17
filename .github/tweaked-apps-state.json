@@ -555,6 +555,17 @@
       "minOSVersion": "16.0",
       "size": 6921220,
       "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.6/IPA-Watch-1.3.6-unsigned.ipa"
+    },
+    "margbug01/MyDouyin": {
+      "releaseId": 484993097,
+      "tag": "mobile-latest",
+      "assetId": 891023381,
+      "assetUpdatedAt": "2026-12-16T15:08:37Z",
+      "version": "0.4.0",
+      "minOSVersion": "17.0",
+      "size": 19012694,
+      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-latest/mydouyin-ios-0.4.0-unsigned.ipa",
+      "discoveredAt": "2026-12-17T03:23:12.786550Z"
     }
   }
 }
