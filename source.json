@@ -1,7 +1,7 @@
 {
   "name": "Kevin's GitHub Sideload Source",
   "identifier": "com.kevin.legit-github-sideload",
-  "subtitle": "52 direct GitHub Release IPAs — emulators, tweaked apps and dev tools, auto-updated",
+  "subtitle": "53 direct GitHub Release IPAs — emulators, tweaked apps and dev tools, auto-updated",
   "description": "SideStore/AltStore source with 53 direct upstream GitHub Release IPAs. Emulators, open-source apps, modified clients and developer tools — every package links to its original GitHub release, with no repacks. Alpha, beta and nightly builds are labelled previews. All listings are checked by a scheduled updater. Add via SideStore: Settings > Sources > Add Source > https://kb01111.github.io/Sideload-Sources/source.json",
   "iconURL": "https://github.com/KB01111.png",
   "website": "https://kb01111.github.io/Sideload-Sources/",
@@ -866,17 +866,17 @@
       "iconURL": "https://github.com/mrdrvt99.png",
       "tintColor": "FF0000",
       "category": "entertainment",
-      "size": 157269119,
+      "size": 157818098,
       "version": "21.50.4",
-      "versionDate": "2026-12-16T10:13:13Z",
+      "versionDate": "2026-12-17T02:05:44Z",
       "versionDescription": "YouProEXTRA / YouTubePlus ytl-ipa7 on YouTube 21.50.4. Requires iOS 17.0 or later.",
       "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa7/YouTubePlus_21.50.4_6.0.2.ipa",
       "minOSVersion": "17.0",
       "versions": [
         {
           "version": "21.50.4",
-          "date": "2026-12-16T10:13:13Z",
-          "size": 157269119,
+          "date": "2026-12-17T02:05:44Z",
+          "size": 157818098,
           "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa7/YouTubePlus_21.50.4_6.0.2.ipa",
           "localizedDescription": "YouProEXTRA / YouTubePlus ytl-ipa7 on YouTube 21.50.4. Requires iOS 17.0 or later.",
           "minOSVersion": "17.0"
@@ -2058,13 +2058,21 @@
         "privacy": []
       },
       "screenshots": [],
-      "version": "0.4.0",
-      "versionDate": "2026-12-16T15:08:39Z",
-      "versionDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-latest (embedded app version 0.4.0). Requires iOS 17.0 or later. Automatically discovered; review upstream before installing.",
-      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-latest/mydouyin-ios-0.4.0-unsigned.ipa",
-      "size": 19012694,
+      "version": "0.4.1",
+      "versionDate": "2026-12-17T04:22:15Z",
+      "versionDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.1 (embedded app version 0.4.1). Requires iOS 17.0 or later.",
+      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.1/mydouyin-ios-0.4.1-unsigned.ipa",
+      "size": 19113654,
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "0.4.1",
+          "date": "2026-12-17T04:22:15Z",
+          "size": 19113654,
+          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.1/mydouyin-ios-0.4.1-unsigned.ipa",
+          "localizedDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.1 (embedded app version 0.4.1). Requires iOS 17.0 or later.",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.4.0",
           "date": "2026-12-16T15:08:39Z",
@@ -2077,6 +2085,26 @@
     }
   ],
   "news": [
+    {
+      "title": "Upstream update: YouProEXTRA 21.50.4",
+      "identifier": "auto-mrdrvt99-YouProEXTRA-893477923",
+      "caption": "Detected official release ytl-ipa7 from mrdrvt99/YouProEXTRA. The IPA reports app version 21.50.4 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
+      "date": "2026-12-17T02:05:44Z",
+      "tintColor": "FF0000",
+      "imageURL": "https://github.com/mrdrvt99.png",
+      "notify": true,
+      "url": "https://github.com/mrdrvt99/YouProEXTRA/releases/tag/ytl-ipa7"
+    },
+    {
+      "title": "Upstream update: MyDouyin 0.4.1",
+      "identifier": "auto-margbug01-MyDouyin-893958929",
+      "caption": "Detected official release mobile-v0.4.1 from margbug01/MyDouyin. The IPA reports app version 0.4.1 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-17T04:22:15Z",
+      "tintColor": "4455AA",
+      "imageURL": "https://github.com/margbug01.png",
+      "notify": true,
+      "url": "https://github.com/margbug01/MyDouyin/releases/tag/mobile-v0.4.1"
+    },
     {
       "title": "New automatically discovered app: MyDouyin",
       "identifier": "discovery-margbug01-mydouyin",
@@ -2356,26 +2384,6 @@
       "imageURL": "https://raw.githubusercontent.com/ahalotaibi/IPA-Watch/v1.3.1/ios/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "notify": true,
       "url": "https://github.com/ahalotaibi/IPA-Watch/releases/tag/v1.3.4"
-    },
-    {
-      "title": "Upstream update: TwitchMods 32.4",
-      "identifier": "auto-gunnerkidBT-TwitchAdBlock-873146812",
-      "caption": "Detected official release v32.4-0.1.33 from gunnerkidBT/TwitchAdBlock. The IPA reports app version 32.4 and requires iOS 16.4. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
-      "date": "2026-12-13T05:09:28Z",
-      "tintColor": "9146FF",
-      "imageURL": "https://github.com/gunnerkidBT.png",
-      "notify": true,
-      "url": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/tag/v32.4-0.1.33"
-    },
-    {
-      "title": "Upstream update: NeoFreeBird 7.4.2",
-      "identifier": "auto-NeoFreeBird-app-862528646",
-      "caption": "Detected official release v7.4.2 from NeoFreeBird/app. The IPA reports app version 7.4.2 and requires iOS 15.4. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-12-10T22:04:15Z",
-      "tintColor": "1DA1F2",
-      "imageURL": "https://github.com/BandarHL.png",
-      "notify": true,
-      "url": "https://github.com/NeoFreeBird/app/releases/tag/v7.4.2"
     }
   ],
   "headerURL": "https://kb01111.github.io/Sideload-Sources/assets/og-image.png"
