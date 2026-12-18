@@ -1,14 +1,14 @@
 {
   "projects": {
     "gunnerkidBT/TwitchAdBlock": {
-      "releaseId": 484990441,
-      "tag": "v32.4-0.1.35",
-      "assetId": 891015567,
-      "assetUpdatedAt": "2026-12-16T15:06:38Z",
-      "version": "32.4",
+      "releaseId": 488281992,
+      "tag": "v32.5-0.1.37",
+      "assetId": 902350490,
+      "assetUpdatedAt": "2026-12-18T18:03:15Z",
+      "version": "32.5",
       "minOSVersion": "16.4",
-      "size": 188716432,
-      "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.4-0.1.35/tv.twitch-32.4-TwitchAdBlock-0.1.35-no-plugins.ipa"
+      "size": 189341884,
+      "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.5-0.1.37/tv.twitch-32.5-TwitchAdBlock-0.1.37-no-plugins.ipa"
     },
     "marioparaschiv/unbound": {
       "releaseId": 459833691,
@@ -147,11 +147,11 @@
     "LiveContainer/LiveContainer": {
       "releaseId": 210969496,
       "tag": "nightly",
-      "assetId": 877520972,
-      "assetUpdatedAt": "2026-12-14T02:54:47Z",
-      "version": "3.8.15",
+      "assetId": 901885540,
+      "assetUpdatedAt": "2026-12-18T16:08:59Z",
+      "version": "3.8.16",
       "minOSVersion": "15.0",
-      "size": 3074007,
+      "size": 3073366,
       "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa"
     },
     "SideStore/SideStore": {
@@ -567,15 +567,14 @@
       "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.4/mydouyin-ios-0.4.4-unsigned.ipa"
     },
     "ccch1mneyyy/dsh-Go": {
-      "releaseId": 485965420,
-      "tag": "v2.1.0",
-      "assetId": 894648377,
-      "assetUpdatedAt": "2026-12-17T07:46:01Z",
-      "version": "2.1.0",
+      "releaseId": 488087944,
+      "tag": "v2.1.1",
+      "assetId": 901780494,
+      "assetUpdatedAt": "2026-12-18T15:43:26Z",
+      "version": "2.1.1",
       "minOSVersion": "15.0",
-      "size": 167368416,
-      "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.1.0/dsh-go-2.1.0-ios-unsigned.ipa",
-      "discoveredAt": "2026-12-18T03:24:54.867755Z"
+      "size": 170492291,
+      "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.1.1/dsh-go-2.1.1-ios-unsigned.ipa"
     }
   }
 }

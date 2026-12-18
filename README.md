@@ -91,7 +91,7 @@ The catalog currently contains **54 entries** across seven categories. Everythin
 | [**AltStore Classic**](https://kb01111.github.io/Sideload-Sources/apps/altstore-classic.html) | Official AltStore Classic — sideload apps from your iPhone | `2.3.1` | 17.4+ | [altstoreio/AltStore](https://github.com/altstoreio/AltStore/releases) |
 | [**AppDB**](https://kb01111.github.io/Sideload-Sources/apps/appdb.html) | Full client for appdb.to — sideloaded apps database | `1.1.6` | 12.0+ | [n3d1117/appdb](https://github.com/n3d1117/appdb/releases) |
 | [**Cowabunga**](https://kb01111.github.io/Sideload-Sources/apps/cowabunga.html) | iOS 14-16.1.2 MacDirtyCow toolbox — themes, tweaks, no jailbreak | `10.3.2` | 14.0+ | [leminlimez/Cowabunga](https://github.com/leminlimez/Cowabunga/releases) |
-| [**DSH Go**](https://kb01111.github.io/Sideload-Sources/apps/dsh-go.html) | Community-maintained iOS app | `2.1.0` | 15.0+ | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go/releases) |
+| [**DSH Go**](https://kb01111.github.io/Sideload-Sources/apps/dsh-go.html) | Community-maintained iOS app | `2.1.1` | 15.0+ | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go/releases) |
 | [**Feather**](https://kb01111.github.io/Sideload-Sources/apps/feather.html) | On-device IPA signer &amp; installer | `2.10.0` | 16.0+ | [claration/feather](https://github.com/claration/feather/releases) |
 | [**Flectar Mail**](https://kb01111.github.io/Sideload-Sources/apps/flectar-mail.html) | Built from the ground up for speed | `0.1.0` | 17.0+ | [flectar/mail](https://github.com/flectar/mail/releases) |
 | [**GestaltX**](https://kb01111.github.io/Sideload-Sources/apps/gestaltx.html) | An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device | `1.1.1` | 26.0+ | [huami1314/GestaltX](https://github.com/huami1314/GestaltX/releases) |
@@ -101,7 +101,7 @@ The catalog currently contains **54 entries** across seven categories. Everythin
 | [**iSH**](https://kb01111.github.io/Sideload-Sources/apps/ish.html) | Linux shell on iOS - Alpine via usermode x86 emulation | `1.3.3` | 11.0+ | [ish-app/ish](https://github.com/ish-app/ish/releases) |
 | [**iTorrent**](https://kb01111.github.io/Sideload-Sources/apps/itorrent.html) | Torrent client for iOS 16+ | `2.3.0` | 16.0+ | [XITRIX/iTorrent](https://github.com/XITRIX/iTorrent/releases) |
 | [**LBox**](https://kb01111.github.io/Sideload-Sources/apps/lbox.html) | SwiftUI repo manager for LiveContainer (NEW 2025) | `1.2` | 17.6+ | [Lolendor/LBox](https://github.com/Lolendor/LBox/releases) |
-| [**LiveContainer**](https://kb01111.github.io/Sideload-Sources/apps/livecontainer.html) | Run iOS apps without installing them | `3.8.15` | 15.0+ | [LiveContainer/LiveContainer](https://github.com/LiveContainer/LiveContainer/releases) |
+| [**LiveContainer**](https://kb01111.github.io/Sideload-Sources/apps/livecontainer.html) | Run iOS apps without installing them | `3.8.16` | 15.0+ | [LiveContainer/LiveContainer](https://github.com/LiveContainer/LiveContainer/releases) |
 | [**Misaka**](https://kb01111.github.io/Sideload-Sources/apps/misaka.html) | iOS &amp; tvOS customisation for KFD &amp; MDC — successor to Cowabunga | `8.2.4 Beta` | 15.0+ | [straight-tamago/misaka](https://github.com/straight-tamago/misaka/releases) |
 | [**ModMyIPA**](https://kb01111.github.io/Sideload-Sources/apps/modmyipa.html) | Duplicate any IPA — install multiple copies side-by-side | `1.0` | 14.0+ | [powenn/ModMyIPA](https://github.com/powenn/ModMyIPA/releases) |
 | [**Reynard Browser**](https://kb01111.github.io/Sideload-Sources/apps/reynard-browser.html) | Gecko-based browser for iOS 13+ | `0.25.1` | 13.0+ | [minh-ton/reynard-browser](https://github.com/minh-ton/reynard-browser/releases) |
@@ -121,7 +121,7 @@ The catalog currently contains **54 entries** across seven categories. Everythin
 | [**Mirarr**](https://kb01111.github.io/Sideload-Sources/apps/mirarr.html) | FOSS movie &amp; TV app — watch movies and TV shows | `3.3.6` | 13.0+ | [mirarr-app/mirarr](https://github.com/mirarr-app/mirarr/releases) |
 | [**MusicDL**](https://kb01111.github.io/Sideload-Sources/apps/musicdl.html) | Multi-source music search and download app | `1.1.10` | 13.0+ | [guohuiyuan/go-music-dl](https://github.com/guohuiyuan/go-music-dl/releases) |
 | [**MyDouyin**](https://kb01111.github.io/Sideload-Sources/apps/mydouyin.html) | Community-maintained iOS app | `0.4.4` | 17.0+ | [margbug01/MyDouyin](https://github.com/margbug01/MyDouyin/releases) |
-| [**TwitchMods**](https://kb01111.github.io/Sideload-Sources/apps/twitchmods.html) | Unofficial Twitch client modification | `32.4` | 16.4+ | [gunnerkidBT/TwitchAdBlock](https://github.com/gunnerkidBT/TwitchAdBlock/releases) |
+| [**TwitchMods**](https://kb01111.github.io/Sideload-Sources/apps/twitchmods.html) | Unofficial Twitch client modification | `32.5` | 16.4+ | [gunnerkidBT/TwitchAdBlock](https://github.com/gunnerkidBT/TwitchAdBlock/releases) |
 | [**Yattee**](https://kb01111.github.io/Sideload-Sources/apps/yattee.html) | Privacy YouTube frontend for iOS/tvOS/macOS (AGPL) | `2.0.0-beta.278` | 18.0+ | [yattee/yattee](https://github.com/yattee/yattee/releases) |
 | [**YouProEXTRA / YTKACE**](https://kb01111.github.io/Sideload-Sources/apps/youproextra-ytkace.html) | Modified YouTube builds; choose a compatible version | `21.50.4` | 17.0+ | [mrdrvt99/YouProEXTRA](https://github.com/mrdrvt99/YouProEXTRA/releases) |
 | **Music** | | | | |
@@ -215,4 +215,4 @@ If this source saved you a search, a broken download or a sketchy mirror, a star
 
 The catalog tooling, documentation and generated metadata in this repository are released under the [MIT License](LICENSE). App packages remain the property of their upstream authors and are governed by their own licenses. This project is not affiliated with Apple, SideStore, AltStore, or any app vendor.
 
-<!-- seo-state:709bf898169d09cb -->
+<!-- seo-state:54c58b119d88db52 -->

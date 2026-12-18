@@ -5,12 +5,36 @@
   <id>https://kb01111.github.io/Sideload-Sources/feed.xml</id>
   <link href="https://kb01111.github.io/Sideload-Sources/feed.xml" rel="self"/>
   <link href="https://kb01111.github.io/Sideload-Sources/" rel="alternate" type="text/html"/>
-  <updated>2026-12-18T12:24:58Z</updated>
+  <updated>2026-12-18T18:03:18Z</updated>
   <author><name>KB01111</name><uri>https://github.com/KB01111</uri></author>
   <icon>https://kb01111.github.io/Sideload-Sources/assets/og-image.png</icon>
   <logo>https://kb01111.github.io/Sideload-Sources/assets/og-image.png</logo>
   <rights>Catalog metadata under the MIT License; apps remain under their upstream licenses.</rights>
   <generator uri="https://github.com/KB01111/Sideload-Sources">catalog_docs.py</generator>
+  <entry>
+    <title>Upstream update: LiveContainer 3.8.16</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-LiveContainer-LiveContainer-901885540</id>
+    <link href="https://github.com/LiveContainer/LiveContainer/releases/tag/nightly"/>
+    <updated>2026-12-18T16:08:59Z</updated>
+    <summary>Detected official release nightly from LiveContainer/LiveContainer. The IPA reports app version 3.8.16 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
+    <category term="catalog-update"/>
+  </entry>
+  <entry>
+    <title>Upstream update: TwitchMods 32.5</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-gunnerkidBT-TwitchAdBlock-902350490</id>
+    <link href="https://github.com/gunnerkidBT/TwitchAdBlock/releases/tag/v32.5-0.1.37"/>
+    <updated>2026-12-18T18:03:18Z</updated>
+    <summary>Detected official release v32.5-0.1.37 from gunnerkidBT/TwitchAdBlock. The IPA reports app version 32.5 and requires iOS 16.4. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
+    <category term="catalog-update"/>
+  </entry>
+  <entry>
+    <title>Upstream update: DSH Go 2.1.1</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-ccch1mneyyy-dsh-Go-901780494</id>
+    <link href="https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v2.1.1"/>
+    <updated>2026-12-18T16:02:48Z</updated>
+    <summary>Detected official release v2.1.1 from ccch1mneyyy/dsh-Go. The IPA reports app version 2.1.1 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
+    <category term="catalog-update"/>
+  </entry>
   <entry>
     <title>Upstream update: Provenance Alpha 3.4.0</title>
     <id>https://kb01111.github.io/Sideload-Sources/news/auto-Provenance-Emu-Provenance-899789093</id>
@@ -225,30 +249,6 @@
     <link href="https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"/>
     <updated>2026-12-14T07:03:29Z</updated>
     <summary>Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.</summary>
-    <category term="catalog-update"/>
-  </entry>
-  <entry>
-    <title>Upstream update: LiveContainer 3.8.15</title>
-    <id>https://kb01111.github.io/Sideload-Sources/news/auto-LiveContainer-LiveContainer-877520972</id>
-    <link href="https://github.com/LiveContainer/LiveContainer/releases/tag/nightly"/>
-    <updated>2026-12-14T02:54:47Z</updated>
-    <summary>Detected official release nightly from LiveContainer/LiveContainer. The IPA reports app version 3.8.15 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.</summary>
-    <category term="catalog-update"/>
-  </entry>
-  <entry>
-    <title>Upstream update: MusicDL 1.0.0</title>
-    <id>https://kb01111.github.io/Sideload-Sources/news/auto-guohuiyuan-go-music-dl-877418913</id>
-    <link href="https://github.com/guohuiyuan/go-music-dl/releases/tag/v1.1.10"/>
-    <updated>2026-12-14T02:23:11Z</updated>
-    <summary>Detected official release v1.1.10 from guohuiyuan/go-music-dl. The IPA reports app version 1.0.0 and requires iOS 13.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.</summary>
-    <category term="catalog-update"/>
-  </entry>
-  <entry>
-    <title>Upstream update: Breeze 3.1.4</title>
-    <id>https://kb01111.github.io/Sideload-Sources/news/auto-breeze-project-org-Breeze-877581550</id>
-    <link href="https://github.com/breeze-project-org/Breeze/releases/tag/v3.1.4"/>
-    <updated>2026-12-14T03:13:46Z</updated>
-    <summary>Detected official release v3.1.4 from breeze-project-org/Breeze. The IPA reports app version 3.1.4 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
     <category term="catalog-update"/>
   </entry>
 </feed>

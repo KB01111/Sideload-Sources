@@ -352,13 +352,21 @@
       "iconURL": "https://github.com/LiveContainer.png",
       "tintColor": "AF52DE",
       "category": "utilities",
-      "size": 3074007,
-      "version": "3.8.15",
-      "versionDate": "2026-12-14T02:54:47Z",
-      "versionDescription": "LiveContainer upstream release nightly; embedded app version 3.8.15. Requires iOS 15.0 or later.",
+      "size": 3073366,
+      "version": "3.8.16",
+      "versionDate": "2026-12-18T16:08:59Z",
+      "versionDescription": "LiveContainer upstream release nightly; embedded app version 3.8.16. Requires iOS 15.0 or later.",
       "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
       "minOSVersion": "15.0",
       "versions": [
+        {
+          "version": "3.8.16",
+          "date": "2026-12-18T16:08:59Z",
+          "size": 3073366,
+          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
+          "localizedDescription": "LiveContainer upstream release nightly; embedded app version 3.8.16. Requires iOS 15.0 or later.",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "3.8.15",
           "date": "2026-12-14T02:54:47Z",
@@ -1231,13 +1239,21 @@
         "privacy": []
       },
       "screenshots": [],
-      "version": "32.4",
-      "versionDate": "2026-12-16T15:06:39Z",
-      "versionDescription": "TwitchAdBlock fork v32.4-0.1.35; bundled Twitch 32.4. No-plugins IPA. Requires iOS 16.4 or later.",
-      "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.4-0.1.35/tv.twitch-32.4-TwitchAdBlock-0.1.35-no-plugins.ipa",
-      "size": 188716432,
+      "version": "32.5",
+      "versionDate": "2026-12-18T18:03:18Z",
+      "versionDescription": "TwitchAdBlock fork v32.5-0.1.37; bundled Twitch 32.5. No-plugins IPA. Requires iOS 16.4 or later.",
+      "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.5-0.1.37/tv.twitch-32.5-TwitchAdBlock-0.1.37-no-plugins.ipa",
+      "size": 189341884,
       "minOSVersion": "16.4",
       "versions": [
+        {
+          "version": "32.5",
+          "date": "2026-12-18T18:03:18Z",
+          "size": 189341884,
+          "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.5-0.1.37/tv.twitch-32.5-TwitchAdBlock-0.1.37-no-plugins.ipa",
+          "localizedDescription": "TwitchAdBlock fork v32.5-0.1.37; bundled Twitch 32.5. No-plugins IPA. Requires iOS 16.4 or later.",
+          "minOSVersion": "16.4"
+        },
         {
           "version": "32.4",
           "date": "2026-12-16T15:06:39Z",
@@ -1252,14 +1268,6 @@
           "size": 187050211,
           "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.3-0.1.31/tv.twitch-32.3-TwitchAdBlock-0.1.31-no-plugins.ipa",
           "localizedDescription": "TwitchAdBlock fork v32.3-0.1.31; bundled Twitch 32.3. No-plugins IPA. Requires iOS 16.4 or later.",
-          "minOSVersion": "16.4"
-        },
-        {
-          "version": "31.9",
-          "date": "2026-11-13T01:07:57Z",
-          "size": 184560365,
-          "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v31.9-0.1.19/tv.twitch-31.9-TwitchAdBlock-0.1.19-noplugins.ipa",
-          "localizedDescription": "TwitchAdBlock fork v31.9-0.1.19; bundled Twitch 31.9. No-plugins IPA. Filtering uses a proxy; review the upstream project and privacy implications before installing. Requires iOS 16.4 or later.",
           "minOSVersion": "16.4"
         }
       ]
@@ -2121,13 +2129,21 @@
         "privacy": []
       },
       "screenshots": [],
-      "version": "2.1.0",
-      "versionDate": "2026-12-17T08:08:35Z",
-      "versionDescription": "Automatically tracked IPA from ccch1mneyyy/dsh-Go, upstream release v2.1.0 (embedded app version 2.1.0). Requires iOS 15.0 or later. Automatically discovered; review upstream before installing.",
-      "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.1.0/dsh-go-2.1.0-ios-unsigned.ipa",
-      "size": 167368416,
+      "version": "2.1.1",
+      "versionDate": "2026-12-18T16:02:48Z",
+      "versionDescription": "Automatically tracked IPA from ccch1mneyyy/dsh-Go, upstream release v2.1.1 (embedded app version 2.1.1). Requires iOS 15.0 or later.",
+      "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.1.1/dsh-go-2.1.1-ios-unsigned.ipa",
+      "size": 170492291,
       "minOSVersion": "15.0",
       "versions": [
+        {
+          "version": "2.1.1",
+          "date": "2026-12-18T16:02:48Z",
+          "size": 170492291,
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.1.1/dsh-go-2.1.1-ios-unsigned.ipa",
+          "localizedDescription": "Automatically tracked IPA from ccch1mneyyy/dsh-Go, upstream release v2.1.1 (embedded app version 2.1.1). Requires iOS 15.0 or later.",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "2.1.0",
           "date": "2026-12-17T08:08:35Z",
@@ -2140,6 +2156,36 @@
     }
   ],
   "news": [
+    {
+      "title": "Upstream update: LiveContainer 3.8.16",
+      "identifier": "auto-LiveContainer-LiveContainer-901885540",
+      "caption": "Detected official release nightly from LiveContainer/LiveContainer. The IPA reports app version 3.8.16 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-18T16:08:59Z",
+      "tintColor": "AF52DE",
+      "imageURL": "https://github.com/LiveContainer.png",
+      "notify": true,
+      "url": "https://github.com/LiveContainer/LiveContainer/releases/tag/nightly"
+    },
+    {
+      "title": "Upstream update: TwitchMods 32.5",
+      "identifier": "auto-gunnerkidBT-TwitchAdBlock-902350490",
+      "caption": "Detected official release v32.5-0.1.37 from gunnerkidBT/TwitchAdBlock. The IPA reports app version 32.5 and requires iOS 16.4. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-18T18:03:18Z",
+      "tintColor": "9146FF",
+      "imageURL": "https://github.com/gunnerkidBT.png",
+      "notify": true,
+      "url": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/tag/v32.5-0.1.37"
+    },
+    {
+      "title": "Upstream update: DSH Go 2.1.1",
+      "identifier": "auto-ccch1mneyyy-dsh-Go-901780494",
+      "caption": "Detected official release v2.1.1 from ccch1mneyyy/dsh-Go. The IPA reports app version 2.1.1 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-18T16:02:48Z",
+      "tintColor": "4455AA",
+      "imageURL": "https://github.com/ccch1mneyyy.png",
+      "notify": true,
+      "url": "https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v2.1.1"
+    },
     {
       "title": "Upstream update: Provenance Alpha 3.4.0",
       "identifier": "auto-Provenance-Emu-Provenance-899789093",
@@ -2409,36 +2455,6 @@
       "imageURL": "https://github.com/Provenance-Emu.png",
       "notify": true,
       "url": "https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"
-    },
-    {
-      "title": "Upstream update: LiveContainer 3.8.15",
-      "identifier": "auto-LiveContainer-LiveContainer-877520972",
-      "caption": "Detected official release nightly from LiveContainer/LiveContainer. The IPA reports app version 3.8.15 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
-      "date": "2026-12-14T02:54:47Z",
-      "tintColor": "AF52DE",
-      "imageURL": "https://github.com/LiveContainer.png",
-      "notify": true,
-      "url": "https://github.com/LiveContainer/LiveContainer/releases/tag/nightly"
-    },
-    {
-      "title": "Upstream update: MusicDL 1.0.0",
-      "identifier": "auto-guohuiyuan-go-music-dl-877418913",
-      "caption": "Detected official release v1.1.10 from guohuiyuan/go-music-dl. The IPA reports app version 1.0.0 and requires iOS 13.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
-      "date": "2026-12-14T02:23:11Z",
-      "tintColor": "4455AA",
-      "imageURL": "https://raw.githubusercontent.com/guohuiyuan/go-music-dl/main/internal/web/templates/static/images/icon.png",
-      "notify": true,
-      "url": "https://github.com/guohuiyuan/go-music-dl/releases/tag/v1.1.10"
-    },
-    {
-      "title": "Upstream update: Breeze 3.1.4",
-      "identifier": "auto-breeze-project-org-Breeze-877581550",
-      "caption": "Detected official release v3.1.4 from breeze-project-org/Breeze. The IPA reports app version 3.1.4 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-12-14T03:13:46Z",
-      "tintColor": "FF9F0A",
-      "imageURL": "https://github.com/breeze-project-org.png",
-      "notify": true,
-      "url": "https://github.com/breeze-project-org/Breeze/releases/tag/v3.1.4"
     }
   ],
   "headerURL": "https://kb01111.github.io/Sideload-Sources/assets/og-image.png"
