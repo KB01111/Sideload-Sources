@@ -625,19 +625,19 @@
       "iconURL": "https://github.com/BandarHL.png",
       "tintColor": "1DA1F2",
       "category": "social",
-      "size": 268423146,
-      "version": "7.4.2",
-      "versionDate": "2026-12-10T22:04:15Z",
-      "versionDescription": "NeoFreeBird v7.4.2 modified X/Twitter build; embedded app version 12.51. Requires iOS 15.4 or later.",
-      "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.4.2/NeoFreeBird-sideloaded-X_7.4.2_12.51.ipa",
+      "size": 280242192,
+      "version": "6.12.0",
+      "versionDate": "2026-12-17T18:54:31Z",
+      "versionDescription": "NeoFreeBird v6.12.0 modified X/Twitter build; embedded app version 12.53. Requires iOS 15.4 or later.",
+      "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v6.12.0/NeoFreeBird-sideloaded-X_6.12.0_12.53.ipa",
       "minOSVersion": "15.4",
       "versions": [
         {
-          "version": "7.4.2",
-          "date": "2026-12-10T22:04:15Z",
-          "size": 268423146,
-          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.4.2/NeoFreeBird-sideloaded-X_7.4.2_12.51.ipa",
-          "localizedDescription": "NeoFreeBird v7.4.2 modified X/Twitter build; embedded app version 12.51. Requires iOS 15.4 or later.",
+          "version": "6.12.0",
+          "date": "2026-12-17T18:54:31Z",
+          "size": 280242192,
+          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v6.12.0/NeoFreeBird-sideloaded-X_6.12.0_12.53.ipa",
+          "localizedDescription": "NeoFreeBird v6.12.0 modified X/Twitter build; embedded app version 12.53. Requires iOS 15.4 or later.",
           "minOSVersion": "15.4"
         },
         {
@@ -2094,6 +2094,16 @@
   ],
   "news": [
     {
+      "title": "Upstream update: NeoFreeBird 6.12.0",
+      "identifier": "auto-NeoFreeBird-app-897300198",
+      "caption": "Detected official release v6.12.0 from NeoFreeBird/app. The IPA reports app version 6.12.0 and requires iOS 15.4. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-17T18:54:31Z",
+      "tintColor": "1DA1F2",
+      "imageURL": "https://github.com/BandarHL.png",
+      "notify": true,
+      "url": "https://github.com/NeoFreeBird/app/releases/tag/v6.12.0"
+    },
+    {
       "title": "Upstream update: MyDouyin 0.4.2",
       "identifier": "auto-margbug01-MyDouyin-896056824",
       "caption": "Detected official release mobile-v0.4.2 from margbug01/MyDouyin. The IPA reports app version 0.4.2 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
@@ -2382,16 +2392,6 @@
       "imageURL": "https://github.com/minh-ton.png",
       "notify": true,
       "url": "https://github.com/minh-ton/reynard-browser/releases/tag/0.25.0"
-    },
-    {
-      "title": "Upstream update: S2Arm 0.8.1",
-      "identifier": "auto-jhaizhou-ops-S2Arm-874371793",
-      "caption": "Detected official release v0.8.1 from jhaizhou-ops/S2Arm. The IPA reports app version 0.8.1 and requires iOS 18.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-12-13T12:15:39Z",
-      "tintColor": "4455AA",
-      "imageURL": "https://github.com/jhaizhou-ops.png",
-      "notify": true,
-      "url": "https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.8.1"
     }
   ],
   "headerURL": "https://kb01111.github.io/Sideload-Sources/assets/og-image.png"

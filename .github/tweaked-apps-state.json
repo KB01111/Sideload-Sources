@@ -205,14 +205,14 @@
       "downloadURL": "https://github.com/BandarHL/BHTwitter/releases/download/4.4/BHTwitter-sideloaded.ipa"
     },
     "NeoFreeBird/app": {
-      "releaseId": 477380941,
-      "tag": "v7.4.2",
-      "assetId": 862528646,
-      "assetUpdatedAt": "2026-12-10T22:02:48Z",
-      "version": "7.4.2",
+      "releaseId": 486862928,
+      "tag": "v6.12.0",
+      "assetId": 897300198,
+      "assetUpdatedAt": "2026-12-17T18:52:48Z",
+      "version": "6.12.0",
       "minOSVersion": "15.4",
-      "size": 268423146,
-      "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.4.2/NeoFreeBird-sideloaded-X_7.4.2_12.51.ipa"
+      "size": 280242192,
+      "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v6.12.0/NeoFreeBird-sideloaded-X_6.12.0_12.53.ipa"
     },
     "PojavLauncherTeam/PojavLauncher_iOS": {
       "releaseId": 102105575,
