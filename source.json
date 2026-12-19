@@ -2074,13 +2074,21 @@
         "privacy": []
       },
       "screenshots": [],
-      "version": "0.4.5",
-      "versionDate": "2026-12-19T08:40:20Z",
-      "versionDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.5 (embedded app version 0.4.5). Requires iOS 17.0 or later.",
-      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.5/mydouyin-ios-0.4.5-unsigned.ipa",
-      "size": 19432956,
+      "version": "0.4.6",
+      "versionDate": "2026-12-19T17:53:46Z",
+      "versionDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.6 (embedded app version 0.4.6). Requires iOS 17.0 or later.",
+      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.6/mydouyin-ios-0.4.6-unsigned.ipa",
+      "size": 19490253,
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "0.4.6",
+          "date": "2026-12-19T17:53:46Z",
+          "size": 19490253,
+          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.6/mydouyin-ios-0.4.6-unsigned.ipa",
+          "localizedDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.6 (embedded app version 0.4.6). Requires iOS 17.0 or later.",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.4.5",
           "date": "2026-12-19T08:40:20Z",
@@ -2180,6 +2188,16 @@
     }
   ],
   "news": [
+    {
+      "title": "Upstream update: MyDouyin 0.4.6",
+      "identifier": "auto-margbug01-MyDouyin-907052589",
+      "caption": "Detected official release mobile-v0.4.6 from margbug01/MyDouyin. The IPA reports app version 0.4.6 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-19T17:53:46Z",
+      "tintColor": "4455AA",
+      "imageURL": "https://github.com/margbug01.png",
+      "notify": true,
+      "url": "https://github.com/margbug01/MyDouyin/releases/tag/mobile-v0.4.6"
+    },
     {
       "title": "Upstream update: Provenance Alpha 3.4.0",
       "identifier": "auto-Provenance-Emu-Provenance-905848866",
@@ -2469,16 +2487,6 @@
       "imageURL": "https://github.com/minh-ton.png",
       "notify": true,
       "url": "https://github.com/minh-ton/reynard-browser/releases/tag/0.25.1"
-    },
-    {
-      "title": "Upstream update: Provenance Alpha 3.4.0",
-      "identifier": "auto-Provenance-Emu-Provenance-884022323",
-      "caption": "Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
-      "date": "2026-12-15T08:06:04Z",
-      "tintColor": "6E5CE6",
-      "imageURL": "https://github.com/Provenance-Emu.png",
-      "notify": true,
-      "url": "https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"
     }
   ],
   "headerURL": "https://kb01111.github.io/Sideload-Sources/assets/og-image.png"
