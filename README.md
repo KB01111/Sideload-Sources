@@ -91,7 +91,7 @@ The catalog currently contains **54 entries** across seven categories. Everythin
 | [**AltStore Classic**](https://kb01111.github.io/Sideload-Sources/apps/altstore-classic.html) | Official AltStore Classic — sideload apps from your iPhone | `2.3.1` | 17.4+ | [altstoreio/AltStore](https://github.com/altstoreio/AltStore/releases) |
 | [**AppDB**](https://kb01111.github.io/Sideload-Sources/apps/appdb.html) | Full client for appdb.to — sideloaded apps database | `1.1.6` | 12.0+ | [n3d1117/appdb](https://github.com/n3d1117/appdb/releases) |
 | [**Cowabunga**](https://kb01111.github.io/Sideload-Sources/apps/cowabunga.html) | iOS 14-16.1.2 MacDirtyCow toolbox — themes, tweaks, no jailbreak | `10.3.2` | 14.0+ | [leminlimez/Cowabunga](https://github.com/leminlimez/Cowabunga/releases) |
-| [**DSH Go**](https://kb01111.github.io/Sideload-Sources/apps/dsh-go.html) | Community-maintained iOS app | `2.1.1` | 15.0+ | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go/releases) |
+| [**DSH Go**](https://kb01111.github.io/Sideload-Sources/apps/dsh-go.html) | Community-maintained iOS app | `2.1.2` | 15.0+ | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go/releases) |
 | [**Feather**](https://kb01111.github.io/Sideload-Sources/apps/feather.html) | On-device IPA signer &amp; installer | `2.10.0` | 16.0+ | [claration/feather](https://github.com/claration/feather/releases) |
 | [**Flectar Mail**](https://kb01111.github.io/Sideload-Sources/apps/flectar-mail.html) | Built from the ground up for speed | `0.1.0` | 17.0+ | [flectar/mail](https://github.com/flectar/mail/releases) |
 | [**GestaltX**](https://kb01111.github.io/Sideload-Sources/apps/gestaltx.html) | An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device | `1.1.1` | 26.0+ | [huami1314/GestaltX](https://github.com/huami1314/GestaltX/releases) |
@@ -215,4 +215,4 @@ If this source saved you a search, a broken download or a sketchy mirror, a star
 
 The catalog tooling, documentation and generated metadata in this repository are released under the [MIT License](LICENSE). App packages remain the property of their upstream authors and are governed by their own licenses. This project is not affiliated with Apple, SideStore, AltStore, or any app vendor.
 
-<!-- seo-state:54c58b119d88db52 -->
+<!-- seo-state:707fb71d06545457 -->

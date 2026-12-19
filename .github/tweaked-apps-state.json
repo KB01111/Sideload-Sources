@@ -415,13 +415,13 @@
       "downloadURL": "https://github.com/BandarHL/BHInstagram/releases/download/1.2/bhinsta_sideloaded.ipa"
     },
     "Provenance-Emu/Provenance#alpha": {
-      "releaseId": 487500976,
+      "releaseId": 488743305,
       "tag": "alpha",
-      "assetId": 899789093,
-      "assetUpdatedAt": "2026-12-18T06:53:01Z",
+      "assetId": 904242074,
+      "assetUpdatedAt": "2026-12-19T03:33:19Z",
       "version": "3.4.0",
       "minOSVersion": "17.0",
-      "size": 798120722,
+      "size": 798918314,
       "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa"
     },
     "utmapp/UTM#hv": {
@@ -567,14 +567,14 @@
       "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.4/mydouyin-ios-0.4.4-unsigned.ipa"
     },
     "ccch1mneyyy/dsh-Go": {
-      "releaseId": 488087944,
-      "tag": "v2.1.1",
-      "assetId": 901780494,
-      "assetUpdatedAt": "2026-12-18T15:43:26Z",
-      "version": "2.1.1",
+      "releaseId": 488650660,
+      "tag": "v2.1.2",
+      "assetId": 903801456,
+      "assetUpdatedAt": "2026-12-19T01:00:45Z",
+      "version": "2.1.2",
       "minOSVersion": "15.0",
-      "size": 170492291,
-      "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.1.1/dsh-go-2.1.1-ios-unsigned.ipa"
+      "size": 170557456,
+      "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.1.2/dsh-go-2.1.2-ios-unsigned.ipa"
     }
   }
 }
