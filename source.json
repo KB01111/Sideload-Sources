@@ -87,17 +87,17 @@
       "iconURL": "https://github.com/Provenance-Emu.png",
       "tintColor": "6E5CE6",
       "category": "games",
-      "size": 798918314,
+      "size": 798220388,
       "version": "3.4.0",
-      "versionDate": "2026-12-19T03:33:36Z",
+      "versionDate": "2026-12-19T12:16:42Z",
       "versionDescription": "Provenance Alpha upstream release alpha; embedded app version 3.4.0. Requires iOS 17.0 or later.",
       "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
       "minOSVersion": "17.0",
       "versions": [
         {
           "version": "3.4.0",
-          "date": "2026-12-19T03:33:36Z",
-          "size": 798918314,
+          "date": "2026-12-19T12:16:42Z",
+          "size": 798220388,
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
           "localizedDescription": "Provenance Alpha upstream release alpha; embedded app version 3.4.0. Requires iOS 17.0 or later.",
           "minOSVersion": "17.0"
@@ -1357,13 +1357,21 @@
         "privacy": []
       },
       "screenshots": [],
-      "version": "1.1.10",
-      "versionDate": "2026-12-15T14:18:09Z",
-      "versionDescription": "Automatically tracked IPA from guohuiyuan/go-music-dl, upstream release v1.1.10 (embedded app version 1.1.10). Requires iOS 13.0 or later.",
-      "downloadURL": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl-ios-unsigned.ipa",
-      "size": 15638047,
+      "version": "1.1.11",
+      "versionDate": "2026-12-19T10:30:03Z",
+      "versionDescription": "Automatically tracked IPA from guohuiyuan/go-music-dl, upstream release v1.1.11 (embedded app version 1.1.11). Requires iOS 13.0 or later.",
+      "downloadURL": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.11/music-dl-ios-unsigned.ipa",
+      "size": 15677617,
       "minOSVersion": "13.0",
       "versions": [
+        {
+          "version": "1.1.11",
+          "date": "2026-12-19T10:30:03Z",
+          "size": 15677617,
+          "downloadURL": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.11/music-dl-ios-unsigned.ipa",
+          "localizedDescription": "Automatically tracked IPA from guohuiyuan/go-music-dl, upstream release v1.1.11 (embedded app version 1.1.11). Requires iOS 13.0 or later.",
+          "minOSVersion": "13.0"
+        },
         {
           "version": "1.1.10",
           "date": "2026-12-15T14:18:09Z",
@@ -2066,13 +2074,21 @@
         "privacy": []
       },
       "screenshots": [],
-      "version": "0.4.4",
-      "versionDate": "2026-12-18T12:24:58Z",
-      "versionDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.4 (embedded app version 0.4.4). Requires iOS 17.0 or later.",
-      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.4/mydouyin-ios-0.4.4-unsigned.ipa",
-      "size": 19406503,
+      "version": "0.4.5",
+      "versionDate": "2026-12-19T08:40:20Z",
+      "versionDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.5 (embedded app version 0.4.5). Requires iOS 17.0 or later.",
+      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.5/mydouyin-ios-0.4.5-unsigned.ipa",
+      "size": 19432956,
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "0.4.5",
+          "date": "2026-12-19T08:40:20Z",
+          "size": 19432956,
+          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.5/mydouyin-ios-0.4.5-unsigned.ipa",
+          "localizedDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.5 (embedded app version 0.4.5). Requires iOS 17.0 or later.",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.4.4",
           "date": "2026-12-18T12:24:58Z",
@@ -2164,6 +2180,36 @@
     }
   ],
   "news": [
+    {
+      "title": "Upstream update: Provenance Alpha 3.4.0",
+      "identifier": "auto-Provenance-Emu-Provenance-905848866",
+      "caption": "Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
+      "date": "2026-12-19T12:16:42Z",
+      "tintColor": "6E5CE6",
+      "imageURL": "https://github.com/Provenance-Emu.png",
+      "notify": true,
+      "url": "https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"
+    },
+    {
+      "title": "Upstream update: MusicDL 1.1.11",
+      "identifier": "auto-guohuiyuan-go-music-dl-905498310",
+      "caption": "Detected official release v1.1.11 from guohuiyuan/go-music-dl. The IPA reports app version 1.1.11 and requires iOS 13.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-19T10:30:03Z",
+      "tintColor": "4455AA",
+      "imageURL": "https://raw.githubusercontent.com/guohuiyuan/go-music-dl/main/internal/web/templates/static/images/icon.png",
+      "notify": true,
+      "url": "https://github.com/guohuiyuan/go-music-dl/releases/tag/v1.1.11"
+    },
+    {
+      "title": "Upstream update: MyDouyin 0.4.5",
+      "identifier": "auto-margbug01-MyDouyin-905131163",
+      "caption": "Detected official release mobile-v0.4.5 from margbug01/MyDouyin. The IPA reports app version 0.4.5 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-19T08:40:20Z",
+      "tintColor": "4455AA",
+      "imageURL": "https://github.com/margbug01.png",
+      "notify": true,
+      "url": "https://github.com/margbug01/MyDouyin/releases/tag/mobile-v0.4.5"
+    },
     {
       "title": "Upstream update: Provenance Alpha 3.4.0",
       "identifier": "auto-Provenance-Emu-Provenance-904242074",
@@ -2433,36 +2479,6 @@
       "imageURL": "https://github.com/Provenance-Emu.png",
       "notify": true,
       "url": "https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"
-    },
-    {
-      "title": "Upstream update: MusicDL 1.1.10",
-      "identifier": "auto-guohuiyuan-go-music-dl-883376608",
-      "caption": "Detected official release v1.1.10 from guohuiyuan/go-music-dl. The IPA reports app version 1.1.10 and requires iOS 13.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-12-15T05:00:54Z",
-      "tintColor": "4455AA",
-      "imageURL": "https://raw.githubusercontent.com/guohuiyuan/go-music-dl/main/internal/web/templates/static/images/icon.png",
-      "notify": true,
-      "url": "https://github.com/guohuiyuan/go-music-dl/releases/tag/v1.1.10"
-    },
-    {
-      "title": "Upstream update: TwinDesk 3.3.5",
-      "identifier": "auto-InukaAsith-TwinDesk-883048481",
-      "caption": "Detected official release v3.3.5 from InukaAsith/TwinDesk. The IPA reports app version 3.3.5 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-12-15T04:14:39Z",
-      "tintColor": "4455AA",
-      "imageURL": "https://github.com/InukaAsith.png",
-      "notify": true,
-      "url": "https://github.com/InukaAsith/TwinDesk/releases/tag/v3.3.5"
-    },
-    {
-      "title": "Upstream update: IPA Watch 1.3.5",
-      "identifier": "auto-ahalotaibi-IPA-Watch-883570050",
-      "caption": "Detected official release v1.3.5 from ahalotaibi/IPA-Watch. The IPA reports app version 1.3.5 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-12-15T05:57:07Z",
-      "tintColor": "59A6FF",
-      "imageURL": "https://raw.githubusercontent.com/ahalotaibi/IPA-Watch/v1.3.1/ios/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
-      "notify": true,
-      "url": "https://github.com/ahalotaibi/IPA-Watch/releases/tag/v1.3.5"
     }
   ],
   "headerURL": "https://kb01111.github.io/Sideload-Sources/assets/og-image.png"
