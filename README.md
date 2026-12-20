@@ -4,13 +4,13 @@
 
 # Kevin's GitHub Sideload Source
 
-**54 sideloadable iOS apps. Every IPA comes directly from its upstream GitHub Release.**
+**55 sideloadable iOS apps. Every IPA comes directly from its upstream GitHub Release.**
 
 No repacks. No mystery mirrors. No account required to browse.
 
-**Jump to:** [Install](#add-the-source) · [Browse all 54 apps](https://kb01111.github.io/Sideload-Sources/apps/) · [Catalog](#catalog) · [Auto-updates](#how-automatic-updates-work) · [Safety](#safety-and-expectations) · [Contribute](#contributing)
+**Jump to:** [Install](#add-the-source) · [Browse all 55 apps](https://kb01111.github.io/Sideload-Sources/apps/) · [Catalog](#catalog) · [Auto-updates](#how-automatic-updates-work) · [Safety](#safety-and-expectations) · [Contribute](#contributing)
 
-[![Apps](https://img.shields.io/badge/apps-54-0A84FF?style=for-the-badge)](source.json)
+[![Apps](https://img.shields.io/badge/apps-55-0A84FF?style=for-the-badge)](source.json)
 [![Auto-updated](https://img.shields.io/badge/catalog-auto--updated-30D158?style=for-the-badge)](.github/workflows/update-tweaked-apps.yml)
 [![Updater](https://img.shields.io/github/actions/workflow/status/KB01111/Sideload-Sources/update-tweaked-apps.yml?branch=main&label=updater&style=for-the-badge)](https://github.com/KB01111/Sideload-Sources/actions/workflows/update-tweaked-apps.yml)
 [![Validated](https://img.shields.io/github/actions/workflow/status/KB01111/Sideload-Sources/validate-catalog.yml?branch=main&label=catalog%20validated&style=for-the-badge)](https://github.com/KB01111/Sideload-Sources/actions/workflows/validate-catalog.yml)
@@ -44,7 +44,7 @@ After the catalog updates, refresh the Sources screen and tap **Update** when Si
 |---|---|
 | **First-party packages** | Every `downloadURL` points at the upstream project's own GitHub Release asset. This repo does not host or repack IPAs. |
 | **Metadata from the IPA** | Bundle ID, app version and minimum iOS version are read from the package's `Info.plist`, not guessed from a release tag. |
-| **Everything is tracked** | All 54 listings are covered by the scheduled updater, including the original "manual" entries. A changed upstream asset updates the catalog on its own. |
+| **Everything is tracked** | All 55 listings are covered by the scheduled updater, including the original "manual" entries. A changed upstream asset updates the catalog on its own. |
 | **Preview builds are labelled** | Alpha, beta, nightly and automated daily builds are clearly marked `PRE-RELEASE` in the source and in the catalog table. |
 | **Transparent discovery** | A separate daily workflow can add new apps that meet strict repository, release and IPA checks. Discovery is a heuristic, not a security audit. |
 | **Readable source** | `source.json` is plain JSON, the updater is Python, and every change is committed by GitHub Actions so you can inspect the diff. |
@@ -63,14 +63,14 @@ After the catalog updates, refresh the Sources screen and tap **Update** when Si
 
 The [catalog site](https://kb01111.github.io/Sideload-Sources/) is searchable, and every listing also has a static page with package details, version history, install steps and a direct link to its upstream release:
 
-- [Browse all 54 apps](https://kb01111.github.io/Sideload-Sources/apps/) — grouped by category.
+- [Browse all 55 apps](https://kb01111.github.io/Sideload-Sources/apps/) — grouped by category.
 - [Games & emulators](https://kb01111.github.io/Sideload-Sources/apps/#games) · [Utilities](https://kb01111.github.io/Sideload-Sources/apps/#utilities) · [Developer tools](https://kb01111.github.io/Sideload-Sources/apps/#developer) · [Entertainment](https://kb01111.github.io/Sideload-Sources/apps/#entertainment) · [Music](https://kb01111.github.io/Sideload-Sources/apps/#music) · [Social](https://kb01111.github.io/Sideload-Sources/apps/#social) · [Books & reading](https://kb01111.github.io/Sideload-Sources/apps/#books).
 - [Atom feed](https://kb01111.github.io/Sideload-Sources/feed.xml) — new and refreshed listings.
 - [`llms.txt`](https://kb01111.github.io/Sideload-Sources/llms.txt) — a compact summary for assistants and crawlers.
 
 ## Catalog
 
-The catalog currently contains **54 entries** across seven categories. Everything below is generated from `source.json` by the updater.
+The catalog currently contains **55 entries** across seven categories. Everything below is generated from `source.json` by the updater.
 
 <!-- CATALOG:START -->
 | App | What it is | Version | Min iOS | Upstream |
@@ -104,6 +104,7 @@ The catalog currently contains **54 entries** across seven categories. Everythin
 | [**LiveContainer**](https://kb01111.github.io/Sideload-Sources/apps/livecontainer.html) | Run iOS apps without installing them | `3.8.16` | 15.0+ | [LiveContainer/LiveContainer](https://github.com/LiveContainer/LiveContainer/releases) |
 | [**Misaka**](https://kb01111.github.io/Sideload-Sources/apps/misaka.html) | iOS &amp; tvOS customisation for KFD &amp; MDC — successor to Cowabunga | `8.2.4 Beta` | 15.0+ | [straight-tamago/misaka](https://github.com/straight-tamago/misaka/releases) |
 | [**ModMyIPA**](https://kb01111.github.io/Sideload-Sources/apps/modmyipa.html) | Duplicate any IPA — install multiple copies side-by-side | `1.0` | 14.0+ | [powenn/ModMyIPA](https://github.com/powenn/ModMyIPA/releases) |
+| [**Recon Bolt Revived**](https://kb01111.github.io/Sideload-Sources/apps/recon-bolt-revived.html) | Valorant companion — match stats, MMR, widgets &amp; live lobby | `2.6` | 16.0+ | [TMaume/Recon-Bolt-Revived](https://github.com/TMaume/Recon-Bolt-Revived/releases) |
 | [**Reynard Browser**](https://kb01111.github.io/Sideload-Sources/apps/reynard-browser.html) | Gecko-based browser for iOS 13+ | `0.25.1` | 13.0+ | [minh-ton/reynard-browser](https://github.com/minh-ton/reynard-browser/releases) |
 | [**SideInstaller**](https://kb01111.github.io/Sideload-Sources/apps/sideinstaller.html) | Install SideStore on iOS 27, fully on-device | `2.5.0` | 17.4+ | [FrizzleM/SideInstaller](https://github.com/FrizzleM/SideInstaller/releases) |
 | [**SideStore**](https://kb01111.github.io/Sideload-Sources/apps/sidestore.html) | AltStore fork - no AltServer required | `0.7.0-20260911.328+6032424a` | 15.0+ | [SideStore/SideStore](https://github.com/SideStore/SideStore/releases) |
@@ -215,4 +216,4 @@ If this source saved you a search, a broken download or a sketchy mirror, a star
 
 The catalog tooling, documentation and generated metadata in this repository are released under the [MIT License](LICENSE). App packages remain the property of their upstream authors and are governed by their own licenses. This project is not affiliated with Apple, SideStore, AltStore, or any app vendor.
 
-<!-- seo-state:50358602d7b532be -->
+<!-- seo-state:8c5f61a5360f1944 -->

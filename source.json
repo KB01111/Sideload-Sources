@@ -1,8 +1,8 @@
 {
   "name": "Kevin's GitHub Sideload Source",
   "identifier": "com.kevin.legit-github-sideload",
-  "subtitle": "54 direct GitHub Release IPAs — emulators, tweaked apps and dev tools, auto-updated",
-  "description": "SideStore/AltStore source with 54 direct upstream GitHub Release IPAs. Emulators, open-source apps, modified clients and developer tools — every package links to its original GitHub release, with no repacks. Alpha, beta and nightly builds are labelled previews. All listings are checked by a scheduled updater. Add via SideStore: Settings > Sources > Add Source > https://kb01111.github.io/Sideload-Sources/source.json",
+  "subtitle": "55 direct GitHub Release IPAs — emulators, tweaked apps and dev tools, auto-updated",
+  "description": "SideStore/AltStore source with 55 direct upstream GitHub Release IPAs. Emulators, open-source apps, modified clients and developer tools — every package links to its original GitHub release, with no repacks. Alpha, beta and nightly builds are labelled previews. All listings are checked by a scheduled updater. Add via SideStore: Settings > Sources > Add Source > https://kb01111.github.io/Sideload-Sources/source.json",
   "iconURL": "https://github.com/KB01111.png",
   "website": "https://kb01111.github.io/Sideload-Sources/",
   "sourceURL": "https://kb01111.github.io/Sideload-Sources/source.json",
@@ -87,17 +87,17 @@
       "iconURL": "https://github.com/Provenance-Emu.png",
       "tintColor": "6E5CE6",
       "category": "games",
-      "size": 798220388,
+      "size": 798310017,
       "version": "3.4.0",
-      "versionDate": "2026-12-19T12:16:42Z",
+      "versionDate": "2026-12-20T02:39:07Z",
       "versionDescription": "Provenance Alpha upstream release alpha; embedded app version 3.4.0. Requires iOS 17.0 or later.",
       "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
       "minOSVersion": "17.0",
       "versions": [
         {
           "version": "3.4.0",
-          "date": "2026-12-19T12:16:42Z",
-          "size": 798220388,
+          "date": "2026-12-20T02:39:07Z",
+          "size": 798310017,
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
           "localizedDescription": "Provenance Alpha upstream release alpha; embedded app version 3.4.0. Requires iOS 17.0 or later.",
           "minOSVersion": "17.0"
@@ -2185,9 +2185,50 @@
           "minOSVersion": "15.0"
         }
       ]
+    },
+    {
+      "name": "Recon Bolt Revived",
+      "bundleIdentifier": "com.dtl21.Recon-Bolt",
+      "developerName": "TMaume",
+      "subtitle": "Valorant companion — match stats, MMR, widgets & live lobby",
+      "localizedDescription": "Unofficial open-source Valorant companion (fork of Recon Bolt, MIT). Tracks match stats, RR and MMR analysis, daily Store and Night Market notifications, live lobby control, loadout presets and interactive Home & Lock Screen widgets. Sign-in runs on Riot's own login page inside an in-app WebView; not affiliated with or endorsed by Riot Games, and the original app was discontinued in 2024 after Riot takedown threats. Unsigned IPA. This listing tracks the Widgets build, which includes the widget extension and uses 2 App IDs (AltStore, SideStore and iloader remap App Groups via ALTAppGroups on free Apple IDs; Sideloadly cannot, so use the 1-App-ID NoWidgets.ipa from the same release there). Pro features are enabled by default in this fork. Requires iOS 16.0 or later.",
+      "iconURL": "https://raw.githubusercontent.com/TMaume/Recon-Bolt-Revived/v2.6/Shared/Assets.xcassets/AppIcon.appiconset/ios-marketing_1024x1024.png",
+      "tintColor": "F87848",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": []
+      },
+      "screenshots": [],
+      "version": "2.6",
+      "versionDate": "2026-12-15T00:56:58Z",
+      "versionDescription": "Recon Bolt Revived upstream release v2.6; embedded app version 2.6. Requires iOS 16.0 or later.",
+      "downloadURL": "https://github.com/TMaume/Recon-Bolt-Revived/releases/download/v2.6/Recon_Bolt-v2.6-Widgets.ipa",
+      "size": 242034478,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "2.6",
+          "date": "2026-12-15T00:56:58Z",
+          "size": 242034478,
+          "downloadURL": "https://github.com/TMaume/Recon-Bolt-Revived/releases/download/v2.6/Recon_Bolt-v2.6-Widgets.ipa",
+          "localizedDescription": "Recon Bolt Revived upstream release v2.6; embedded app version 2.6. Requires iOS 16.0 or later.",
+          "minOSVersion": "16.0"
+        }
+      ]
     }
   ],
   "news": [
+    {
+      "title": "Upstream update: Provenance Alpha 3.4.0",
+      "identifier": "auto-Provenance-Emu-Provenance-908723334",
+      "caption": "Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
+      "date": "2026-12-20T02:39:07Z",
+      "tintColor": "6E5CE6",
+      "imageURL": "https://github.com/Provenance-Emu.png",
+      "notify": true,
+      "url": "https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"
+    },
     {
       "title": "Upstream update: MyDouyin 0.4.6",
       "identifier": "auto-margbug01-MyDouyin-907052589",
@@ -2477,16 +2518,6 @@
       "imageURL": "https://raw.githubusercontent.com/guohuiyuan/go-music-dl/main/internal/web/templates/static/images/icon.png",
       "notify": true,
       "url": "https://github.com/guohuiyuan/go-music-dl/releases/tag/v1.1.10"
-    },
-    {
-      "title": "Upstream update: Reynard Browser 0.25.1",
-      "identifier": "auto-minh-ton-reynard-browser-885705109",
-      "caption": "Detected official release 0.25.1 from minh-ton/reynard-browser. The IPA reports app version 0.25.1 and requires iOS 13.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-12-15T15:21:21Z",
-      "tintColor": "30D158",
-      "imageURL": "https://github.com/minh-ton.png",
-      "notify": true,
-      "url": "https://github.com/minh-ton/reynard-browser/releases/tag/0.25.1"
     }
   ],
   "headerURL": "https://kb01111.github.io/Sideload-Sources/assets/og-image.png"
