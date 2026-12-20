@@ -415,13 +415,13 @@
       "downloadURL": "https://github.com/BandarHL/BHInstagram/releases/download/1.2/bhinsta_sideloaded.ipa"
     },
     "Provenance-Emu/Provenance#alpha": {
-      "releaseId": 489060050,
+      "releaseId": 489645567,
       "tag": "alpha",
-      "assetId": 905848866,
-      "assetUpdatedAt": "2026-12-19T12:16:26Z",
+      "assetId": 908723334,
+      "assetUpdatedAt": "2026-12-20T02:38:47Z",
       "version": "3.4.0",
       "minOSVersion": "17.0",
-      "size": 798220388,
+      "size": 798310017,
       "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa"
     },
     "utmapp/UTM#hv": {
@@ -575,6 +575,16 @@
       "minOSVersion": "15.0",
       "size": 170557456,
       "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.1.2/dsh-go-2.1.2-ios-unsigned.ipa"
+    },
+    "TMaume/Recon-Bolt-Revived": {
+      "releaseId": 482508124,
+      "tag": "v2.6",
+      "assetId": 882546150,
+      "assetUpdatedAt": "2026-12-15T00:56:56Z",
+      "version": "2.6",
+      "minOSVersion": "16.0",
+      "size": 242034478,
+      "downloadURL": "https://github.com/TMaume/Recon-Bolt-Revived/releases/download/v2.6/Recon_Bolt-v2.6-Widgets.ipa"
     }
   }
 }
