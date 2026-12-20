@@ -1240,18 +1240,18 @@
       },
       "screenshots": [],
       "version": "32.5",
-      "versionDate": "2026-12-18T18:03:18Z",
-      "versionDescription": "TwitchAdBlock fork v32.5-0.1.37; bundled Twitch 32.5. No-plugins IPA. Requires iOS 16.4 or later.",
-      "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.5-0.1.37/tv.twitch-32.5-TwitchAdBlock-0.1.37-no-plugins.ipa",
-      "size": 189341884,
+      "versionDate": "2026-12-20T15:05:55Z",
+      "versionDescription": "TwitchAdBlock fork v32.5-0.1.38; bundled Twitch 32.5. No-plugins IPA. Requires iOS 16.4 or later.",
+      "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.5-0.1.38/tv.twitch-32.5-TwitchAdBlock-0.1.38-no-plugins.ipa",
+      "size": 189386052,
       "minOSVersion": "16.4",
       "versions": [
         {
           "version": "32.5",
-          "date": "2026-12-18T18:03:18Z",
-          "size": 189341884,
-          "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.5-0.1.37/tv.twitch-32.5-TwitchAdBlock-0.1.37-no-plugins.ipa",
-          "localizedDescription": "TwitchAdBlock fork v32.5-0.1.37; bundled Twitch 32.5. No-plugins IPA. Requires iOS 16.4 or later.",
+          "date": "2026-12-20T15:05:55Z",
+          "size": 189386052,
+          "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.5-0.1.38/tv.twitch-32.5-TwitchAdBlock-0.1.38-no-plugins.ipa",
+          "localizedDescription": "TwitchAdBlock fork v32.5-0.1.38; bundled Twitch 32.5. No-plugins IPA. Requires iOS 16.4 or later.",
           "minOSVersion": "16.4"
         },
         {
@@ -2082,13 +2082,21 @@
         "privacy": []
       },
       "screenshots": [],
-      "version": "0.4.6",
-      "versionDate": "2026-12-19T17:53:46Z",
-      "versionDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.6 (embedded app version 0.4.6). Requires iOS 17.0 or later.",
-      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.6/mydouyin-ios-0.4.6-unsigned.ipa",
-      "size": 19490253,
+      "version": "0.4.7",
+      "versionDate": "2026-12-20T12:33:54Z",
+      "versionDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.7 (embedded app version 0.4.7). Requires iOS 17.0 or later.",
+      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.7/mydouyin-ios-0.4.7-unsigned.ipa",
+      "size": 19513768,
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "0.4.7",
+          "date": "2026-12-20T12:33:54Z",
+          "size": 19513768,
+          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.7/mydouyin-ios-0.4.7-unsigned.ipa",
+          "localizedDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.7 (embedded app version 0.4.7). Requires iOS 17.0 or later.",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.4.6",
           "date": "2026-12-19T17:53:46Z",
@@ -2161,13 +2169,21 @@
         "privacy": []
       },
       "screenshots": [],
-      "version": "2.1.2",
-      "versionDate": "2026-12-19T01:00:45Z",
-      "versionDescription": "Automatically tracked IPA from ccch1mneyyy/dsh-Go, upstream release v2.1.2 (embedded app version 2.1.2). Requires iOS 15.0 or later.",
-      "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.1.2/dsh-go-2.1.2-ios-unsigned.ipa",
-      "size": 170557456,
+      "version": "2.2.0",
+      "versionDate": "2026-12-20T14:23:25Z",
+      "versionDescription": "Automatically tracked IPA from ccch1mneyyy/dsh-Go, upstream release v2.2.0 (embedded app version 2.2.0). Requires iOS 15.0 or later.",
+      "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.2.0/dsh-go-2.2.0-ios-unsigned.ipa",
+      "size": 171337977,
       "minOSVersion": "15.0",
       "versions": [
+        {
+          "version": "2.2.0",
+          "date": "2026-12-20T14:23:25Z",
+          "size": 171337977,
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.2.0/dsh-go-2.2.0-ios-unsigned.ipa",
+          "localizedDescription": "Automatically tracked IPA from ccch1mneyyy/dsh-Go, upstream release v2.2.0 (embedded app version 2.2.0). Requires iOS 15.0 or later.",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "2.1.2",
           "date": "2026-12-19T01:00:45Z",
@@ -2196,6 +2212,36 @@
     }
   ],
   "news": [
+    {
+      "title": "Upstream update: TwitchMods 32.5",
+      "identifier": "auto-gunnerkidBT-TwitchAdBlock-911183517",
+      "caption": "Detected official release v32.5-0.1.38 from gunnerkidBT/TwitchAdBlock. The IPA reports app version 32.5 and requires iOS 16.4. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
+      "date": "2026-12-20T15:05:55Z",
+      "tintColor": "9146FF",
+      "imageURL": "https://github.com/gunnerkidBT.png",
+      "notify": true,
+      "url": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/tag/v32.5-0.1.38"
+    },
+    {
+      "title": "Upstream update: MyDouyin 0.4.7",
+      "identifier": "auto-margbug01-MyDouyin-910594682",
+      "caption": "Detected official release mobile-v0.4.7 from margbug01/MyDouyin. The IPA reports app version 0.4.7 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-20T12:33:54Z",
+      "tintColor": "4455AA",
+      "imageURL": "https://github.com/margbug01.png",
+      "notify": true,
+      "url": "https://github.com/margbug01/MyDouyin/releases/tag/mobile-v0.4.7"
+    },
+    {
+      "title": "Upstream update: DSH Go 2.2.0",
+      "identifier": "auto-ccch1mneyyy-dsh-Go-911010069",
+      "caption": "Detected official release v2.2.0 from ccch1mneyyy/dsh-Go. The IPA reports app version 2.2.0 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-20T14:23:25Z",
+      "tintColor": "4455AA",
+      "imageURL": "https://github.com/ccch1mneyyy.png",
+      "notify": true,
+      "url": "https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v2.2.0"
+    },
     {
       "title": "Upstream update: IPA Watch 1.3.7",
       "identifier": "auto-ahalotaibi-IPA-Watch-909684469",
@@ -2465,36 +2511,6 @@
       "imageURL": "https://github.com/mrdrvt99.png",
       "notify": true,
       "url": "https://github.com/mrdrvt99/YouProEXTRA/releases/tag/ytl-ipa7"
-    },
-    {
-      "title": "Upstream update: IPA Watch 1.3.6",
-      "identifier": "auto-ahalotaibi-IPA-Watch-890325996",
-      "caption": "Detected official release v1.3.6 from ahalotaibi/IPA-Watch. The IPA reports app version 1.3.6 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-12-16T12:15:59Z",
-      "tintColor": "59A6FF",
-      "imageURL": "https://raw.githubusercontent.com/ahalotaibi/IPA-Watch/v1.3.1/ios/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
-      "notify": true,
-      "url": "https://github.com/ahalotaibi/IPA-Watch/releases/tag/v1.3.6"
-    },
-    {
-      "title": "Upstream update: Provenance Alpha 3.4.0",
-      "identifier": "auto-Provenance-Emu-Provenance-888612236",
-      "caption": "Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
-      "date": "2026-12-16T04:19:42Z",
-      "tintColor": "6E5CE6",
-      "imageURL": "https://github.com/Provenance-Emu.png",
-      "notify": true,
-      "url": "https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"
-    },
-    {
-      "title": "Upstream update: StikDebug 3.4.0",
-      "identifier": "auto-StikDebug-StikDebug-888973432",
-      "caption": "Detected official release 3.4.0 from StikDebug/StikDebug. The IPA reports app version 3.4.0 and requires iOS 17.4. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-12-16T06:09:21Z",
-      "tintColor": "FF2D55",
-      "imageURL": "https://github.com/StiKDebug.png",
-      "notify": true,
-      "url": "https://github.com/StikDebug/StikDebug/releases/tag/3.4.0"
     }
   ],
   "headerURL": "https://kb01111.github.io/Sideload-Sources/assets/og-image.png"
