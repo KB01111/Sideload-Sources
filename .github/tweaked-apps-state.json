@@ -547,14 +547,14 @@
       "discoveredAt": "2026-12-10T03:32:59.177403Z"
     },
     "ahalotaibi/IPA-Watch": {
-      "releaseId": 484749747,
-      "tag": "v1.3.6",
-      "assetId": 890325996,
-      "assetUpdatedAt": "2026-12-16T12:15:58Z",
-      "version": "1.3.6",
+      "releaseId": 489826753,
+      "tag": "v1.3.7",
+      "assetId": 909684469,
+      "assetUpdatedAt": "2026-12-20T08:15:19Z",
+      "version": "1.3.7",
       "minOSVersion": "16.0",
-      "size": 6921220,
-      "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.6/IPA-Watch-1.3.6-unsigned.ipa"
+      "size": 10948741,
+      "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.7/IPA-Watch-1.3.7-unsigned.ipa"
     },
     "margbug01/MyDouyin": {
       "releaseId": 489311932,
