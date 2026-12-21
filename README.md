@@ -85,7 +85,7 @@ The catalog currently contains **54 entries** across seven categories. Everythin
 | [**PPSSPP**](https://kb01111.github.io/Sideload-Sources/apps/ppsspp.html) | PSP emulator (iOS, Android, Desktop) | `20000.1.0` | 15.0+ | [hrydgard/ppsspp](https://github.com/hrydgard/ppsspp/releases) |
 | [**Provenance Alpha**](https://kb01111.github.io/Sideload-Sources/apps/provenance-alpha.html) | Preview build of the multi-system emulator frontend | `3.4.0` | 17.0+ | [Provenance-Emu/Provenance](https://github.com/Provenance-Emu/Provenance/releases) |
 | [**Provenance**](https://kb01111.github.io/Sideload-Sources/apps/provenance.html) | Multi-system emulator frontend for iOS/tvOS | `3.3.0` | 16.0+ | [Provenance-Emu/Provenance](https://github.com/Provenance-Emu/Provenance/releases) |
-| [**S2Arm**](https://kb01111.github.io/Sideload-Sources/apps/s2arm.html) | Run your own Switch games natively on iPhone, iPad, Mac and Android (Beta) | `0.8.3` | 18.0+ | [jhaizhou-ops/S2Arm](https://github.com/jhaizhou-ops/S2Arm/releases) |
+| [**S2Arm**](https://kb01111.github.io/Sideload-Sources/apps/s2arm.html) | Run your own Switch games natively on iPhone, iPad, Mac and Android (Beta) | `0.8.4` | 18.0+ | [jhaizhou-ops/S2Arm](https://github.com/jhaizhou-ops/S2Arm/releases) |
 | **Utilities** | | | | |
 | [**Aidoku**](https://kb01111.github.io/Sideload-Sources/apps/aidoku.html) | Manga reading app for iOS, iPadOS, and macOS | `0.9.1` | 15.0+ | [Aidoku/Aidoku](https://github.com/Aidoku/Aidoku/releases) |
 | [**AltStore Classic**](https://kb01111.github.io/Sideload-Sources/apps/altstore-classic.html) | Official AltStore Classic — sideload apps from your iPhone | `2.3.1` | 17.4+ | [altstoreio/AltStore](https://github.com/altstoreio/AltStore/releases) |
@@ -120,7 +120,7 @@ The catalog currently contains **54 entries** across seven categories. Everythin
 | [**AerioTV**](https://kb01111.github.io/Sideload-Sources/apps/aeriotv.html) | IPTV player for user-configured servers and playlists | `1.8.45` | 18.0+ | [jonzey231/AerioTV](https://github.com/jonzey231/AerioTV/releases) |
 | [**Mirarr**](https://kb01111.github.io/Sideload-Sources/apps/mirarr.html) | FOSS movie &amp; TV app — watch movies and TV shows | `3.3.6` | 13.0+ | [mirarr-app/mirarr](https://github.com/mirarr-app/mirarr/releases) |
 | [**MusicDL**](https://kb01111.github.io/Sideload-Sources/apps/musicdl.html) | Multi-source music search and download app | `1.1.11` | 13.0+ | [guohuiyuan/go-music-dl](https://github.com/guohuiyuan/go-music-dl/releases) |
-| [**MyDouyin**](https://kb01111.github.io/Sideload-Sources/apps/mydouyin.html) | Community-maintained iOS app | `0.4.9` | 17.0+ | [margbug01/MyDouyin](https://github.com/margbug01/MyDouyin/releases) |
+| [**MyDouyin**](https://kb01111.github.io/Sideload-Sources/apps/mydouyin.html) | Community-maintained iOS app | `0.4.11` | 15.0+ | [margbug01/MyDouyin](https://github.com/margbug01/MyDouyin/releases) |
 | [**TwitchMods**](https://kb01111.github.io/Sideload-Sources/apps/twitchmods.html) | Unofficial Twitch client modification | `32.5` | 16.4+ | [gunnerkidBT/TwitchAdBlock](https://github.com/gunnerkidBT/TwitchAdBlock/releases) |
 | [**Yattee**](https://kb01111.github.io/Sideload-Sources/apps/yattee.html) | Privacy YouTube frontend for iOS/tvOS/macOS (AGPL) | `2.0.0-beta.278` | 18.0+ | [yattee/yattee](https://github.com/yattee/yattee/releases) |
 | [**YouProEXTRA / YTKACE**](https://kb01111.github.io/Sideload-Sources/apps/youproextra-ytkace.html) | Modified YouTube builds; choose a compatible version | `21.50.4` | 17.0+ | [mrdrvt99/YouProEXTRA](https://github.com/mrdrvt99/YouProEXTRA/releases) |
@@ -215,4 +215,4 @@ If this source saved you a search, a broken download or a sketchy mirror, a star
 
 The catalog tooling, documentation and generated metadata in this repository are released under the [MIT License](LICENSE). App packages remain the property of their upstream authors and are governed by their own licenses. This project is not affiliated with Apple, SideStore, AltStore, or any app vendor.
 
-<!-- seo-state:072c07e8e580fddc -->
+<!-- seo-state:e298f44b52f01c88 -->

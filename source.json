@@ -874,18 +874,18 @@
       "iconURL": "https://github.com/mrdrvt99.png",
       "tintColor": "FF0000",
       "category": "entertainment",
-      "size": 157818098,
+      "size": 157838184,
       "version": "21.50.4",
-      "versionDate": "2026-12-17T02:05:44Z",
+      "versionDate": "2026-12-21T14:23:55Z",
       "versionDescription": "YouProEXTRA / YouTubePlus ytl-ipa7 on YouTube 21.50.4. Requires iOS 17.0 or later.",
-      "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa7/YouTubePlus_21.50.4_6.0.2.ipa",
+      "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa7/YouTubePlus_21.50.4_6.0.3.ipa",
       "minOSVersion": "17.0",
       "versions": [
         {
           "version": "21.50.4",
-          "date": "2026-12-17T02:05:44Z",
-          "size": 157818098,
-          "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa7/YouTubePlus_21.50.4_6.0.2.ipa",
+          "date": "2026-12-21T14:23:55Z",
+          "size": 157838184,
+          "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa7/YouTubePlus_21.50.4_6.0.3.ipa",
           "localizedDescription": "YouProEXTRA / YouTubePlus ytl-ipa7 on YouTube 21.50.4. Requires iOS 17.0 or later.",
           "minOSVersion": "17.0"
         },
@@ -1902,13 +1902,21 @@
         "privacy": []
       },
       "screenshots": [],
-      "version": "0.8.3",
-      "versionDate": "2026-12-14T04:29:05Z",
-      "versionDescription": "Automatically tracked IPA from jhaizhou-ops/S2Arm, upstream release v0.8.3 (embedded app version 0.8.3). Requires iOS 18.0 or later.",
-      "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.3/S2Arm.ipa",
-      "size": 75903170,
+      "version": "0.8.4",
+      "versionDate": "2026-12-21T13:40:16Z",
+      "versionDescription": "Automatically tracked IPA from jhaizhou-ops/S2Arm, upstream release v0.8.4 (embedded app version 0.8.4). Requires iOS 18.0 or later.",
+      "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.4/S2Arm.ipa",
+      "size": 76234273,
       "minOSVersion": "18.0",
       "versions": [
+        {
+          "version": "0.8.4",
+          "date": "2026-12-21T13:40:16Z",
+          "size": 76234273,
+          "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.4/S2Arm.ipa",
+          "localizedDescription": "Automatically tracked IPA from jhaizhou-ops/S2Arm, upstream release v0.8.4 (embedded app version 0.8.4). Requires iOS 18.0 or later.",
+          "minOSVersion": "18.0"
+        },
         {
           "version": "0.8.3",
           "date": "2026-12-14T04:29:05Z",
@@ -2082,13 +2090,21 @@
         "privacy": []
       },
       "screenshots": [],
-      "version": "0.4.9",
-      "versionDate": "2026-12-21T10:41:26Z",
-      "versionDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.9 (embedded app version 0.4.9). Requires iOS 17.0 or later.",
-      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.9/mydouyin-ios-0.4.9-unsigned.ipa",
-      "size": 20554617,
-      "minOSVersion": "17.0",
+      "version": "0.4.11",
+      "versionDate": "2026-12-21T18:13:14Z",
+      "versionDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.11 (embedded app version 0.4.11). Requires iOS 15.0 or later.",
+      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.11/mydouyin-ios-0.4.11-unsigned.ipa",
+      "size": 17107106,
+      "minOSVersion": "15.0",
       "versions": [
+        {
+          "version": "0.4.11",
+          "date": "2026-12-21T18:13:14Z",
+          "size": 17107106,
+          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.11/mydouyin-ios-0.4.11-unsigned.ipa",
+          "localizedDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.11 (embedded app version 0.4.11). Requires iOS 15.0 or later.",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.4.9",
           "date": "2026-12-21T10:41:26Z",
@@ -2160,14 +2176,6 @@
           "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.1/mydouyin-ios-0.4.1-unsigned.ipa",
           "localizedDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.1 (embedded app version 0.4.1). Requires iOS 17.0 or later.",
           "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.4.0",
-          "date": "2026-12-16T15:08:39Z",
-          "size": 19012694,
-          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-latest/mydouyin-ios-0.4.0-unsigned.ipa",
-          "localizedDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-latest (embedded app version 0.4.0). Requires iOS 17.0 or later. Automatically discovered; review upstream before installing.",
-          "minOSVersion": "17.0"
         }
       ]
     },
@@ -2228,6 +2236,36 @@
     }
   ],
   "news": [
+    {
+      "title": "Upstream update: YouProEXTRA 21.50.4",
+      "identifier": "auto-mrdrvt99-YouProEXTRA-916181265",
+      "caption": "Detected official release ytl-ipa7 from mrdrvt99/YouProEXTRA. The IPA reports app version 21.50.4 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
+      "date": "2026-12-21T14:23:55Z",
+      "tintColor": "FF0000",
+      "imageURL": "https://github.com/mrdrvt99.png",
+      "notify": true,
+      "url": "https://github.com/mrdrvt99/YouProEXTRA/releases/tag/ytl-ipa7"
+    },
+    {
+      "title": "Upstream update: S2Arm 0.8.4",
+      "identifier": "auto-jhaizhou-ops-S2Arm-915825330",
+      "caption": "Detected official release v0.8.4 from jhaizhou-ops/S2Arm. The IPA reports app version 0.8.4 and requires iOS 18.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-21T13:40:16Z",
+      "tintColor": "4455AA",
+      "imageURL": "https://github.com/jhaizhou-ops.png",
+      "notify": true,
+      "url": "https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.8.4"
+    },
+    {
+      "title": "Upstream update: MyDouyin 0.4.11",
+      "identifier": "auto-margbug01-MyDouyin-917221905",
+      "caption": "Detected official release mobile-v0.4.11 from margbug01/MyDouyin. The IPA reports app version 0.4.11 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-21T18:13:14Z",
+      "tintColor": "4455AA",
+      "imageURL": "https://github.com/margbug01.png",
+      "notify": true,
+      "url": "https://github.com/margbug01/MyDouyin/releases/tag/mobile-v0.4.11"
+    },
     {
       "title": "Upstream update: Provenance Alpha 3.4.0",
       "identifier": "auto-Provenance-Emu-Provenance-915424950",
@@ -2497,36 +2535,6 @@
       "imageURL": "https://github.com/BandarHL.png",
       "notify": true,
       "url": "https://github.com/NeoFreeBird/app/releases/tag/v6.12.0"
-    },
-    {
-      "title": "Upstream update: MyDouyin 0.4.2",
-      "identifier": "auto-margbug01-MyDouyin-896056824",
-      "caption": "Detected official release mobile-v0.4.2 from margbug01/MyDouyin. The IPA reports app version 0.4.2 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-12-17T13:50:34Z",
-      "tintColor": "4455AA",
-      "imageURL": "https://github.com/margbug01.png",
-      "notify": true,
-      "url": "https://github.com/margbug01/MyDouyin/releases/tag/mobile-v0.4.2"
-    },
-    {
-      "title": "Upstream update: YouProEXTRA 21.50.4",
-      "identifier": "auto-mrdrvt99-YouProEXTRA-893477923",
-      "caption": "Detected official release ytl-ipa7 from mrdrvt99/YouProEXTRA. The IPA reports app version 21.50.4 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
-      "date": "2026-12-17T02:05:44Z",
-      "tintColor": "FF0000",
-      "imageURL": "https://github.com/mrdrvt99.png",
-      "notify": true,
-      "url": "https://github.com/mrdrvt99/YouProEXTRA/releases/tag/ytl-ipa7"
-    },
-    {
-      "title": "Upstream update: MyDouyin 0.4.1",
-      "identifier": "auto-margbug01-MyDouyin-893958929",
-      "caption": "Detected official release mobile-v0.4.1 from margbug01/MyDouyin. The IPA reports app version 0.4.1 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-12-17T04:22:15Z",
-      "tintColor": "4455AA",
-      "imageURL": "https://github.com/margbug01.png",
-      "notify": true,
-      "url": "https://github.com/margbug01/MyDouyin/releases/tag/mobile-v0.4.1"
     }
   ],
   "headerURL": "https://kb01111.github.io/Sideload-Sources/assets/og-image.png"

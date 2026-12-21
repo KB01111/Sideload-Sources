@@ -265,14 +265,14 @@
       "downloadURL": "https://github.com/yattee/yattee/releases/download/2.0.0-beta.278/Yattee-2.0.0-iOS.ipa"
     },
     "mrdrvt99/YouProEXTRA": {
-      "releaseId": 485717525,
+      "releaseId": 491318229,
       "tag": "ytl-ipa7",
-      "assetId": 893477923,
-      "assetUpdatedAt": "2026-12-17T01:57:07Z",
+      "assetId": 916181265,
+      "assetUpdatedAt": "2026-12-21T14:12:49Z",
       "version": "21.50.4",
       "minOSVersion": "17.0",
-      "size": 157818098,
-      "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa7/YouTubePlus_21.50.4_6.0.2.ipa"
+      "size": 157838184,
+      "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa7/YouTubePlus_21.50.4_6.0.3.ipa"
     },
     "itzzace/ytkace": {
       "releaseId": 480814525,
@@ -515,14 +515,14 @@
       "downloadURL": "https://github.com/shermanko/FullGram/releases/download/build-3861/Telegram.ipa"
     },
     "jhaizhou-ops/S2Arm": {
-      "releaseId": 481089304,
-      "tag": "v0.8.3",
-      "assetId": 877720295,
-      "assetUpdatedAt": "2026-12-14T04:02:10Z",
-      "version": "0.8.3",
+      "releaseId": 491196853,
+      "tag": "v0.8.4",
+      "assetId": 915825330,
+      "assetUpdatedAt": "2026-12-21T12:47:10Z",
+      "version": "0.8.4",
       "minOSVersion": "18.0",
-      "size": 75903170,
-      "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.3/S2Arm.ipa"
+      "size": 76234273,
+      "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.4/S2Arm.ipa"
     },
     "flectar/mail": {
       "releaseId": 468443886,
@@ -557,14 +557,14 @@
       "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.7/IPA-Watch-1.3.7-unsigned.ipa"
     },
     "margbug01/MyDouyin": {
-      "releaseId": 491049240,
-      "tag": "mobile-v0.4.9",
-      "assetId": 915320696,
-      "assetUpdatedAt": "2026-12-21T10:41:22Z",
-      "version": "0.4.9",
-      "minOSVersion": "17.0",
-      "size": 20554617,
-      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.9/mydouyin-ios-0.4.9-unsigned.ipa"
+      "releaseId": 491638046,
+      "tag": "mobile-v0.4.11",
+      "assetId": 917221905,
+      "assetUpdatedAt": "2026-12-21T18:13:14Z",
+      "version": "0.4.11",
+      "minOSVersion": "15.0",
+      "size": 17107106,
+      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.11/mydouyin-ios-0.4.11-unsigned.ipa"
     },
     "ccch1mneyyy/dsh-Go": {
       "releaseId": 490033889,
