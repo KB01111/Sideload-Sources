@@ -345,14 +345,14 @@
       "downloadURL": "https://github.com/altstoreio/AltStore/releases/download/v2.3/AltStore_Classic_Notarized_2_3.ipa"
     },
     "FrizzleM/SideInstaller": {
-      "releaseId": 476552894,
-      "tag": "v2.5.0",
-      "assetId": 860021037,
-      "assetUpdatedAt": "2026-12-10T11:15:14Z",
-      "version": "2.5.0",
+      "releaseId": 490306949,
+      "tag": "v2.6.0",
+      "assetId": 912078073,
+      "assetUpdatedAt": "2026-12-20T18:52:21Z",
+      "version": "2.6.0",
       "minOSVersion": "17.4",
-      "size": 12088921,
-      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.5.0/SideInstaller.ipa"
+      "size": 13030842,
+      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.6.0/SideInstaller.ipa"
     },
     "Leviidev/Henge": {
       "releaseId": 441067590,
@@ -415,13 +415,13 @@
       "downloadURL": "https://github.com/BandarHL/BHInstagram/releases/download/1.2/bhinsta_sideloaded.ipa"
     },
     "Provenance-Emu/Provenance#alpha": {
-      "releaseId": 489760605,
+      "releaseId": 490498629,
       "tag": "alpha",
-      "assetId": 909338822,
-      "assetUpdatedAt": "2026-12-20T06:18:18Z",
+      "assetId": 912998825,
+      "assetUpdatedAt": "2026-12-20T23:19:50Z",
       "version": "3.4.0",
       "minOSVersion": "17.0",
-      "size": 798248172,
+      "size": 798479594,
       "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa"
     },
     "utmapp/UTM#hv": {
