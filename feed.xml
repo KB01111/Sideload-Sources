@@ -5,12 +5,28 @@
   <id>https://kb01111.github.io/Sideload-Sources/feed.xml</id>
   <link href="https://kb01111.github.io/Sideload-Sources/feed.xml" rel="self"/>
   <link href="https://kb01111.github.io/Sideload-Sources/" rel="alternate" type="text/html"/>
-  <updated>2026-12-21T06:22:36Z</updated>
+  <updated>2026-12-21T11:07:12Z</updated>
   <author><name>KB01111</name><uri>https://github.com/KB01111</uri></author>
   <icon>https://kb01111.github.io/Sideload-Sources/assets/og-image.png</icon>
   <logo>https://kb01111.github.io/Sideload-Sources/assets/og-image.png</logo>
   <rights>Catalog metadata under the MIT License; apps remain under their upstream licenses.</rights>
   <generator uri="https://github.com/KB01111/Sideload-Sources">catalog_docs.py</generator>
+  <entry>
+    <title>Upstream update: Provenance Alpha 3.4.0</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-Provenance-Emu-Provenance-915424950</id>
+    <link href="https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"/>
+    <updated>2026-12-21T11:07:12Z</updated>
+    <summary>Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.</summary>
+    <category term="catalog-update"/>
+  </entry>
+  <entry>
+    <title>Upstream update: MyDouyin 0.4.9</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-margbug01-MyDouyin-915320696</id>
+    <link href="https://github.com/margbug01/MyDouyin/releases/tag/mobile-v0.4.9"/>
+    <updated>2026-12-21T10:41:26Z</updated>
+    <summary>Detected official release mobile-v0.4.9 from margbug01/MyDouyin. The IPA reports app version 0.4.9 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
+    <category term="catalog-update"/>
+  </entry>
   <entry>
     <title>Upstream update: Provenance Alpha 3.4.0</title>
     <id>https://kb01111.github.io/Sideload-Sources/news/auto-Provenance-Emu-Provenance-914357985</id>
@@ -233,22 +249,6 @@
     <link href="https://github.com/margbug01/MyDouyin/releases/tag/mobile-v0.4.1"/>
     <updated>2026-12-17T04:22:15Z</updated>
     <summary>Detected official release mobile-v0.4.1 from margbug01/MyDouyin. The IPA reports app version 0.4.1 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
-    <category term="catalog-update"/>
-  </entry>
-  <entry>
-    <title>New automatically discovered app: MyDouyin</title>
-    <id>https://kb01111.github.io/Sideload-Sources/news/discovery-margbug01-mydouyin</id>
-    <link href="https://github.com/margbug01/MyDouyin/releases/tag/mobile-latest"/>
-    <updated>2026-12-16T15:08:39Z</updated>
-    <summary>Added from margbug01/MyDouyin after it met the repository and release filters (4946 GitHub stars). The embedded app version is 0.4.0 and requires iOS 17.0. This is an automated discovery, not a security audit.</summary>
-    <category term="catalog-update"/>
-  </entry>
-  <entry>
-    <title>Upstream update: Provenance Alpha 3.4.0</title>
-    <id>https://kb01111.github.io/Sideload-Sources/news/auto-Provenance-Emu-Provenance-893097069</id>
-    <link href="https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"/>
-    <updated>2026-12-17T00:06:04Z</updated>
-    <summary>Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.</summary>
     <category term="catalog-update"/>
   </entry>
 </feed>

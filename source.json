@@ -87,17 +87,17 @@
       "iconURL": "https://github.com/Provenance-Emu.png",
       "tintColor": "6E5CE6",
       "category": "games",
-      "size": 826464714,
+      "size": 826952675,
       "version": "3.4.0",
-      "versionDate": "2026-12-21T06:22:36Z",
+      "versionDate": "2026-12-21T11:07:12Z",
       "versionDescription": "Provenance Alpha upstream release alpha; embedded app version 3.4.0. Requires iOS 17.0 or later.",
       "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
       "minOSVersion": "17.0",
       "versions": [
         {
           "version": "3.4.0",
-          "date": "2026-12-21T06:22:36Z",
-          "size": 826464714,
+          "date": "2026-12-21T11:07:12Z",
+          "size": 826952675,
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
           "localizedDescription": "Provenance Alpha upstream release alpha; embedded app version 3.4.0. Requires iOS 17.0 or later.",
           "minOSVersion": "17.0"
@@ -2082,13 +2082,21 @@
         "privacy": []
       },
       "screenshots": [],
-      "version": "0.4.8",
-      "versionDate": "2026-12-21T05:43:33Z",
-      "versionDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.8 (embedded app version 0.4.8). Requires iOS 17.0 or later.",
-      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.8/mydouyin-ios-0.4.8-unsigned.ipa",
-      "size": 19708526,
+      "version": "0.4.9",
+      "versionDate": "2026-12-21T10:41:26Z",
+      "versionDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.9 (embedded app version 0.4.9). Requires iOS 17.0 or later.",
+      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.9/mydouyin-ios-0.4.9-unsigned.ipa",
+      "size": 20554617,
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "0.4.9",
+          "date": "2026-12-21T10:41:26Z",
+          "size": 20554617,
+          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.9/mydouyin-ios-0.4.9-unsigned.ipa",
+          "localizedDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.9 (embedded app version 0.4.9). Requires iOS 17.0 or later.",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.4.8",
           "date": "2026-12-21T05:43:33Z",
@@ -2220,6 +2228,26 @@
     }
   ],
   "news": [
+    {
+      "title": "Upstream update: Provenance Alpha 3.4.0",
+      "identifier": "auto-Provenance-Emu-Provenance-915424950",
+      "caption": "Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
+      "date": "2026-12-21T11:07:12Z",
+      "tintColor": "6E5CE6",
+      "imageURL": "https://github.com/Provenance-Emu.png",
+      "notify": true,
+      "url": "https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"
+    },
+    {
+      "title": "Upstream update: MyDouyin 0.4.9",
+      "identifier": "auto-margbug01-MyDouyin-915320696",
+      "caption": "Detected official release mobile-v0.4.9 from margbug01/MyDouyin. The IPA reports app version 0.4.9 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-21T10:41:26Z",
+      "tintColor": "4455AA",
+      "imageURL": "https://github.com/margbug01.png",
+      "notify": true,
+      "url": "https://github.com/margbug01/MyDouyin/releases/tag/mobile-v0.4.9"
+    },
     {
       "title": "Upstream update: Provenance Alpha 3.4.0",
       "identifier": "auto-Provenance-Emu-Provenance-914357985",
@@ -2499,26 +2527,6 @@
       "imageURL": "https://github.com/margbug01.png",
       "notify": true,
       "url": "https://github.com/margbug01/MyDouyin/releases/tag/mobile-v0.4.1"
-    },
-    {
-      "title": "New automatically discovered app: MyDouyin",
-      "identifier": "discovery-margbug01-mydouyin",
-      "caption": "Added from margbug01/MyDouyin after it met the repository and release filters (4946 GitHub stars). The embedded app version is 0.4.0 and requires iOS 17.0. This is an automated discovery, not a security audit.",
-      "date": "2026-12-16T15:08:39Z",
-      "tintColor": "4455AA",
-      "imageURL": "https://github.com/margbug01.png",
-      "notify": false,
-      "url": "https://github.com/margbug01/MyDouyin/releases/tag/mobile-latest"
-    },
-    {
-      "title": "Upstream update: Provenance Alpha 3.4.0",
-      "identifier": "auto-Provenance-Emu-Provenance-893097069",
-      "caption": "Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
-      "date": "2026-12-17T00:06:04Z",
-      "tintColor": "6E5CE6",
-      "imageURL": "https://github.com/Provenance-Emu.png",
-      "notify": true,
-      "url": "https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"
     }
   ],
   "headerURL": "https://kb01111.github.io/Sideload-Sources/assets/og-image.png"
