@@ -536,15 +536,14 @@
       "discoveredAt": "2026-12-09T03:32:11.574204Z"
     },
     "huami1314/GestaltX": {
-      "releaseId": 444479280,
-      "tag": "v1.1.1",
-      "assetId": 744397028,
-      "assetUpdatedAt": "2026-11-13T16:46:07Z",
-      "version": "1.1.1",
+      "releaseId": 493254966,
+      "tag": "v1.2.4",
+      "assetId": 922966503,
+      "assetUpdatedAt": "2026-12-22T17:32:00Z",
+      "version": "1.2.4",
       "minOSVersion": "26.0",
-      "size": 6774794,
-      "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.1.1/GestaltX_1.1.1.ipa",
-      "discoveredAt": "2026-12-10T03:32:59.177403Z"
+      "size": 7142403,
+      "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.4/GestaltX_1.2.4.ipa"
     },
     "ahalotaibi/IPA-Watch": {
       "releaseId": 489826753,
@@ -557,24 +556,24 @@
       "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.7/IPA-Watch-1.3.7-unsigned.ipa"
     },
     "margbug01/MyDouyin": {
-      "releaseId": 491638046,
-      "tag": "mobile-v0.4.11",
-      "assetId": 917221905,
-      "assetUpdatedAt": "2026-12-21T18:13:14Z",
-      "version": "0.4.11",
+      "releaseId": 493231763,
+      "tag": "mobile-v0.4.12",
+      "assetId": 922883841,
+      "assetUpdatedAt": "2026-12-22T17:15:30Z",
+      "version": "0.4.12",
       "minOSVersion": "15.0",
-      "size": 17107106,
-      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.11/mydouyin-ios-0.4.11-unsigned.ipa"
+      "size": 17582469,
+      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.12/mydouyin-ios-0.4.12-unsigned.ipa"
     },
     "ccch1mneyyy/dsh-Go": {
-      "releaseId": 490033889,
-      "tag": "v2.2.0",
-      "assetId": 911010069,
-      "assetUpdatedAt": "2026-12-20T14:23:25Z",
-      "version": "2.2.0",
+      "releaseId": 493205809,
+      "tag": "v2.3.0",
+      "assetId": 922941767,
+      "assetUpdatedAt": "2026-12-22T17:28:16Z",
+      "version": "2.3.0",
       "minOSVersion": "15.0",
-      "size": 171337977,
-      "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.2.0/dsh-go-2.2.0-ios-unsigned.ipa"
+      "size": 171934776,
+      "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.3.0/dsh-go-2.3.0-ios-unsigned.ipa"
     }
   }
 }

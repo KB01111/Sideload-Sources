@@ -1996,13 +1996,21 @@
         "privacy": []
       },
       "screenshots": [],
-      "version": "1.1.1",
-      "versionDate": "2026-11-13T16:46:07Z",
-      "versionDescription": "Automatically tracked IPA from huami1314/GestaltX, upstream release v1.1.1 (embedded app version 1.1.1). Requires iOS 26.0 or later. Automatically discovered; review upstream before installing.",
-      "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.1.1/GestaltX_1.1.1.ipa",
-      "size": 6774794,
+      "version": "1.2.4",
+      "versionDate": "2026-12-22T17:32:00Z",
+      "versionDescription": "Automatically tracked IPA from huami1314/GestaltX, upstream release v1.2.4 (embedded app version 1.2.4). Requires iOS 26.0 or later.",
+      "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.4/GestaltX_1.2.4.ipa",
+      "size": 7142403,
       "minOSVersion": "26.0",
       "versions": [
+        {
+          "version": "1.2.4",
+          "date": "2026-12-22T17:32:00Z",
+          "size": 7142403,
+          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.4/GestaltX_1.2.4.ipa",
+          "localizedDescription": "Automatically tracked IPA from huami1314/GestaltX, upstream release v1.2.4 (embedded app version 1.2.4). Requires iOS 26.0 or later.",
+          "minOSVersion": "26.0"
+        },
         {
           "version": "1.1.1",
           "date": "2026-11-13T16:46:07Z",
@@ -2090,13 +2098,21 @@
         "privacy": []
       },
       "screenshots": [],
-      "version": "0.4.11",
-      "versionDate": "2026-12-21T18:13:14Z",
-      "versionDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.11 (embedded app version 0.4.11). Requires iOS 15.0 or later.",
-      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.11/mydouyin-ios-0.4.11-unsigned.ipa",
-      "size": 17107106,
+      "version": "0.4.12",
+      "versionDate": "2026-12-22T17:15:35Z",
+      "versionDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.12 (embedded app version 0.4.12). Requires iOS 15.0 or later.",
+      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.12/mydouyin-ios-0.4.12-unsigned.ipa",
+      "size": 17582469,
       "minOSVersion": "15.0",
       "versions": [
+        {
+          "version": "0.4.12",
+          "date": "2026-12-22T17:15:35Z",
+          "size": 17582469,
+          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.12/mydouyin-ios-0.4.12-unsigned.ipa",
+          "localizedDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.12 (embedded app version 0.4.12). Requires iOS 15.0 or later.",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.4.11",
           "date": "2026-12-21T18:13:14Z",
@@ -2168,14 +2184,6 @@
           "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.2/mydouyin-ios-0.4.2-unsigned.ipa",
           "localizedDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.2 (embedded app version 0.4.2). Requires iOS 17.0 or later.",
           "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.4.1",
-          "date": "2026-12-17T04:22:15Z",
-          "size": 19113654,
-          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.1/mydouyin-ios-0.4.1-unsigned.ipa",
-          "localizedDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.1 (embedded app version 0.4.1). Requires iOS 17.0 or later.",
-          "minOSVersion": "17.0"
         }
       ]
     },
@@ -2193,13 +2201,21 @@
         "privacy": []
       },
       "screenshots": [],
-      "version": "2.2.0",
-      "versionDate": "2026-12-20T14:23:25Z",
-      "versionDescription": "Automatically tracked IPA from ccch1mneyyy/dsh-Go, upstream release v2.2.0 (embedded app version 2.2.0). Requires iOS 15.0 or later.",
-      "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.2.0/dsh-go-2.2.0-ios-unsigned.ipa",
-      "size": 171337977,
+      "version": "2.3.0",
+      "versionDate": "2026-12-22T17:28:23Z",
+      "versionDescription": "Automatically tracked IPA from ccch1mneyyy/dsh-Go, upstream release v2.3.0 (embedded app version 2.3.0). Requires iOS 15.0 or later.",
+      "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.3.0/dsh-go-2.3.0-ios-unsigned.ipa",
+      "size": 171934776,
       "minOSVersion": "15.0",
       "versions": [
+        {
+          "version": "2.3.0",
+          "date": "2026-12-22T17:28:23Z",
+          "size": 171934776,
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.3.0/dsh-go-2.3.0-ios-unsigned.ipa",
+          "localizedDescription": "Automatically tracked IPA from ccch1mneyyy/dsh-Go, upstream release v2.3.0 (embedded app version 2.3.0). Requires iOS 15.0 or later.",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "2.2.0",
           "date": "2026-12-20T14:23:25Z",
@@ -2236,6 +2252,36 @@
     }
   ],
   "news": [
+    {
+      "title": "Upstream update: GestaltX 1.2.4",
+      "identifier": "auto-huami1314-GestaltX-922966503",
+      "caption": "Detected official release v1.2.4 from huami1314/GestaltX. The IPA reports app version 1.2.4 and requires iOS 26.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-22T17:32:00Z",
+      "tintColor": "4455AA",
+      "imageURL": "https://github.com/huami1314.png",
+      "notify": true,
+      "url": "https://github.com/huami1314/GestaltX/releases/tag/v1.2.4"
+    },
+    {
+      "title": "Upstream update: MyDouyin 0.4.12",
+      "identifier": "auto-margbug01-MyDouyin-922883841",
+      "caption": "Detected official release mobile-v0.4.12 from margbug01/MyDouyin. The IPA reports app version 0.4.12 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-22T17:15:35Z",
+      "tintColor": "4455AA",
+      "imageURL": "https://github.com/margbug01.png",
+      "notify": true,
+      "url": "https://github.com/margbug01/MyDouyin/releases/tag/mobile-v0.4.12"
+    },
+    {
+      "title": "Upstream update: DSH Go 2.3.0",
+      "identifier": "auto-ccch1mneyyy-dsh-Go-922941767",
+      "caption": "Detected official release v2.3.0 from ccch1mneyyy/dsh-Go. The IPA reports app version 2.3.0 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-22T17:28:23Z",
+      "tintColor": "4455AA",
+      "imageURL": "https://github.com/ccch1mneyyy.png",
+      "notify": true,
+      "url": "https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v2.3.0"
+    },
     {
       "title": "Upstream update: Provenance Alpha 3.4.0",
       "identifier": "auto-Provenance-Emu-Provenance-920627500",
@@ -2505,36 +2551,6 @@
       "imageURL": "https://github.com/ccch1mneyyy.png",
       "notify": true,
       "url": "https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v2.1.1"
-    },
-    {
-      "title": "Upstream update: Provenance Alpha 3.4.0",
-      "identifier": "auto-Provenance-Emu-Provenance-899789093",
-      "caption": "Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
-      "date": "2026-12-18T06:53:17Z",
-      "tintColor": "6E5CE6",
-      "imageURL": "https://github.com/Provenance-Emu.png",
-      "notify": true,
-      "url": "https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"
-    },
-    {
-      "title": "Upstream update: MyDouyin 0.4.4",
-      "identifier": "auto-margbug01-MyDouyin-900990699",
-      "caption": "Detected official release mobile-v0.4.4 from margbug01/MyDouyin. The IPA reports app version 0.4.4 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-12-18T12:24:58Z",
-      "tintColor": "4455AA",
-      "imageURL": "https://github.com/margbug01.png",
-      "notify": true,
-      "url": "https://github.com/margbug01/MyDouyin/releases/tag/mobile-v0.4.4"
-    },
-    {
-      "title": "Upstream update: Provenance Alpha 3.4.0",
-      "identifier": "auto-Provenance-Emu-Provenance-899441734",
-      "caption": "Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
-      "date": "2026-12-18T05:03:24Z",
-      "tintColor": "6E5CE6",
-      "imageURL": "https://github.com/Provenance-Emu.png",
-      "notify": true,
-      "url": "https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"
     }
   ],
   "headerURL": "https://kb01111.github.io/Sideload-Sources/assets/og-image.png"
