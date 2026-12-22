@@ -874,13 +874,29 @@
       "iconURL": "https://github.com/mrdrvt99.png",
       "tintColor": "FF0000",
       "category": "entertainment",
-      "size": 157838184,
-      "version": "21.50.4",
-      "versionDate": "2026-12-21T14:23:55Z",
-      "versionDescription": "YouProEXTRA / YouTubePlus ytl-ipa7 on YouTube 21.50.4. Requires iOS 17.0 or later.",
-      "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa7/YouTubePlus_21.50.4_6.0.3.ipa",
+      "size": 158453359,
+      "version": "21.51.1",
+      "versionDate": "2026-12-21T19:12:09Z",
+      "versionDescription": "YouProEXTRA / YouTubePlus ytl-ipa7 on YouTube 21.51.1. Requires iOS 17.0 or later.",
+      "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa7/YouTubePlus_21.51.1_6.0.3.ipa",
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "21.51.1",
+          "date": "2026-12-21T19:12:09Z",
+          "size": 158453359,
+          "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa7/YouTubePlus_21.51.1_6.0.3.ipa",
+          "localizedDescription": "YouProEXTRA / YouTubePlus ytl-ipa7 on YouTube 21.51.1. Requires iOS 17.0 or later.",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.3.0",
+          "date": "2026-12-21T20:15:04Z",
+          "size": 146933347,
+          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.3.0/YTKACE_1.3.0_YouTube_21.51.1.ipa",
+          "localizedDescription": "YTKACE v1.3.0 on YouTube 21.51.1. Requires iOS 17.0 or later.",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "21.50.4",
           "date": "2026-12-21T14:23:55Z",
@@ -928,22 +944,6 @@
           "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa6/YouTubePlus_21.33.6_6.0.1.ipa",
           "localizedDescription": "YouProEXTRA / YouTubePlus ytl-ipa6 on YouTube 21.33.6. Requires iOS 16.0 or later.",
           "minOSVersion": "16.0"
-        },
-        {
-          "version": "21.47.6",
-          "date": "2026-12-02T20:50:50Z",
-          "size": 154843952,
-          "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa7/YouTubePlus_21.47.6_6.0.1.ipa",
-          "localizedDescription": "YouProEXTRA / YouTubePlus ytl-ipa7 on YouTube 21.47.6. Requires iOS 17.0 or later.",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.2.0",
-          "date": "2026-12-02T17:35:52Z",
-          "size": 143520669,
-          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.2.0/YTKACE_1.2.0_YouTube_21.47.6.ipa",
-          "localizedDescription": "YTKACE v1.2.0 on YouTube 21.47.6. Requires iOS 17.0 or later.",
-          "minOSVersion": "17.0"
         }
       ],
       "appPermissions": {
@@ -2237,6 +2237,26 @@
   ],
   "news": [
     {
+      "title": "Upstream update: YouProEXTRA 21.51.1",
+      "identifier": "auto-mrdrvt99-YouProEXTRA-917429290",
+      "caption": "Detected official release ytl-ipa7 from mrdrvt99/YouProEXTRA. The IPA reports app version 21.51.1 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-21T19:12:09Z",
+      "tintColor": "FF0000",
+      "imageURL": "https://github.com/mrdrvt99.png",
+      "notify": true,
+      "url": "https://github.com/mrdrvt99/YouProEXTRA/releases/tag/ytl-ipa7"
+    },
+    {
+      "title": "Upstream update: YTKACE 1.3.0",
+      "identifier": "auto-itzzace-ytkace-917689703",
+      "caption": "Detected official release v1.3.0 from itzzace/ytkace. The IPA reports app version 1.3.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-21T20:15:04Z",
+      "tintColor": "FF0000",
+      "imageURL": "https://github.com/mrdrvt99.png",
+      "notify": true,
+      "url": "https://github.com/itzzace/ytkace/releases/tag/v1.3.0"
+    },
+    {
       "title": "Upstream update: YouProEXTRA 21.50.4",
       "identifier": "auto-mrdrvt99-YouProEXTRA-916181265",
       "caption": "Detected official release ytl-ipa7 from mrdrvt99/YouProEXTRA. The IPA reports app version 21.50.4 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
@@ -2515,26 +2535,6 @@
       "imageURL": "https://github.com/margbug01.png",
       "notify": true,
       "url": "https://github.com/margbug01/MyDouyin/releases/tag/mobile-v0.4.3"
-    },
-    {
-      "title": "New automatically discovered app: DSH Go",
-      "identifier": "discovery-ccch1mneyyy-dsh-go",
-      "caption": "Added from ccch1mneyyy/dsh-Go after it met the repository and release filters (61838 GitHub stars). The embedded app version is 2.1.0 and requires iOS 15.0. This is an automated discovery, not a security audit.",
-      "date": "2026-12-17T08:08:35Z",
-      "tintColor": "4455AA",
-      "imageURL": "https://github.com/ccch1mneyyy.png",
-      "notify": false,
-      "url": "https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v2.1.0"
-    },
-    {
-      "title": "Upstream update: NeoFreeBird 6.12.0",
-      "identifier": "auto-NeoFreeBird-app-897300198",
-      "caption": "Detected official release v6.12.0 from NeoFreeBird/app. The IPA reports app version 6.12.0 and requires iOS 15.4. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-12-17T18:54:31Z",
-      "tintColor": "1DA1F2",
-      "imageURL": "https://github.com/BandarHL.png",
-      "notify": true,
-      "url": "https://github.com/NeoFreeBird/app/releases/tag/v6.12.0"
     }
   ],
   "headerURL": "https://kb01111.github.io/Sideload-Sources/assets/og-image.png"
