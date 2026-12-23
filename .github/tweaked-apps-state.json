@@ -1,14 +1,14 @@
 {
   "projects": {
     "gunnerkidBT/TwitchAdBlock": {
-      "releaseId": 490126777,
-      "tag": "v32.5-0.1.38",
-      "assetId": 911183517,
-      "assetUpdatedAt": "2026-12-20T15:05:54Z",
+      "releaseId": 494042177,
+      "tag": "v32.5-0.1.39",
+      "assetId": 925905105,
+      "assetUpdatedAt": "2026-12-23T05:07:47Z",
       "version": "32.5",
       "minOSVersion": "16.4",
-      "size": 189386052,
-      "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.5-0.1.38/tv.twitch-32.5-TwitchAdBlock-0.1.38-no-plugins.ipa"
+      "size": 189401634,
+      "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.5-0.1.39/tv.twitch-32.5-TwitchAdBlock-0.1.39-no-plugins.ipa"
     },
     "marioparaschiv/unbound": {
       "releaseId": 459833691,
@@ -415,13 +415,13 @@
       "downloadURL": "https://github.com/BandarHL/BHInstagram/releases/download/1.2/bhinsta_sideloaded.ipa"
     },
     "Provenance-Emu/Provenance#alpha": {
-      "releaseId": 493735342,
+      "releaseId": 493808761,
       "tag": "alpha",
-      "assetId": 924584447,
-      "assetUpdatedAt": "2026-12-22T23:40:29Z",
+      "assetId": 924835884,
+      "assetUpdatedAt": "2026-12-23T00:42:31Z",
       "version": "3.4.0",
       "minOSVersion": "17.0",
-      "size": 827126540,
+      "size": 827215558,
       "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa"
     },
     "utmapp/UTM#hv": {

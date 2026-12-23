@@ -87,17 +87,17 @@
       "iconURL": "https://github.com/Provenance-Emu.png",
       "tintColor": "6E5CE6",
       "category": "games",
-      "size": 827126540,
+      "size": 827215558,
       "version": "3.4.0",
-      "versionDate": "2026-12-22T23:41:40Z",
+      "versionDate": "2026-12-23T00:42:54Z",
       "versionDescription": "Provenance Alpha upstream release alpha; embedded app version 3.4.0. Requires iOS 17.0 or later.",
       "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
       "minOSVersion": "17.0",
       "versions": [
         {
           "version": "3.4.0",
-          "date": "2026-12-22T23:41:40Z",
-          "size": 827126540,
+          "date": "2026-12-23T00:42:54Z",
+          "size": 827215558,
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
           "localizedDescription": "Provenance Alpha upstream release alpha; embedded app version 3.4.0. Requires iOS 17.0 or later.",
           "minOSVersion": "17.0"
@@ -1248,18 +1248,18 @@
       },
       "screenshots": [],
       "version": "32.5",
-      "versionDate": "2026-12-20T15:05:55Z",
-      "versionDescription": "TwitchAdBlock fork v32.5-0.1.38; bundled Twitch 32.5. No-plugins IPA. Requires iOS 16.4 or later.",
-      "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.5-0.1.38/tv.twitch-32.5-TwitchAdBlock-0.1.38-no-plugins.ipa",
-      "size": 189386052,
+      "versionDate": "2026-12-23T05:07:47Z",
+      "versionDescription": "TwitchAdBlock fork v32.5-0.1.39; bundled Twitch 32.5. No-plugins IPA. Requires iOS 16.4 or later.",
+      "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.5-0.1.39/tv.twitch-32.5-TwitchAdBlock-0.1.39-no-plugins.ipa",
+      "size": 189401634,
       "minOSVersion": "16.4",
       "versions": [
         {
           "version": "32.5",
-          "date": "2026-12-20T15:05:55Z",
-          "size": 189386052,
-          "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.5-0.1.38/tv.twitch-32.5-TwitchAdBlock-0.1.38-no-plugins.ipa",
-          "localizedDescription": "TwitchAdBlock fork v32.5-0.1.38; bundled Twitch 32.5. No-plugins IPA. Requires iOS 16.4 or later.",
+          "date": "2026-12-23T05:07:47Z",
+          "size": 189401634,
+          "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.5-0.1.39/tv.twitch-32.5-TwitchAdBlock-0.1.39-no-plugins.ipa",
+          "localizedDescription": "TwitchAdBlock fork v32.5-0.1.39; bundled Twitch 32.5. No-plugins IPA. Requires iOS 16.4 or later.",
           "minOSVersion": "16.4"
         },
         {
@@ -2270,6 +2270,26 @@
   "news": [
     {
       "title": "Upstream update: Provenance Alpha 3.4.0",
+      "identifier": "auto-Provenance-Emu-Provenance-924835884",
+      "caption": "Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
+      "date": "2026-12-23T00:42:54Z",
+      "tintColor": "6E5CE6",
+      "imageURL": "https://github.com/Provenance-Emu.png",
+      "notify": true,
+      "url": "https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"
+    },
+    {
+      "title": "Upstream update: TwitchMods 32.5",
+      "identifier": "auto-gunnerkidBT-TwitchAdBlock-925905105",
+      "caption": "Detected official release v32.5-0.1.39 from gunnerkidBT/TwitchAdBlock. The IPA reports app version 32.5 and requires iOS 16.4. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
+      "date": "2026-12-23T05:07:47Z",
+      "tintColor": "9146FF",
+      "imageURL": "https://github.com/gunnerkidBT.png",
+      "notify": true,
+      "url": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/tag/v32.5-0.1.39"
+    },
+    {
+      "title": "Upstream update: Provenance Alpha 3.4.0",
       "identifier": "auto-Provenance-Emu-Provenance-924584447",
       "caption": "Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
       "date": "2026-12-22T23:41:40Z",
@@ -2547,26 +2567,6 @@
       "imageURL": "https://github.com/Provenance-Emu.png",
       "notify": true,
       "url": "https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"
-    },
-    {
-      "title": "Upstream update: MusicDL 1.1.11",
-      "identifier": "auto-guohuiyuan-go-music-dl-905498310",
-      "caption": "Detected official release v1.1.11 from guohuiyuan/go-music-dl. The IPA reports app version 1.1.11 and requires iOS 13.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-12-19T10:30:03Z",
-      "tintColor": "4455AA",
-      "imageURL": "https://raw.githubusercontent.com/guohuiyuan/go-music-dl/main/internal/web/templates/static/images/icon.png",
-      "notify": true,
-      "url": "https://github.com/guohuiyuan/go-music-dl/releases/tag/v1.1.11"
-    },
-    {
-      "title": "Upstream update: MyDouyin 0.4.5",
-      "identifier": "auto-margbug01-MyDouyin-905131163",
-      "caption": "Detected official release mobile-v0.4.5 from margbug01/MyDouyin. The IPA reports app version 0.4.5 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-12-19T08:40:20Z",
-      "tintColor": "4455AA",
-      "imageURL": "https://github.com/margbug01.png",
-      "notify": true,
-      "url": "https://github.com/margbug01/MyDouyin/releases/tag/mobile-v0.4.5"
     }
   ],
   "headerURL": "https://kb01111.github.io/Sideload-Sources/assets/og-image.png"
