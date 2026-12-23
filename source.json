@@ -87,17 +87,17 @@
       "iconURL": "https://github.com/Provenance-Emu.png",
       "tintColor": "6E5CE6",
       "category": "games",
-      "size": 827215558,
+      "size": 827364817,
       "version": "3.4.0",
-      "versionDate": "2026-12-23T00:42:54Z",
+      "versionDate": "2026-12-23T09:14:32Z",
       "versionDescription": "Provenance Alpha upstream release alpha; embedded app version 3.4.0. Requires iOS 17.0 or later.",
       "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
       "minOSVersion": "17.0",
       "versions": [
         {
           "version": "3.4.0",
-          "date": "2026-12-23T00:42:54Z",
-          "size": 827215558,
+          "date": "2026-12-23T09:14:32Z",
+          "size": 827364817,
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
           "localizedDescription": "Provenance Alpha upstream release alpha; embedded app version 3.4.0. Requires iOS 17.0 or later.",
           "minOSVersion": "17.0"
@@ -1365,13 +1365,21 @@
         "privacy": []
       },
       "screenshots": [],
-      "version": "1.1.11",
-      "versionDate": "2026-12-19T10:30:03Z",
-      "versionDescription": "Automatically tracked IPA from guohuiyuan/go-music-dl, upstream release v1.1.11 (embedded app version 1.1.11). Requires iOS 13.0 or later.",
-      "downloadURL": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.11/music-dl-ios-unsigned.ipa",
-      "size": 15677617,
+      "version": "1.1.12",
+      "versionDate": "2026-12-23T12:25:38Z",
+      "versionDescription": "Automatically tracked IPA from guohuiyuan/go-music-dl, upstream release v1.1.12 (embedded app version 1.1.12). Requires iOS 13.0 or later.",
+      "downloadURL": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.12/music-dl-ios-unsigned.ipa",
+      "size": 15698189,
       "minOSVersion": "13.0",
       "versions": [
+        {
+          "version": "1.1.12",
+          "date": "2026-12-23T12:25:38Z",
+          "size": 15698189,
+          "downloadURL": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.12/music-dl-ios-unsigned.ipa",
+          "localizedDescription": "Automatically tracked IPA from guohuiyuan/go-music-dl, upstream release v1.1.12 (embedded app version 1.1.12). Requires iOS 13.0 or later.",
+          "minOSVersion": "13.0"
+        },
         {
           "version": "1.1.11",
           "date": "2026-12-19T10:30:03Z",
@@ -1676,13 +1684,21 @@
         "privacy": []
       },
       "screenshots": [],
-      "version": "3.1.4",
-      "versionDate": "2026-12-14T03:13:46Z",
-      "versionDescription": "Breeze upstream release v3.1.4; embedded app version 3.1.4. Requires iOS 15.0 or later.",
-      "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.4/Breeze-iOS-v3.1.4.ipa",
-      "size": 29177806,
+      "version": "3.1.5",
+      "versionDate": "2026-12-23T10:23:15Z",
+      "versionDescription": "Breeze upstream release v3.1.5; embedded app version 3.1.5. Requires iOS 15.0 or later.",
+      "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.5/Breeze-iOS-v3.1.5.ipa",
+      "size": 29619872,
       "minOSVersion": "15.0",
       "versions": [
+        {
+          "version": "3.1.5",
+          "date": "2026-12-23T10:23:15Z",
+          "size": 29619872,
+          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.5/Breeze-iOS-v3.1.5.ipa",
+          "localizedDescription": "Breeze upstream release v3.1.5; embedded app version 3.1.5. Requires iOS 15.0 or later.",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "3.1.4",
           "date": "2026-12-14T03:13:46Z",
@@ -2114,13 +2130,21 @@
         "privacy": []
       },
       "screenshots": [],
-      "version": "0.4.12",
-      "versionDate": "2026-12-22T17:15:35Z",
-      "versionDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.12 (embedded app version 0.4.12). Requires iOS 15.0 or later.",
-      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.12/mydouyin-ios-0.4.12-unsigned.ipa",
-      "size": 17582469,
+      "version": "0.4.13",
+      "versionDate": "2026-12-23T09:22:50Z",
+      "versionDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.13 (embedded app version 0.4.13). Requires iOS 15.0 or later.",
+      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.13/mydouyin-ios-0.4.13-unsigned.ipa",
+      "size": 17674596,
       "minOSVersion": "15.0",
       "versions": [
+        {
+          "version": "0.4.13",
+          "date": "2026-12-23T09:22:50Z",
+          "size": 17674596,
+          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.13/mydouyin-ios-0.4.13-unsigned.ipa",
+          "localizedDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.13 (embedded app version 0.4.13). Requires iOS 15.0 or later.",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.4.12",
           "date": "2026-12-22T17:15:35Z",
@@ -2192,14 +2216,6 @@
           "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.3/mydouyin-ios-0.4.3-unsigned.ipa",
           "localizedDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.3 (embedded app version 0.4.3). Requires iOS 17.0 or later.",
           "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.4.2",
-          "date": "2026-12-17T13:50:34Z",
-          "size": 19151008,
-          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.2/mydouyin-ios-0.4.2-unsigned.ipa",
-          "localizedDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.2 (embedded app version 0.4.2). Requires iOS 17.0 or later.",
-          "minOSVersion": "17.0"
         }
       ]
     },
@@ -2268,6 +2284,46 @@
     }
   ],
   "news": [
+    {
+      "title": "Upstream update: Provenance Alpha 3.4.0",
+      "identifier": "auto-Provenance-Emu-Provenance-926970302",
+      "caption": "Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
+      "date": "2026-12-23T09:14:32Z",
+      "tintColor": "6E5CE6",
+      "imageURL": "https://github.com/Provenance-Emu.png",
+      "notify": true,
+      "url": "https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"
+    },
+    {
+      "title": "Upstream update: MusicDL 1.1.12",
+      "identifier": "auto-guohuiyuan-go-music-dl-927893850",
+      "caption": "Detected official release v1.1.12 from guohuiyuan/go-music-dl. The IPA reports app version 1.1.12 and requires iOS 13.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-23T12:25:38Z",
+      "tintColor": "4455AA",
+      "imageURL": "https://raw.githubusercontent.com/guohuiyuan/go-music-dl/main/internal/web/templates/static/images/icon.png",
+      "notify": true,
+      "url": "https://github.com/guohuiyuan/go-music-dl/releases/tag/v1.1.12"
+    },
+    {
+      "title": "Upstream update: Breeze 3.1.5",
+      "identifier": "auto-breeze-project-org-Breeze-927305953",
+      "caption": "Detected official release v3.1.5 from breeze-project-org/Breeze. The IPA reports app version 3.1.5 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-23T10:23:15Z",
+      "tintColor": "FF9F0A",
+      "imageURL": "https://github.com/breeze-project-org.png",
+      "notify": true,
+      "url": "https://github.com/breeze-project-org/Breeze/releases/tag/v3.1.5"
+    },
+    {
+      "title": "Upstream update: MyDouyin 0.4.13",
+      "identifier": "auto-margbug01-MyDouyin-927014927",
+      "caption": "Detected official release mobile-v0.4.13 from margbug01/MyDouyin. The IPA reports app version 0.4.13 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-23T09:22:50Z",
+      "tintColor": "4455AA",
+      "imageURL": "https://github.com/margbug01.png",
+      "notify": true,
+      "url": "https://github.com/margbug01/MyDouyin/releases/tag/mobile-v0.4.13"
+    },
     {
       "title": "Upstream update: Provenance Alpha 3.4.0",
       "identifier": "auto-Provenance-Emu-Provenance-924835884",
@@ -2527,46 +2583,6 @@
       "imageURL": "https://raw.githubusercontent.com/ahalotaibi/IPA-Watch/v1.3.1/ios/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "notify": true,
       "url": "https://github.com/ahalotaibi/IPA-Watch/releases/tag/v1.3.7"
-    },
-    {
-      "title": "Upstream update: Provenance Alpha 3.4.0",
-      "identifier": "auto-Provenance-Emu-Provenance-909338822",
-      "caption": "Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
-      "date": "2026-12-20T06:18:52Z",
-      "tintColor": "6E5CE6",
-      "imageURL": "https://github.com/Provenance-Emu.png",
-      "notify": true,
-      "url": "https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"
-    },
-    {
-      "title": "Upstream update: Provenance Alpha 3.4.0",
-      "identifier": "auto-Provenance-Emu-Provenance-908723334",
-      "caption": "Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
-      "date": "2026-12-20T02:39:07Z",
-      "tintColor": "6E5CE6",
-      "imageURL": "https://github.com/Provenance-Emu.png",
-      "notify": true,
-      "url": "https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"
-    },
-    {
-      "title": "Upstream update: MyDouyin 0.4.6",
-      "identifier": "auto-margbug01-MyDouyin-907052589",
-      "caption": "Detected official release mobile-v0.4.6 from margbug01/MyDouyin. The IPA reports app version 0.4.6 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-12-19T17:53:46Z",
-      "tintColor": "4455AA",
-      "imageURL": "https://github.com/margbug01.png",
-      "notify": true,
-      "url": "https://github.com/margbug01/MyDouyin/releases/tag/mobile-v0.4.6"
-    },
-    {
-      "title": "Upstream update: Provenance Alpha 3.4.0",
-      "identifier": "auto-Provenance-Emu-Provenance-905848866",
-      "caption": "Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
-      "date": "2026-12-19T12:16:42Z",
-      "tintColor": "6E5CE6",
-      "imageURL": "https://github.com/Provenance-Emu.png",
-      "notify": true,
-      "url": "https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"
     }
   ],
   "headerURL": "https://kb01111.github.io/Sideload-Sources/assets/og-image.png"

@@ -119,8 +119,8 @@ The catalog currently contains **54 entries** across seven categories. Everythin
 | **Entertainment** | | | | |
 | [**AerioTV**](https://kb01111.github.io/Sideload-Sources/apps/aeriotv.html) | IPTV player for user-configured servers and playlists | `1.8.45` | 18.0+ | [jonzey231/AerioTV](https://github.com/jonzey231/AerioTV/releases) |
 | [**Mirarr**](https://kb01111.github.io/Sideload-Sources/apps/mirarr.html) | FOSS movie &amp; TV app — watch movies and TV shows | `3.3.6` | 13.0+ | [mirarr-app/mirarr](https://github.com/mirarr-app/mirarr/releases) |
-| [**MusicDL**](https://kb01111.github.io/Sideload-Sources/apps/musicdl.html) | Multi-source music search and download app | `1.1.11` | 13.0+ | [guohuiyuan/go-music-dl](https://github.com/guohuiyuan/go-music-dl/releases) |
-| [**MyDouyin**](https://kb01111.github.io/Sideload-Sources/apps/mydouyin.html) | Community-maintained iOS app | `0.4.12` | 15.0+ | [margbug01/MyDouyin](https://github.com/margbug01/MyDouyin/releases) |
+| [**MusicDL**](https://kb01111.github.io/Sideload-Sources/apps/musicdl.html) | Multi-source music search and download app | `1.1.12` | 13.0+ | [guohuiyuan/go-music-dl](https://github.com/guohuiyuan/go-music-dl/releases) |
+| [**MyDouyin**](https://kb01111.github.io/Sideload-Sources/apps/mydouyin.html) | Community-maintained iOS app | `0.4.13` | 15.0+ | [margbug01/MyDouyin](https://github.com/margbug01/MyDouyin/releases) |
 | [**TwitchMods**](https://kb01111.github.io/Sideload-Sources/apps/twitchmods.html) | Unofficial Twitch client modification | `32.5` | 16.4+ | [gunnerkidBT/TwitchAdBlock](https://github.com/gunnerkidBT/TwitchAdBlock/releases) |
 | [**Yattee**](https://kb01111.github.io/Sideload-Sources/apps/yattee.html) | Privacy YouTube frontend for iOS/tvOS/macOS (AGPL) | `2.0.0-beta.278` | 18.0+ | [yattee/yattee](https://github.com/yattee/yattee/releases) |
 | [**YouProEXTRA / YTKACE**](https://kb01111.github.io/Sideload-Sources/apps/youproextra-ytkace.html) | Modified YouTube builds; choose a compatible version | `21.51.1` | 17.0+ | [mrdrvt99/YouProEXTRA](https://github.com/mrdrvt99/YouProEXTRA/releases) |
@@ -134,7 +134,7 @@ The catalog currently contains **54 entries** across seven categories. Everythin
 | [**FullGram**](https://kb01111.github.io/Sideload-Sources/apps/fullgram.html) | Unofficial Telegram client — use a secondary account | `13.3-3861` | 15.0+ | [shermanko/FullGram](https://github.com/shermanko/FullGram/releases) |
 | [**Twitter/X Mods (BHTwitter + NeoFreeBird)**](https://kb01111.github.io/Sideload-Sources/apps/twitter-x-mods-bhtwitter-plus-neofreebird.html) | Modified X/Twitter builds with ad blocking and downloads | `6.12.0` | 15.4+ | [NeoFreeBird/app](https://github.com/NeoFreeBird/app/releases) |
 | **Books & reading** | | | | |
-| [**Breeze**](https://kb01111.github.io/Sideload-Sources/apps/breeze.html) | Flutter manga and comic reader with plugin sources | `3.1.4` | 15.0+ | [breeze-project-org/Breeze](https://github.com/breeze-project-org/Breeze/releases) |
+| [**Breeze**](https://kb01111.github.io/Sideload-Sources/apps/breeze.html) | Flutter manga and comic reader with plugin sources | `3.1.5` | 15.0+ | [breeze-project-org/Breeze](https://github.com/breeze-project-org/Breeze/releases) |
 | [**Paperback**](https://kb01111.github.io/Sideload-Sources/apps/paperback.html) | Manga reader — extensions, tracking &amp; downloads | `0.8.11` | 13.0+ | [Paperback-iOS/app](https://github.com/Paperback-iOS/app/releases) |
 <!-- CATALOG:END -->
 
@@ -215,4 +215,4 @@ If this source saved you a search, a broken download or a sketchy mirror, a star
 
 The catalog tooling, documentation and generated metadata in this repository are released under the [MIT License](LICENSE). App packages remain the property of their upstream authors and are governed by their own licenses. This project is not affiliated with Apple, SideStore, AltStore, or any app vendor.
 
-<!-- seo-state:722dfb88a508efc5 -->
+<!-- seo-state:818301d63d74a76e -->
