@@ -5,12 +5,52 @@
   <id>https://kb01111.github.io/Sideload-Sources/feed.xml</id>
   <link href="https://kb01111.github.io/Sideload-Sources/feed.xml" rel="self"/>
   <link href="https://kb01111.github.io/Sideload-Sources/" rel="alternate" type="text/html"/>
-  <updated>2026-12-22T17:32:00Z</updated>
+  <updated>2026-12-23T00:21:01Z</updated>
   <author><name>KB01111</name><uri>https://github.com/KB01111</uri></author>
   <icon>https://kb01111.github.io/Sideload-Sources/assets/og-image.png</icon>
   <logo>https://kb01111.github.io/Sideload-Sources/assets/og-image.png</logo>
   <rights>Catalog metadata under the MIT License; apps remain under their upstream licenses.</rights>
   <generator uri="https://github.com/KB01111/Sideload-Sources">catalog_docs.py</generator>
+  <entry>
+    <title>Upstream update: Provenance Alpha 3.4.0</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-Provenance-Emu-Provenance-924584447</id>
+    <link href="https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"/>
+    <updated>2026-12-22T23:41:40Z</updated>
+    <summary>Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.</summary>
+    <category term="catalog-update"/>
+  </entry>
+  <entry>
+    <title>Upstream update: PPSSPP 20000.2.0</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-hrydgard-ppsspp-923223351</id>
+    <link href="https://github.com/hrydgard/ppsspp/releases/tag/v2.0.2"/>
+    <updated>2026-12-22T18:26:10Z</updated>
+    <summary>Detected official release v2.0.2 from hrydgard/ppsspp. The IPA reports app version 20000.2.0 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
+    <category term="catalog-update"/>
+  </entry>
+  <entry>
+    <title>Upstream update: YTKACE 1.3.1</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-itzzace-ytkace-923334451</id>
+    <link href="https://github.com/itzzace/ytkace/releases/tag/v1.3.1"/>
+    <updated>2026-12-22T18:51:28Z</updated>
+    <summary>Detected official release v1.3.1 from itzzace/ytkace. The IPA reports app version 1.3.1 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
+    <category term="catalog-update"/>
+  </entry>
+  <entry>
+    <title>Upstream update: Reynard Browser 0.26.0</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-minh-ton-reynard-browser-923741316</id>
+    <link href="https://github.com/minh-ton/reynard-browser/releases/tag/0.26.0"/>
+    <updated>2026-12-23T00:21:01Z</updated>
+    <summary>Detected official release 0.26.0 from minh-ton/reynard-browser. The IPA reports app version 0.26.0 and requires iOS 13.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
+    <category term="catalog-update"/>
+  </entry>
+  <entry>
+    <title>Upstream update: S2Arm 0.8.5</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-jhaizhou-ops-S2Arm-923884067</id>
+    <link href="https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.8.5"/>
+    <updated>2026-12-22T21:36:17Z</updated>
+    <summary>Detected official release v0.8.5 from jhaizhou-ops/S2Arm. The IPA reports app version 0.8.5 and requires iOS 18.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
+    <category term="catalog-update"/>
+  </entry>
   <entry>
     <title>Upstream update: GestaltX 1.2.4</title>
     <id>https://kb01111.github.io/Sideload-Sources/news/auto-huami1314-GestaltX-922966503</id>
@@ -209,46 +249,6 @@
     <link href="https://github.com/margbug01/MyDouyin/releases/tag/mobile-v0.4.5"/>
     <updated>2026-12-19T08:40:20Z</updated>
     <summary>Detected official release mobile-v0.4.5 from margbug01/MyDouyin. The IPA reports app version 0.4.5 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
-    <category term="catalog-update"/>
-  </entry>
-  <entry>
-    <title>Upstream update: Provenance Alpha 3.4.0</title>
-    <id>https://kb01111.github.io/Sideload-Sources/news/auto-Provenance-Emu-Provenance-904242074</id>
-    <link href="https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"/>
-    <updated>2026-12-19T03:33:36Z</updated>
-    <summary>Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.</summary>
-    <category term="catalog-update"/>
-  </entry>
-  <entry>
-    <title>Upstream update: DSH Go 2.1.2</title>
-    <id>https://kb01111.github.io/Sideload-Sources/news/auto-ccch1mneyyy-dsh-Go-903801456</id>
-    <link href="https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v2.1.2"/>
-    <updated>2026-12-19T01:00:45Z</updated>
-    <summary>Detected official release v2.1.2 from ccch1mneyyy/dsh-Go. The IPA reports app version 2.1.2 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
-    <category term="catalog-update"/>
-  </entry>
-  <entry>
-    <title>Upstream update: LiveContainer 3.8.16</title>
-    <id>https://kb01111.github.io/Sideload-Sources/news/auto-LiveContainer-LiveContainer-901885540</id>
-    <link href="https://github.com/LiveContainer/LiveContainer/releases/tag/nightly"/>
-    <updated>2026-12-18T16:08:59Z</updated>
-    <summary>Detected official release nightly from LiveContainer/LiveContainer. The IPA reports app version 3.8.16 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
-    <category term="catalog-update"/>
-  </entry>
-  <entry>
-    <title>Upstream update: TwitchMods 32.5</title>
-    <id>https://kb01111.github.io/Sideload-Sources/news/auto-gunnerkidBT-TwitchAdBlock-902350490</id>
-    <link href="https://github.com/gunnerkidBT/TwitchAdBlock/releases/tag/v32.5-0.1.37"/>
-    <updated>2026-12-18T18:03:18Z</updated>
-    <summary>Detected official release v32.5-0.1.37 from gunnerkidBT/TwitchAdBlock. The IPA reports app version 32.5 and requires iOS 16.4. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
-    <category term="catalog-update"/>
-  </entry>
-  <entry>
-    <title>Upstream update: DSH Go 2.1.1</title>
-    <id>https://kb01111.github.io/Sideload-Sources/news/auto-ccch1mneyyy-dsh-Go-901780494</id>
-    <link href="https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v2.1.1"/>
-    <updated>2026-12-18T16:02:48Z</updated>
-    <summary>Detected official release v2.1.1 from ccch1mneyyy/dsh-Go. The IPA reports app version 2.1.1 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
     <category term="catalog-update"/>
   </entry>
 </feed>

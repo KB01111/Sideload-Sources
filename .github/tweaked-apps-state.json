@@ -275,14 +275,14 @@
       "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa7/YouTubePlus_21.51.1_6.0.3.ipa"
     },
     "itzzace/ytkace": {
-      "releaseId": 491794227,
-      "tag": "v1.3.0",
-      "assetId": 917689703,
-      "assetUpdatedAt": "2026-12-21T20:15:03Z",
-      "version": "1.3.0",
+      "releaseId": 493357894,
+      "tag": "v1.3.1",
+      "assetId": 923334451,
+      "assetUpdatedAt": "2026-12-22T18:51:26Z",
+      "version": "1.3.1",
       "minOSVersion": "17.0",
-      "size": 146933347,
-      "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.3.0/YTKACE_1.3.0_YouTube_21.51.1.ipa"
+      "size": 146940564,
+      "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.3.1/YTKACE_1.3.1_YouTube_21.51.1.ipa"
     },
     "sourcelocation/DebToIPA": {
       "releaseId": 80245362,
@@ -375,14 +375,14 @@
       "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.4/Breeze-iOS-v3.1.4.ipa"
     },
     "minh-ton/reynard-browser": {
-      "releaseId": 483426512,
-      "tag": "0.25.1",
-      "assetId": 885705109,
-      "assetUpdatedAt": "2026-12-15T15:13:21Z",
-      "version": "0.25.1",
+      "releaseId": 493478758,
+      "tag": "0.26.0",
+      "assetId": 923741316,
+      "assetUpdatedAt": "2026-12-22T20:21:26Z",
+      "version": "0.26.0",
       "minOSVersion": "13.0",
-      "size": 111138226,
-      "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.25.1/Reynard.ipa"
+      "size": 111340787,
+      "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.26.0/Reynard.ipa"
     },
     "thebaselab/codeapp": {
       "releaseId": 455238606,
@@ -415,13 +415,13 @@
       "downloadURL": "https://github.com/BandarHL/BHInstagram/releases/download/1.2/bhinsta_sideloaded.ipa"
     },
     "Provenance-Emu/Provenance#alpha": {
-      "releaseId": 492524963,
+      "releaseId": 493735342,
       "tag": "alpha",
-      "assetId": 920627500,
-      "assetUpdatedAt": "2026-12-22T09:08:10Z",
+      "assetId": 924584447,
+      "assetUpdatedAt": "2026-12-22T23:40:29Z",
       "version": "3.4.0",
       "minOSVersion": "17.0",
-      "size": 827131559,
+      "size": 827126540,
       "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa"
     },
     "utmapp/UTM#hv": {
@@ -445,14 +445,14 @@
       "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM-SE.ipa"
     },
     "hrydgard/ppsspp": {
-      "releaseId": 485449115,
-      "tag": "v2.0.1",
-      "assetId": 892480313,
-      "assetUpdatedAt": "2026-12-16T21:12:14Z",
-      "version": "20000.1.0",
+      "releaseId": 493302563,
+      "tag": "v2.0.2",
+      "assetId": 923223351,
+      "assetUpdatedAt": "2026-12-22T18:26:10Z",
+      "version": "20000.2.0",
       "minOSVersion": "15.0",
-      "size": 20507061,
-      "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0.1/PPSSPP-iOS-v2.0.1.ipa"
+      "size": 20556282,
+      "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0.2/PPSSPP-iOS-v2.0.2.ipa"
     },
     "team-spotube/spotube#v5": {
       "releaseId": 334734662,
@@ -515,14 +515,14 @@
       "downloadURL": "https://github.com/shermanko/FullGram/releases/download/build-3861/Telegram.ipa"
     },
     "jhaizhou-ops/S2Arm": {
-      "releaseId": 491196853,
-      "tag": "v0.8.4",
-      "assetId": 915825330,
-      "assetUpdatedAt": "2026-12-21T12:47:10Z",
-      "version": "0.8.4",
+      "releaseId": 493519065,
+      "tag": "v0.8.5",
+      "assetId": 923884067,
+      "assetUpdatedAt": "2026-12-22T20:54:47Z",
+      "version": "0.8.5",
       "minOSVersion": "18.0",
-      "size": 76234273,
-      "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.4/S2Arm.ipa"
+      "size": 76236687,
+      "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.5/S2Arm.ipa"
     },
     "flectar/mail": {
       "releaseId": 468443886,

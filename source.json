@@ -87,17 +87,17 @@
       "iconURL": "https://github.com/Provenance-Emu.png",
       "tintColor": "6E5CE6",
       "category": "games",
-      "size": 827131559,
+      "size": 827126540,
       "version": "3.4.0",
-      "versionDate": "2026-12-22T09:08:17Z",
+      "versionDate": "2026-12-22T23:41:40Z",
       "versionDescription": "Provenance Alpha upstream release alpha; embedded app version 3.4.0. Requires iOS 17.0 or later.",
       "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
       "minOSVersion": "17.0",
       "versions": [
         {
           "version": "3.4.0",
-          "date": "2026-12-22T09:08:17Z",
-          "size": 827131559,
+          "date": "2026-12-22T23:41:40Z",
+          "size": 827126540,
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
           "localizedDescription": "Provenance Alpha upstream release alpha; embedded app version 3.4.0. Requires iOS 17.0 or later.",
           "minOSVersion": "17.0"
@@ -196,13 +196,21 @@
       "iconURL": "https://github.com/hrydgard.png",
       "tintColor": "1ABC9C",
       "category": "games",
-      "size": 20507061,
-      "version": "20000.1.0",
-      "versionDate": "2026-12-16T21:12:14Z",
-      "versionDescription": "PPSSPP upstream release v2.0.1; embedded app version 20000.1.0. Requires iOS 15.0 or later.",
-      "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0.1/PPSSPP-iOS-v2.0.1.ipa",
+      "size": 20556282,
+      "version": "20000.2.0",
+      "versionDate": "2026-12-22T18:26:10Z",
+      "versionDescription": "PPSSPP upstream release v2.0.2; embedded app version 20000.2.0. Requires iOS 15.0 or later.",
+      "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0.2/PPSSPP-iOS-v2.0.2.ipa",
       "minOSVersion": "15.0",
       "versions": [
+        {
+          "version": "20000.2.0",
+          "date": "2026-12-22T18:26:10Z",
+          "size": 20556282,
+          "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0.2/PPSSPP-iOS-v2.0.2.ipa",
+          "localizedDescription": "PPSSPP upstream release v2.0.2; embedded app version 20000.2.0. Requires iOS 15.0 or later.",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "20000.1.0",
           "date": "2026-12-16T21:12:14Z",
@@ -890,6 +898,14 @@
           "minOSVersion": "17.0"
         },
         {
+          "version": "1.3.1",
+          "date": "2026-12-22T18:51:28Z",
+          "size": 146940564,
+          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.3.1/YTKACE_1.3.1_YouTube_21.51.1.ipa",
+          "localizedDescription": "YTKACE v1.3.1 on YouTube 21.51.1. Requires iOS 17.0 or later.",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.3.0",
           "date": "2026-12-21T20:15:04Z",
           "size": 146933347,
@@ -911,14 +927,6 @@
           "size": 146182910,
           "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.2.2/YTKACE_1.2.2_YouTube_21.50.4.ipa",
           "localizedDescription": "YTKACE v1.2.2 on YouTube 21.50.4. Requires iOS 17.0 or later.",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.2.1",
-          "date": "2026-12-07T20:38:00Z",
-          "size": 145153499,
-          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.2.1/YTKACE_1.2.1_YouTube_21.49.5.ipa",
-          "localizedDescription": "YTKACE v1.2.1 on YouTube 21.49.5. Requires iOS 17.0 or later.",
           "minOSVersion": "17.0"
         },
         {
@@ -1715,13 +1723,21 @@
         "privacy": []
       },
       "screenshots": [],
-      "version": "0.25.1",
-      "versionDate": "2026-12-15T15:21:21Z",
-      "versionDescription": "Reynard Browser upstream release 0.25.1; embedded app version 0.25.1. Requires iOS 13.0 or later.",
-      "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.25.1/Reynard.ipa",
-      "size": 111138226,
+      "version": "0.26.0",
+      "versionDate": "2026-12-23T00:21:01Z",
+      "versionDescription": "Reynard Browser upstream release 0.26.0; embedded app version 0.26.0. Requires iOS 13.0 or later.",
+      "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.26.0/Reynard.ipa",
+      "size": 111340787,
       "minOSVersion": "13.0",
       "versions": [
+        {
+          "version": "0.26.0",
+          "date": "2026-12-23T00:21:01Z",
+          "size": 111340787,
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.26.0/Reynard.ipa",
+          "localizedDescription": "Reynard Browser upstream release 0.26.0; embedded app version 0.26.0. Requires iOS 13.0 or later.",
+          "minOSVersion": "13.0"
+        },
         {
           "version": "0.25.1",
           "date": "2026-12-15T15:21:21Z",
@@ -1752,14 +1768,6 @@
           "size": 115436884,
           "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.24.2/Reynard.ipa",
           "localizedDescription": "Reynard Browser upstream release 0.24.2; embedded app version 0.24.2. Requires iOS 13.0 or later.",
-          "minOSVersion": "13.0"
-        },
-        {
-          "version": "0.23.3",
-          "date": "2026-11-29T13:40:49Z",
-          "size": 115468532,
-          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.23.3/Reynard.ipa",
-          "localizedDescription": "Reynard Browser upstream release 0.23.3; embedded app version 0.23.3. Requires iOS 13.0 or later.",
           "minOSVersion": "13.0"
         }
       ]
@@ -1902,13 +1910,21 @@
         "privacy": []
       },
       "screenshots": [],
-      "version": "0.8.4",
-      "versionDate": "2026-12-21T13:40:16Z",
-      "versionDescription": "Automatically tracked IPA from jhaizhou-ops/S2Arm, upstream release v0.8.4 (embedded app version 0.8.4). Requires iOS 18.0 or later.",
-      "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.4/S2Arm.ipa",
-      "size": 76234273,
+      "version": "0.8.5",
+      "versionDate": "2026-12-22T21:36:17Z",
+      "versionDescription": "Automatically tracked IPA from jhaizhou-ops/S2Arm, upstream release v0.8.5 (embedded app version 0.8.5). Requires iOS 18.0 or later.",
+      "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.5/S2Arm.ipa",
+      "size": 76236687,
       "minOSVersion": "18.0",
       "versions": [
+        {
+          "version": "0.8.5",
+          "date": "2026-12-22T21:36:17Z",
+          "size": 76236687,
+          "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.5/S2Arm.ipa",
+          "localizedDescription": "Automatically tracked IPA from jhaizhou-ops/S2Arm, upstream release v0.8.5 (embedded app version 0.8.5). Requires iOS 18.0 or later.",
+          "minOSVersion": "18.0"
+        },
         {
           "version": "0.8.4",
           "date": "2026-12-21T13:40:16Z",
@@ -2253,6 +2269,56 @@
   ],
   "news": [
     {
+      "title": "Upstream update: Provenance Alpha 3.4.0",
+      "identifier": "auto-Provenance-Emu-Provenance-924584447",
+      "caption": "Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
+      "date": "2026-12-22T23:41:40Z",
+      "tintColor": "6E5CE6",
+      "imageURL": "https://github.com/Provenance-Emu.png",
+      "notify": true,
+      "url": "https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"
+    },
+    {
+      "title": "Upstream update: PPSSPP 20000.2.0",
+      "identifier": "auto-hrydgard-ppsspp-923223351",
+      "caption": "Detected official release v2.0.2 from hrydgard/ppsspp. The IPA reports app version 20000.2.0 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-22T18:26:10Z",
+      "tintColor": "1ABC9C",
+      "imageURL": "https://github.com/hrydgard.png",
+      "notify": true,
+      "url": "https://github.com/hrydgard/ppsspp/releases/tag/v2.0.2"
+    },
+    {
+      "title": "Upstream update: YTKACE 1.3.1",
+      "identifier": "auto-itzzace-ytkace-923334451",
+      "caption": "Detected official release v1.3.1 from itzzace/ytkace. The IPA reports app version 1.3.1 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-22T18:51:28Z",
+      "tintColor": "FF0000",
+      "imageURL": "https://github.com/mrdrvt99.png",
+      "notify": true,
+      "url": "https://github.com/itzzace/ytkace/releases/tag/v1.3.1"
+    },
+    {
+      "title": "Upstream update: Reynard Browser 0.26.0",
+      "identifier": "auto-minh-ton-reynard-browser-923741316",
+      "caption": "Detected official release 0.26.0 from minh-ton/reynard-browser. The IPA reports app version 0.26.0 and requires iOS 13.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-23T00:21:01Z",
+      "tintColor": "30D158",
+      "imageURL": "https://github.com/minh-ton.png",
+      "notify": true,
+      "url": "https://github.com/minh-ton/reynard-browser/releases/tag/0.26.0"
+    },
+    {
+      "title": "Upstream update: S2Arm 0.8.5",
+      "identifier": "auto-jhaizhou-ops-S2Arm-923884067",
+      "caption": "Detected official release v0.8.5 from jhaizhou-ops/S2Arm. The IPA reports app version 0.8.5 and requires iOS 18.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-22T21:36:17Z",
+      "tintColor": "4455AA",
+      "imageURL": "https://github.com/jhaizhou-ops.png",
+      "notify": true,
+      "url": "https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.8.5"
+    },
+    {
       "title": "Upstream update: GestaltX 1.2.4",
       "identifier": "auto-huami1314-GestaltX-922966503",
       "caption": "Detected official release v1.2.4 from huami1314/GestaltX. The IPA reports app version 1.2.4 and requires iOS 26.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
@@ -2501,56 +2567,6 @@
       "imageURL": "https://github.com/margbug01.png",
       "notify": true,
       "url": "https://github.com/margbug01/MyDouyin/releases/tag/mobile-v0.4.5"
-    },
-    {
-      "title": "Upstream update: Provenance Alpha 3.4.0",
-      "identifier": "auto-Provenance-Emu-Provenance-904242074",
-      "caption": "Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
-      "date": "2026-12-19T03:33:36Z",
-      "tintColor": "6E5CE6",
-      "imageURL": "https://github.com/Provenance-Emu.png",
-      "notify": true,
-      "url": "https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"
-    },
-    {
-      "title": "Upstream update: DSH Go 2.1.2",
-      "identifier": "auto-ccch1mneyyy-dsh-Go-903801456",
-      "caption": "Detected official release v2.1.2 from ccch1mneyyy/dsh-Go. The IPA reports app version 2.1.2 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-12-19T01:00:45Z",
-      "tintColor": "4455AA",
-      "imageURL": "https://github.com/ccch1mneyyy.png",
-      "notify": true,
-      "url": "https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v2.1.2"
-    },
-    {
-      "title": "Upstream update: LiveContainer 3.8.16",
-      "identifier": "auto-LiveContainer-LiveContainer-901885540",
-      "caption": "Detected official release nightly from LiveContainer/LiveContainer. The IPA reports app version 3.8.16 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-12-18T16:08:59Z",
-      "tintColor": "AF52DE",
-      "imageURL": "https://github.com/LiveContainer.png",
-      "notify": true,
-      "url": "https://github.com/LiveContainer/LiveContainer/releases/tag/nightly"
-    },
-    {
-      "title": "Upstream update: TwitchMods 32.5",
-      "identifier": "auto-gunnerkidBT-TwitchAdBlock-902350490",
-      "caption": "Detected official release v32.5-0.1.37 from gunnerkidBT/TwitchAdBlock. The IPA reports app version 32.5 and requires iOS 16.4. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-12-18T18:03:18Z",
-      "tintColor": "9146FF",
-      "imageURL": "https://github.com/gunnerkidBT.png",
-      "notify": true,
-      "url": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/tag/v32.5-0.1.37"
-    },
-    {
-      "title": "Upstream update: DSH Go 2.1.1",
-      "identifier": "auto-ccch1mneyyy-dsh-Go-901780494",
-      "caption": "Detected official release v2.1.1 from ccch1mneyyy/dsh-Go. The IPA reports app version 2.1.1 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-12-18T16:02:48Z",
-      "tintColor": "4455AA",
-      "imageURL": "https://github.com/ccch1mneyyy.png",
-      "notify": true,
-      "url": "https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v2.1.1"
     }
   ],
   "headerURL": "https://kb01111.github.io/Sideload-Sources/assets/og-image.png"
