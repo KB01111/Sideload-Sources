@@ -5,12 +5,44 @@
   <id>https://kb01111.github.io/Sideload-Sources/feed.xml</id>
   <link href="https://kb01111.github.io/Sideload-Sources/feed.xml" rel="self"/>
   <link href="https://kb01111.github.io/Sideload-Sources/" rel="alternate" type="text/html"/>
-  <updated>2026-12-24T00:36:45Z</updated>
+  <updated>2026-12-24T05:23:51Z</updated>
   <author><name>KB01111</name><uri>https://github.com/KB01111</uri></author>
   <icon>https://kb01111.github.io/Sideload-Sources/assets/og-image.png</icon>
   <logo>https://kb01111.github.io/Sideload-Sources/assets/og-image.png</logo>
   <rights>Catalog metadata under the MIT License; apps remain under their upstream licenses.</rights>
   <generator uri="https://github.com/KB01111/Sideload-Sources">catalog_docs.py</generator>
+  <entry>
+    <title>Upstream update: Provenance Alpha 3.4.0</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-Provenance-Emu-Provenance-932214049</id>
+    <link href="https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"/>
+    <updated>2026-12-24T04:02:06Z</updated>
+    <summary>Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.</summary>
+    <category term="catalog-update"/>
+  </entry>
+  <entry>
+    <title>Upstream update: TwinDesk 3.4.1</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-InukaAsith-TwinDesk-931682132</id>
+    <link href="https://github.com/InukaAsith/TwinDesk/releases/tag/v3.4.1"/>
+    <updated>2026-12-24T02:10:38Z</updated>
+    <summary>Detected official release v3.4.1 from InukaAsith/TwinDesk. The IPA reports app version 3.4.1 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
+    <category term="catalog-update"/>
+  </entry>
+  <entry>
+    <title>Upstream update: Madeira 0.3.0</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-willfaust-Madeira-932526465</id>
+    <link href="https://github.com/willfaust/Madeira/releases/tag/v0.3.0"/>
+    <updated>2026-12-24T05:23:51Z</updated>
+    <summary>Detected official release v0.3.0 from willfaust/Madeira. The IPA reports app version 0.3.0 and requires iOS 18.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
+    <category term="catalog-update"/>
+  </entry>
+  <entry>
+    <title>Upstream update: MyDouyin 0.4.14</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-margbug01-MyDouyin-932363860</id>
+    <link href="https://github.com/margbug01/MyDouyin/releases/tag/mobile-v0.4.14"/>
+    <updated>2026-12-24T04:39:41Z</updated>
+    <summary>Detected official release mobile-v0.4.14 from margbug01/MyDouyin. The IPA reports app version 0.4.14 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
+    <category term="catalog-update"/>
+  </entry>
   <entry>
     <title>Upstream update: Provenance Alpha 3.4.0</title>
     <id>https://kb01111.github.io/Sideload-Sources/news/auto-Provenance-Emu-Provenance-931381758</id>
@@ -216,38 +248,6 @@
     <id>https://kb01111.github.io/Sideload-Sources/news/auto-Provenance-Emu-Provenance-915424950</id>
     <link href="https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"/>
     <updated>2026-12-21T11:07:12Z</updated>
-    <summary>Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.</summary>
-    <category term="catalog-update"/>
-  </entry>
-  <entry>
-    <title>Upstream update: MyDouyin 0.4.9</title>
-    <id>https://kb01111.github.io/Sideload-Sources/news/auto-margbug01-MyDouyin-915320696</id>
-    <link href="https://github.com/margbug01/MyDouyin/releases/tag/mobile-v0.4.9"/>
-    <updated>2026-12-21T10:41:26Z</updated>
-    <summary>Detected official release mobile-v0.4.9 from margbug01/MyDouyin. The IPA reports app version 0.4.9 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
-    <category term="catalog-update"/>
-  </entry>
-  <entry>
-    <title>Upstream update: Provenance Alpha 3.4.0</title>
-    <id>https://kb01111.github.io/Sideload-Sources/news/auto-Provenance-Emu-Provenance-914357985</id>
-    <link href="https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"/>
-    <updated>2026-12-21T06:22:36Z</updated>
-    <summary>Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.</summary>
-    <category term="catalog-update"/>
-  </entry>
-  <entry>
-    <title>Upstream update: MyDouyin 0.4.8</title>
-    <id>https://kb01111.github.io/Sideload-Sources/news/auto-margbug01-MyDouyin-914223599</id>
-    <link href="https://github.com/margbug01/MyDouyin/releases/tag/mobile-v0.4.8"/>
-    <updated>2026-12-21T05:43:33Z</updated>
-    <summary>Detected official release mobile-v0.4.8 from margbug01/MyDouyin. The IPA reports app version 0.4.8 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
-    <category term="catalog-update"/>
-  </entry>
-  <entry>
-    <title>Upstream update: Provenance Alpha 3.4.0</title>
-    <id>https://kb01111.github.io/Sideload-Sources/news/auto-Provenance-Emu-Provenance-912998825</id>
-    <link href="https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"/>
-    <updated>2026-12-20T23:20:03Z</updated>
     <summary>Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.</summary>
     <category term="catalog-update"/>
   </entry>

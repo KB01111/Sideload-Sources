@@ -79,7 +79,7 @@ The catalog currently contains **54 entries** across seven categories. Everythin
 | [**Delta**](https://kb01111.github.io/Sideload-Sources/apps/delta.html) | All-in-one retro emulator (NES/SNES/N64/GBA/DS) | `1.6` | 14.0+ | [rileytestut/Delta](https://github.com/rileytestut/Delta/releases) |
 | [**Dolphin (Beta)**](https://kb01111.github.io/Sideload-Sources/apps/dolphin-beta.html) | GameCube and Wii emulator — non-jailbroken Patreon beta | `5.0.0b6` | 14.0+ | [OatmealDome/dolphin-ios](https://github.com/OatmealDome/dolphin-ios/releases) |
 | [**Husk**](https://kb01111.github.io/Sideload-Sources/apps/husk.html) | Run Android on iOS | `3.4` | 15.5+ | [Leviidev/Husk](https://github.com/Leviidev/Husk/releases) |
-| [**Madeira**](https://kb01111.github.io/Sideload-Sources/apps/madeira.html) | Run x86-64 Windows PC games on jailed iOS via FEX-Emu + Wine + DXMT | `0.2.0` | 18.0+ | [willfaust/Madeira](https://github.com/willfaust/Madeira/releases) |
+| [**Madeira**](https://kb01111.github.io/Sideload-Sources/apps/madeira.html) | Run x86-64 Windows PC games on jailed iOS via FEX-Emu + Wine + DXMT | `0.3.0` | 18.0+ | [willfaust/Madeira](https://github.com/willfaust/Madeira/releases) |
 | [**Pocket8**](https://kb01111.github.io/Sideload-Sources/apps/pocket8.html) | Open-source PICO-8 cartridge player for iOS | `2.0.0` | 15.0+ | [jevonlipsey/pico-ios](https://github.com/jevonlipsey/pico-ios/releases) |
 | [**PojavLauncher**](https://kb01111.github.io/Sideload-Sources/apps/pojavlauncher.html) | Minecraft: Java Edition on iOS (Swift/ObjC + Java) | `2.2` | 12.2+ | [PojavLauncherTeam/PojavLauncher_iOS](https://github.com/PojavLauncherTeam/PojavLauncher_iOS/releases) |
 | [**PPSSPP**](https://kb01111.github.io/Sideload-Sources/apps/ppsspp.html) | PSP emulator (iOS, Android, Desktop) | `20000.2.0` | 15.0+ | [hrydgard/ppsspp](https://github.com/hrydgard/ppsspp/releases) |
@@ -107,7 +107,7 @@ The catalog currently contains **54 entries** across seven categories. Everythin
 | [**Reynard Browser**](https://kb01111.github.io/Sideload-Sources/apps/reynard-browser.html) | Gecko-based browser for iOS 13+ | `0.26.1` | 13.0+ | [minh-ton/reynard-browser](https://github.com/minh-ton/reynard-browser/releases) |
 | [**SideInstaller**](https://kb01111.github.io/Sideload-Sources/apps/sideinstaller.html) | Install SideStore on iOS 27, fully on-device | `2.6.0` | 17.4+ | [FrizzleM/SideInstaller](https://github.com/FrizzleM/SideInstaller/releases) |
 | [**SideStore**](https://kb01111.github.io/Sideload-Sources/apps/sidestore.html) | AltStore fork - no AltServer required | `0.7.0-20260911.328+6032424a` | 15.0+ | [SideStore/SideStore](https://github.com/SideStore/SideStore/releases) |
-| [**TwinDesk**](https://kb01111.github.io/Sideload-Sources/apps/twindesk.html) | All your computers and your phone/iPhone, working as one desk. | `3.4.0` | 16.0+ | [InukaAsith/TwinDesk](https://github.com/InukaAsith/TwinDesk/releases) |
+| [**TwinDesk**](https://kb01111.github.io/Sideload-Sources/apps/twindesk.html) | All your computers and your phone/iPhone, working as one desk. | `3.4.1` | 16.0+ | [InukaAsith/TwinDesk](https://github.com/InukaAsith/TwinDesk/releases) |
 | [**UTM SE**](https://kb01111.github.io/Sideload-Sources/apps/utm-se.html) | UTM Slow Edition — no JIT required, App Store compliant | `5.0.9` | 15.0+ | [utmapp/UTM](https://github.com/utmapp/UTM/releases) |
 | [**UTM**](https://kb01111.github.io/Sideload-Sources/apps/utm.html) | Virtual machines for iOS &amp; macOS (QEMU) | `5.0.9` | 15.0+ | [utmapp/UTM](https://github.com/utmapp/UTM/releases) |
 | **Developer tools** | | | | |
@@ -120,7 +120,7 @@ The catalog currently contains **54 entries** across seven categories. Everythin
 | [**AerioTV**](https://kb01111.github.io/Sideload-Sources/apps/aeriotv.html) | IPTV player for user-configured servers and playlists | `1.8.45` | 18.0+ | [jonzey231/AerioTV](https://github.com/jonzey231/AerioTV/releases) |
 | [**Mirarr**](https://kb01111.github.io/Sideload-Sources/apps/mirarr.html) | FOSS movie &amp; TV app — watch movies and TV shows | `3.3.6` | 13.0+ | [mirarr-app/mirarr](https://github.com/mirarr-app/mirarr/releases) |
 | [**MusicDL**](https://kb01111.github.io/Sideload-Sources/apps/musicdl.html) | Multi-source music search and download app | `1.1.12` | 13.0+ | [guohuiyuan/go-music-dl](https://github.com/guohuiyuan/go-music-dl/releases) |
-| [**MyDouyin**](https://kb01111.github.io/Sideload-Sources/apps/mydouyin.html) | Community-maintained iOS app | `0.4.13` | 15.0+ | [margbug01/MyDouyin](https://github.com/margbug01/MyDouyin/releases) |
+| [**MyDouyin**](https://kb01111.github.io/Sideload-Sources/apps/mydouyin.html) | Community-maintained iOS app | `0.4.14` | 15.0+ | [margbug01/MyDouyin](https://github.com/margbug01/MyDouyin/releases) |
 | [**TwitchMods**](https://kb01111.github.io/Sideload-Sources/apps/twitchmods.html) | Unofficial Twitch client modification | `32.5` | 16.4+ | [gunnerkidBT/TwitchAdBlock](https://github.com/gunnerkidBT/TwitchAdBlock/releases) |
 | [**Yattee**](https://kb01111.github.io/Sideload-Sources/apps/yattee.html) | Privacy YouTube frontend for iOS/tvOS/macOS (AGPL) | `2.0.0-beta.278` | 18.0+ | [yattee/yattee](https://github.com/yattee/yattee/releases) |
 | [**YouProEXTRA / YTKACE**](https://kb01111.github.io/Sideload-Sources/apps/youproextra-ytkace.html) | Modified YouTube builds; choose a compatible version | `21.51.1` | 17.0+ | [mrdrvt99/YouProEXTRA](https://github.com/mrdrvt99/YouProEXTRA/releases) |
@@ -215,4 +215,4 @@ If this source saved you a search, a broken download or a sketchy mirror, a star
 
 The catalog tooling, documentation and generated metadata in this repository are released under the [MIT License](LICENSE). App packages remain the property of their upstream authors and are governed by their own licenses. This project is not affiliated with Apple, SideStore, AltStore, or any app vendor.
 
-<!-- seo-state:4ba35a97b2081c28 -->
+<!-- seo-state:437186e60eebdd31 -->
