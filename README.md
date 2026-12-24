@@ -79,7 +79,7 @@ The catalog currently contains **54 entries** across seven categories. Everythin
 | [**Delta**](https://kb01111.github.io/Sideload-Sources/apps/delta.html) | All-in-one retro emulator (NES/SNES/N64/GBA/DS) | `1.6` | 14.0+ | [rileytestut/Delta](https://github.com/rileytestut/Delta/releases) |
 | [**Dolphin (Beta)**](https://kb01111.github.io/Sideload-Sources/apps/dolphin-beta.html) | GameCube and Wii emulator — non-jailbroken Patreon beta | `5.0.0b6` | 14.0+ | [OatmealDome/dolphin-ios](https://github.com/OatmealDome/dolphin-ios/releases) |
 | [**Husk**](https://kb01111.github.io/Sideload-Sources/apps/husk.html) | Run Android on iOS | `3.4` | 15.5+ | [Leviidev/Husk](https://github.com/Leviidev/Husk/releases) |
-| [**Madeira**](https://kb01111.github.io/Sideload-Sources/apps/madeira.html) | Run x86-64 Windows PC games on jailed iOS via FEX-Emu + Wine + DXMT | `0.3.0` | 18.0+ | [willfaust/Madeira](https://github.com/willfaust/Madeira/releases) |
+| [**Madeira**](https://kb01111.github.io/Sideload-Sources/apps/madeira.html) | Run x86-64 Windows PC games on jailed iOS via FEX-Emu + Wine + DXMT | `0.3.3` | 18.0+ | [willfaust/Madeira](https://github.com/willfaust/Madeira/releases) |
 | [**Pocket8**](https://kb01111.github.io/Sideload-Sources/apps/pocket8.html) | Open-source PICO-8 cartridge player for iOS | `2.0.0` | 15.0+ | [jevonlipsey/pico-ios](https://github.com/jevonlipsey/pico-ios/releases) |
 | [**PojavLauncher**](https://kb01111.github.io/Sideload-Sources/apps/pojavlauncher.html) | Minecraft: Java Edition on iOS (Swift/ObjC + Java) | `2.2` | 12.2+ | [PojavLauncherTeam/PojavLauncher_iOS](https://github.com/PojavLauncherTeam/PojavLauncher_iOS/releases) |
 | [**PPSSPP**](https://kb01111.github.io/Sideload-Sources/apps/ppsspp.html) | PSP emulator (iOS, Android, Desktop) | `20000.2.0` | 15.0+ | [hrydgard/ppsspp](https://github.com/hrydgard/ppsspp/releases) |
@@ -97,7 +97,7 @@ The catalog currently contains **54 entries** across seven categories. Everythin
 | [**GestaltX**](https://kb01111.github.io/Sideload-Sources/apps/gestaltx.html) | An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device | `1.2.4` | 26.0+ | [huami1314/GestaltX](https://github.com/huami1314/GestaltX/releases) |
 | [**GuoApp**](https://kb01111.github.io/Sideload-Sources/apps/guoapp.html) | Community-maintained iOS app | `2.0.6` | 15.5+ | [Xanerix/guoapp](https://github.com/Xanerix/guoapp/releases) |
 | [**Henge**](https://kb01111.github.io/Sideload-Sources/apps/henge.html) | Run macOS on iOS and iPadOS | `0.3.0` | 17.0+ | [Leviidev/Henge](https://github.com/Leviidev/Henge/releases) |
-| [**IPA Watch**](https://kb01111.github.io/Sideload-Sources/apps/ipa-watch.html) | Track GitHub releases for sideloaded iOS apps | `1.3.7` | 16.0+ | [ahalotaibi/IPA-Watch](https://github.com/ahalotaibi/IPA-Watch/releases) |
+| [**IPA Watch**](https://kb01111.github.io/Sideload-Sources/apps/ipa-watch.html) | Track GitHub releases for sideloaded iOS apps | `1.3.8` | 16.0+ | [ahalotaibi/IPA-Watch](https://github.com/ahalotaibi/IPA-Watch/releases) |
 | [**iSH**](https://kb01111.github.io/Sideload-Sources/apps/ish.html) | Linux shell on iOS - Alpine via usermode x86 emulation | `1.3.3` | 11.0+ | [ish-app/ish](https://github.com/ish-app/ish/releases) |
 | [**iTorrent**](https://kb01111.github.io/Sideload-Sources/apps/itorrent.html) | Torrent client for iOS 16+ | `2.3.0` | 16.0+ | [XITRIX/iTorrent](https://github.com/XITRIX/iTorrent/releases) |
 | [**LBox**](https://kb01111.github.io/Sideload-Sources/apps/lbox.html) | SwiftUI repo manager for LiveContainer (NEW 2025) | `1.2` | 17.6+ | [Lolendor/LBox](https://github.com/Lolendor/LBox/releases) |
@@ -215,4 +215,4 @@ If this source saved you a search, a broken download or a sketchy mirror, a star
 
 The catalog tooling, documentation and generated metadata in this repository are released under the [MIT License](LICENSE). App packages remain the property of their upstream authors and are governed by their own licenses. This project is not affiliated with Apple, SideStore, AltStore, or any app vendor.
 
-<!-- seo-state:437186e60eebdd31 -->
+<!-- seo-state:9fa90a5dfab04204 -->
