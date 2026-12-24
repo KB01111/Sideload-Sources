@@ -87,17 +87,17 @@
       "iconURL": "https://github.com/Provenance-Emu.png",
       "tintColor": "6E5CE6",
       "category": "games",
-      "size": 826626764,
+      "size": 827341739,
       "version": "3.4.0",
-      "versionDate": "2026-12-24T04:02:06Z",
+      "versionDate": "2026-12-24T14:42:14Z",
       "versionDescription": "Provenance Alpha upstream release alpha; embedded app version 3.4.0. Requires iOS 17.0 or later.",
       "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
       "minOSVersion": "17.0",
       "versions": [
         {
           "version": "3.4.0",
-          "date": "2026-12-24T04:02:06Z",
-          "size": 826626764,
+          "date": "2026-12-24T14:42:14Z",
+          "size": 827341739,
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
           "localizedDescription": "Provenance Alpha upstream release alpha; embedded app version 3.4.0. Requires iOS 17.0 or later.",
           "minOSVersion": "17.0"
@@ -1521,13 +1521,21 @@
         "privacy": []
       },
       "screenshots": [],
-      "version": "0.3.3",
-      "versionDate": "2026-12-24T11:05:15Z",
-      "versionDescription": "Automatically tracked IPA from willfaust/Madeira, upstream release v0.3.3 (embedded app version 0.3.3). Requires iOS 18.0 or later.",
-      "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.3/Madeira-0.3.3.ipa",
-      "size": 413401883,
+      "version": "0.3.4",
+      "versionDate": "2026-12-24T16:41:45Z",
+      "versionDescription": "Automatically tracked IPA from willfaust/Madeira, upstream release v0.3.4 (embedded app version 0.3.4). Requires iOS 18.0 or later.",
+      "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.4/Madeira-0.3.4.ipa",
+      "size": 426374210,
       "minOSVersion": "18.0",
       "versions": [
+        {
+          "version": "0.3.4",
+          "date": "2026-12-24T16:41:45Z",
+          "size": 426374210,
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.4/Madeira-0.3.4.ipa",
+          "localizedDescription": "Automatically tracked IPA from willfaust/Madeira, upstream release v0.3.4 (embedded app version 0.3.4). Requires iOS 18.0 or later.",
+          "minOSVersion": "18.0"
+        },
         {
           "version": "0.3.3",
           "date": "2026-12-24T11:05:15Z",
@@ -2162,13 +2170,21 @@
         "privacy": []
       },
       "screenshots": [],
-      "version": "0.4.14",
-      "versionDate": "2026-12-24T04:39:41Z",
-      "versionDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.14 (embedded app version 0.4.14). Requires iOS 15.0 or later.",
-      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.14/mydouyin-ios-0.4.14-unsigned.ipa",
-      "size": 17778910,
+      "version": "0.4.15",
+      "versionDate": "2026-12-24T14:20:15Z",
+      "versionDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.15 (embedded app version 0.4.15). Requires iOS 15.0 or later.",
+      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.15/mydouyin-ios-0.4.15-unsigned.ipa",
+      "size": 18209190,
       "minOSVersion": "15.0",
       "versions": [
+        {
+          "version": "0.4.15",
+          "date": "2026-12-24T14:20:15Z",
+          "size": 18209190,
+          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.15/mydouyin-ios-0.4.15-unsigned.ipa",
+          "localizedDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.15 (embedded app version 0.4.15). Requires iOS 15.0 or later.",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.4.14",
           "date": "2026-12-24T04:39:41Z",
@@ -2240,14 +2256,6 @@
           "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.5/mydouyin-ios-0.4.5-unsigned.ipa",
           "localizedDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.5 (embedded app version 0.4.5). Requires iOS 17.0 or later.",
           "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.4.4",
-          "date": "2026-12-18T12:24:58Z",
-          "size": 19406503,
-          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.4/mydouyin-ios-0.4.4-unsigned.ipa",
-          "localizedDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.4 (embedded app version 0.4.4). Requires iOS 17.0 or later.",
-          "minOSVersion": "17.0"
         }
       ]
     },
@@ -2316,6 +2324,36 @@
     }
   ],
   "news": [
+    {
+      "title": "Upstream update: Provenance Alpha 3.4.0",
+      "identifier": "auto-Provenance-Emu-Provenance-935015758",
+      "caption": "Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
+      "date": "2026-12-24T14:42:14Z",
+      "tintColor": "6E5CE6",
+      "imageURL": "https://github.com/Provenance-Emu.png",
+      "notify": true,
+      "url": "https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"
+    },
+    {
+      "title": "Upstream update: Madeira 0.3.4",
+      "identifier": "auto-willfaust-Madeira-935318417",
+      "caption": "Detected official release v0.3.4 from willfaust/Madeira. The IPA reports app version 0.3.4 and requires iOS 18.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-24T16:41:45Z",
+      "tintColor": "4455AA",
+      "imageURL": "https://github.com/willfaust.png",
+      "notify": true,
+      "url": "https://github.com/willfaust/Madeira/releases/tag/v0.3.4"
+    },
+    {
+      "title": "Upstream update: MyDouyin 0.4.15",
+      "identifier": "auto-margbug01-MyDouyin-934927287",
+      "caption": "Detected official release mobile-v0.4.15 from margbug01/MyDouyin. The IPA reports app version 0.4.15 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-24T14:20:15Z",
+      "tintColor": "4455AA",
+      "imageURL": "https://github.com/margbug01.png",
+      "notify": true,
+      "url": "https://github.com/margbug01/MyDouyin/releases/tag/mobile-v0.4.15"
+    },
     {
       "title": "Upstream update: TwinDesk 3.4.1",
       "identifier": "auto-InukaAsith-TwinDesk-933208800",
@@ -2585,36 +2623,6 @@
       "imageURL": "https://github.com/Provenance-Emu.png",
       "notify": true,
       "url": "https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"
-    },
-    {
-      "title": "Upstream update: YouProEXTRA 21.51.1",
-      "identifier": "auto-mrdrvt99-YouProEXTRA-917429290",
-      "caption": "Detected official release ytl-ipa7 from mrdrvt99/YouProEXTRA. The IPA reports app version 21.51.1 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-12-21T19:12:09Z",
-      "tintColor": "FF0000",
-      "imageURL": "https://github.com/mrdrvt99.png",
-      "notify": true,
-      "url": "https://github.com/mrdrvt99/YouProEXTRA/releases/tag/ytl-ipa7"
-    },
-    {
-      "title": "Upstream update: YTKACE 1.3.0",
-      "identifier": "auto-itzzace-ytkace-917689703",
-      "caption": "Detected official release v1.3.0 from itzzace/ytkace. The IPA reports app version 1.3.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-12-21T20:15:04Z",
-      "tintColor": "FF0000",
-      "imageURL": "https://github.com/mrdrvt99.png",
-      "notify": true,
-      "url": "https://github.com/itzzace/ytkace/releases/tag/v1.3.0"
-    },
-    {
-      "title": "Upstream update: YouProEXTRA 21.50.4",
-      "identifier": "auto-mrdrvt99-YouProEXTRA-916181265",
-      "caption": "Detected official release ytl-ipa7 from mrdrvt99/YouProEXTRA. The IPA reports app version 21.50.4 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
-      "date": "2026-12-21T14:23:55Z",
-      "tintColor": "FF0000",
-      "imageURL": "https://github.com/mrdrvt99.png",
-      "notify": true,
-      "url": "https://github.com/mrdrvt99/YouProEXTRA/releases/tag/ytl-ipa7"
     }
   ],
   "headerURL": "https://kb01111.github.io/Sideload-Sources/assets/og-image.png"
