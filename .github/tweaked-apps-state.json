@@ -115,14 +115,14 @@
       "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/3.3.0/Provenance-3.3.0-iOS.ipa"
     },
     "jevonlipsey/pico-ios": {
-      "releaseId": 279194886,
-      "tag": "v1.6.2",
-      "assetId": 344512422,
-      "assetUpdatedAt": "2026-01-22T23:32:51Z",
-      "version": "1.6.2",
+      "releaseId": 495418230,
+      "tag": "v2.0.0",
+      "assetId": 931312561,
+      "assetUpdatedAt": "2026-12-24T00:19:38Z",
+      "version": "2.0.0",
       "minOSVersion": "15.0",
-      "size": 19479747,
-      "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v1.6.2/pocket8.ipa"
+      "size": 4912862,
+      "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v2.0.0/pocket8.ipa"
     },
     "XITRIX/iTorrent": {
       "releaseId": 464808928,
@@ -375,14 +375,14 @@
       "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.5/Breeze-iOS-v3.1.5.ipa"
     },
     "minh-ton/reynard-browser": {
-      "releaseId": 493478758,
-      "tag": "0.26.0",
-      "assetId": 923741316,
-      "assetUpdatedAt": "2026-12-22T20:21:26Z",
-      "version": "0.26.0",
+      "releaseId": 495161380,
+      "tag": "0.26.1",
+      "assetId": 930165009,
+      "assetUpdatedAt": "2026-12-23T20:04:03Z",
+      "version": "0.26.1",
       "minOSVersion": "13.0",
-      "size": 111340787,
-      "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.26.0/Reynard.ipa"
+      "size": 111415080,
+      "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.26.1/Reynard.ipa"
     },
     "thebaselab/codeapp": {
       "releaseId": 455238606,
@@ -415,13 +415,13 @@
       "downloadURL": "https://github.com/BandarHL/BHInstagram/releases/download/1.2/bhinsta_sideloaded.ipa"
     },
     "Provenance-Emu/Provenance#alpha": {
-      "releaseId": 495024661,
+      "releaseId": 495431659,
       "tag": "alpha",
-      "assetId": 929647281,
-      "assetUpdatedAt": "2026-12-23T18:15:34Z",
+      "assetId": 931381758,
+      "assetUpdatedAt": "2026-12-24T00:36:30Z",
       "version": "3.4.0",
       "minOSVersion": "17.0",
-      "size": 827380804,
+      "size": 809673103,
       "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa"
     },
     "utmapp/UTM#hv": {

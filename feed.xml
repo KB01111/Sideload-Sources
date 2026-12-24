@@ -5,12 +5,36 @@
   <id>https://kb01111.github.io/Sideload-Sources/feed.xml</id>
   <link href="https://kb01111.github.io/Sideload-Sources/feed.xml" rel="self"/>
   <link href="https://kb01111.github.io/Sideload-Sources/" rel="alternate" type="text/html"/>
-  <updated>2026-12-23T18:15:45Z</updated>
+  <updated>2026-12-24T00:36:45Z</updated>
   <author><name>KB01111</name><uri>https://github.com/KB01111</uri></author>
   <icon>https://kb01111.github.io/Sideload-Sources/assets/og-image.png</icon>
   <logo>https://kb01111.github.io/Sideload-Sources/assets/og-image.png</logo>
   <rights>Catalog metadata under the MIT License; apps remain under their upstream licenses.</rights>
   <generator uri="https://github.com/KB01111/Sideload-Sources">catalog_docs.py</generator>
+  <entry>
+    <title>Upstream update: Provenance Alpha 3.4.0</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-Provenance-Emu-Provenance-931381758</id>
+    <link href="https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"/>
+    <updated>2026-12-24T00:36:45Z</updated>
+    <summary>Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.</summary>
+    <category term="catalog-update"/>
+  </entry>
+  <entry>
+    <title>Upstream update: Pocket8 2.0.0</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-jevonlipsey-pico-ios-931312561</id>
+    <link href="https://github.com/jevonlipsey/pico-ios/releases/tag/v2.0.0"/>
+    <updated>2026-12-24T00:19:39Z</updated>
+    <summary>Detected official release v2.0.0 from jevonlipsey/pico-ios. The IPA reports app version 2.0.0 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
+    <category term="catalog-update"/>
+  </entry>
+  <entry>
+    <title>Upstream update: Reynard Browser 0.26.1</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-minh-ton-reynard-browser-930165009</id>
+    <link href="https://github.com/minh-ton/reynard-browser/releases/tag/0.26.1"/>
+    <updated>2026-12-23T20:09:29Z</updated>
+    <summary>Detected official release 0.26.1 from minh-ton/reynard-browser. The IPA reports app version 0.26.1 and requires iOS 13.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
+    <category term="catalog-update"/>
+  </entry>
   <entry>
     <title>Upstream update: Provenance Alpha 3.4.0</title>
     <id>https://kb01111.github.io/Sideload-Sources/news/auto-Provenance-Emu-Provenance-929647281</id>
@@ -225,30 +249,6 @@
     <link href="https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"/>
     <updated>2026-12-20T23:20:03Z</updated>
     <summary>Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.</summary>
-    <category term="catalog-update"/>
-  </entry>
-  <entry>
-    <title>Upstream update: SideInstaller 2.6.0</title>
-    <id>https://kb01111.github.io/Sideload-Sources/news/auto-FrizzleM-SideInstaller-912078073</id>
-    <link href="https://github.com/FrizzleM/SideInstaller/releases/tag/v2.6.0"/>
-    <updated>2026-12-20T18:52:22Z</updated>
-    <summary>Detected official release v2.6.0 from FrizzleM/SideInstaller. The IPA reports app version 2.6.0 and requires iOS 17.4. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
-    <category term="catalog-update"/>
-  </entry>
-  <entry>
-    <title>Upstream update: TwitchMods 32.5</title>
-    <id>https://kb01111.github.io/Sideload-Sources/news/auto-gunnerkidBT-TwitchAdBlock-911183517</id>
-    <link href="https://github.com/gunnerkidBT/TwitchAdBlock/releases/tag/v32.5-0.1.38"/>
-    <updated>2026-12-20T15:05:55Z</updated>
-    <summary>Detected official release v32.5-0.1.38 from gunnerkidBT/TwitchAdBlock. The IPA reports app version 32.5 and requires iOS 16.4. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.</summary>
-    <category term="catalog-update"/>
-  </entry>
-  <entry>
-    <title>Upstream update: MyDouyin 0.4.7</title>
-    <id>https://kb01111.github.io/Sideload-Sources/news/auto-margbug01-MyDouyin-910594682</id>
-    <link href="https://github.com/margbug01/MyDouyin/releases/tag/mobile-v0.4.7"/>
-    <updated>2026-12-20T12:33:54Z</updated>
-    <summary>Detected official release mobile-v0.4.7 from margbug01/MyDouyin. The IPA reports app version 0.4.7 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
     <category term="catalog-update"/>
   </entry>
 </feed>

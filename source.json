@@ -87,17 +87,17 @@
       "iconURL": "https://github.com/Provenance-Emu.png",
       "tintColor": "6E5CE6",
       "category": "games",
-      "size": 827380804,
+      "size": 809673103,
       "version": "3.4.0",
-      "versionDate": "2026-12-23T18:15:45Z",
+      "versionDate": "2026-12-24T00:36:45Z",
       "versionDescription": "Provenance Alpha upstream release alpha; embedded app version 3.4.0. Requires iOS 17.0 or later.",
       "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
       "minOSVersion": "17.0",
       "versions": [
         {
           "version": "3.4.0",
-          "date": "2026-12-23T18:15:45Z",
-          "size": 827380804,
+          "date": "2026-12-24T00:36:45Z",
+          "size": 809673103,
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
           "localizedDescription": "Provenance Alpha upstream release alpha; embedded app version 3.4.0. Requires iOS 17.0 or later.",
           "minOSVersion": "17.0"
@@ -251,13 +251,21 @@
       "iconURL": "https://github.com/jevonlipsey.png",
       "tintColor": "FF9500",
       "category": "games",
-      "size": 19479747,
-      "version": "1.6.2",
-      "versionDate": "2026-01-22T23:33:34Z",
-      "versionDescription": "Pocket8 upstream release v1.6.2; embedded app version 1.6.2. Requires iOS 15.0 or later.",
-      "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v1.6.2/pocket8.ipa",
+      "size": 4912862,
+      "version": "2.0.0",
+      "versionDate": "2026-12-24T00:19:39Z",
+      "versionDescription": "Pocket8 upstream release v2.0.0; embedded app version 2.0.0. Requires iOS 15.0 or later.",
+      "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v2.0.0/pocket8.ipa",
       "minOSVersion": "15.0",
       "versions": [
+        {
+          "version": "2.0.0",
+          "date": "2026-12-24T00:19:39Z",
+          "size": 4912862,
+          "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v2.0.0/pocket8.ipa",
+          "localizedDescription": "Pocket8 upstream release v2.0.0; embedded app version 2.0.0. Requires iOS 15.0 or later.",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "1.6.2",
           "date": "2026-01-22T23:33:34Z",
@@ -1739,13 +1747,21 @@
         "privacy": []
       },
       "screenshots": [],
-      "version": "0.26.0",
-      "versionDate": "2026-12-23T00:21:01Z",
-      "versionDescription": "Reynard Browser upstream release 0.26.0; embedded app version 0.26.0. Requires iOS 13.0 or later.",
-      "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.26.0/Reynard.ipa",
-      "size": 111340787,
+      "version": "0.26.1",
+      "versionDate": "2026-12-23T20:09:29Z",
+      "versionDescription": "Reynard Browser upstream release 0.26.1; embedded app version 0.26.1. Requires iOS 13.0 or later.",
+      "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.26.1/Reynard.ipa",
+      "size": 111415080,
       "minOSVersion": "13.0",
       "versions": [
+        {
+          "version": "0.26.1",
+          "date": "2026-12-23T20:09:29Z",
+          "size": 111415080,
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.26.1/Reynard.ipa",
+          "localizedDescription": "Reynard Browser upstream release 0.26.1; embedded app version 0.26.1. Requires iOS 13.0 or later.",
+          "minOSVersion": "13.0"
+        },
         {
           "version": "0.26.0",
           "date": "2026-12-23T00:21:01Z",
@@ -1776,14 +1792,6 @@
           "size": 115436079,
           "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.24.3/Reynard.ipa",
           "localizedDescription": "Reynard Browser upstream release 0.24.3; embedded app version 0.24.3. Requires iOS 13.0 or later.",
-          "minOSVersion": "13.0"
-        },
-        {
-          "version": "0.24.2",
-          "date": "2026-12-06T10:07:14Z",
-          "size": 115436884,
-          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.24.2/Reynard.ipa",
-          "localizedDescription": "Reynard Browser upstream release 0.24.2; embedded app version 0.24.2. Requires iOS 13.0 or later.",
           "minOSVersion": "13.0"
         }
       ]
@@ -2286,6 +2294,36 @@
   "news": [
     {
       "title": "Upstream update: Provenance Alpha 3.4.0",
+      "identifier": "auto-Provenance-Emu-Provenance-931381758",
+      "caption": "Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
+      "date": "2026-12-24T00:36:45Z",
+      "tintColor": "6E5CE6",
+      "imageURL": "https://github.com/Provenance-Emu.png",
+      "notify": true,
+      "url": "https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"
+    },
+    {
+      "title": "Upstream update: Pocket8 2.0.0",
+      "identifier": "auto-jevonlipsey-pico-ios-931312561",
+      "caption": "Detected official release v2.0.0 from jevonlipsey/pico-ios. The IPA reports app version 2.0.0 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-24T00:19:39Z",
+      "tintColor": "FF9500",
+      "imageURL": "https://github.com/jevonlipsey.png",
+      "notify": true,
+      "url": "https://github.com/jevonlipsey/pico-ios/releases/tag/v2.0.0"
+    },
+    {
+      "title": "Upstream update: Reynard Browser 0.26.1",
+      "identifier": "auto-minh-ton-reynard-browser-930165009",
+      "caption": "Detected official release 0.26.1 from minh-ton/reynard-browser. The IPA reports app version 0.26.1 and requires iOS 13.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-23T20:09:29Z",
+      "tintColor": "30D158",
+      "imageURL": "https://github.com/minh-ton.png",
+      "notify": true,
+      "url": "https://github.com/minh-ton/reynard-browser/releases/tag/0.26.1"
+    },
+    {
+      "title": "Upstream update: Provenance Alpha 3.4.0",
       "identifier": "auto-Provenance-Emu-Provenance-929647281",
       "caption": "Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
       "date": "2026-12-23T18:15:45Z",
@@ -2553,36 +2591,6 @@
       "imageURL": "https://github.com/Provenance-Emu.png",
       "notify": true,
       "url": "https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"
-    },
-    {
-      "title": "Upstream update: SideInstaller 2.6.0",
-      "identifier": "auto-FrizzleM-SideInstaller-912078073",
-      "caption": "Detected official release v2.6.0 from FrizzleM/SideInstaller. The IPA reports app version 2.6.0 and requires iOS 17.4. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-12-20T18:52:22Z",
-      "tintColor": "00C7BE",
-      "imageURL": "https://github.com/FrizzleM.png",
-      "notify": true,
-      "url": "https://github.com/FrizzleM/SideInstaller/releases/tag/v2.6.0"
-    },
-    {
-      "title": "Upstream update: TwitchMods 32.5",
-      "identifier": "auto-gunnerkidBT-TwitchAdBlock-911183517",
-      "caption": "Detected official release v32.5-0.1.38 from gunnerkidBT/TwitchAdBlock. The IPA reports app version 32.5 and requires iOS 16.4. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
-      "date": "2026-12-20T15:05:55Z",
-      "tintColor": "9146FF",
-      "imageURL": "https://github.com/gunnerkidBT.png",
-      "notify": true,
-      "url": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/tag/v32.5-0.1.38"
-    },
-    {
-      "title": "Upstream update: MyDouyin 0.4.7",
-      "identifier": "auto-margbug01-MyDouyin-910594682",
-      "caption": "Detected official release mobile-v0.4.7 from margbug01/MyDouyin. The IPA reports app version 0.4.7 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-12-20T12:33:54Z",
-      "tintColor": "4455AA",
-      "imageURL": "https://github.com/margbug01.png",
-      "notify": true,
-      "url": "https://github.com/margbug01/MyDouyin/releases/tag/mobile-v0.4.7"
     }
   ],
   "headerURL": "https://kb01111.github.io/Sideload-Sources/assets/og-image.png"
