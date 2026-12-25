@@ -572,6 +572,17 @@
       "minOSVersion": "15.0",
       "size": 171934776,
       "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.3.0/dsh-go-2.3.0-ios-unsigned.ipa"
+    },
+    "cwuom/NeriPlayer": {
+      "releaseId": 496565137,
+      "tag": "NeriPlayer-6b7718877.12250204",
+      "assetId": 936537191,
+      "assetUpdatedAt": "2026-12-24T20:10:53Z",
+      "version": "1.0.0",
+      "minOSVersion": "18.0",
+      "size": 18194029,
+      "downloadURL": "https://github.com/cwuom/NeriPlayer/releases/download/NeriPlayer-6b7718877.12250204/NeriPlayer-iOS-preview-6b7718877.12250204.ipa",
+      "discoveredAt": "2026-12-25T03:26:26.260019Z"
     }
   }
 }

@@ -12,6 +12,14 @@
   <rights>Catalog metadata under the MIT License; apps remain under their upstream licenses.</rights>
   <generator uri="https://github.com/KB01111/Sideload-Sources">catalog_docs.py</generator>
   <entry>
+    <title>New automatically discovered app: NeriPlayer</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/discovery-cwuom-neriplayer</id>
+    <link href="https://github.com/cwuom/NeriPlayer/releases/tag/NeriPlayer-6b7718877.12250204"/>
+    <updated>2026-12-24T20:11:01Z</updated>
+    <summary>Added from cwuom/NeriPlayer after it met the repository and release filters (5188 GitHub stars). The embedded app version is 1.0.0 and requires iOS 18.0. This is an automated discovery, not a security audit.</summary>
+    <category term="catalog-update"/>
+  </entry>
+  <entry>
     <title>Upstream update: Provenance Alpha 3.4.0</title>
     <id>https://kb01111.github.io/Sideload-Sources/news/auto-Provenance-Emu-Provenance-937036112</id>
     <link href="https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"/>
@@ -241,14 +249,6 @@
     <link href="https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.8.5"/>
     <updated>2026-12-22T21:36:17Z</updated>
     <summary>Detected official release v0.8.5 from jhaizhou-ops/S2Arm. The IPA reports app version 0.8.5 and requires iOS 18.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
-    <category term="catalog-update"/>
-  </entry>
-  <entry>
-    <title>Upstream update: GestaltX 1.2.4</title>
-    <id>https://kb01111.github.io/Sideload-Sources/news/auto-huami1314-GestaltX-922966503</id>
-    <link href="https://github.com/huami1314/GestaltX/releases/tag/v1.2.4"/>
-    <updated>2026-12-22T17:32:00Z</updated>
-    <summary>Detected official release v1.2.4 from huami1314/GestaltX. The IPA reports app version 1.2.4 and requires iOS 26.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
     <category term="catalog-update"/>
   </entry>
 </feed>
