@@ -73,14 +73,14 @@
       "discoveredAt": "2026-12-01T17:31:18.074447Z"
     },
     "willfaust/Madeira": {
-      "releaseId": 496302656,
-      "tag": "v0.3.4",
-      "assetId": 935318417,
-      "assetUpdatedAt": "2026-12-24T15:43:18Z",
-      "version": "0.3.4",
+      "releaseId": 496675768,
+      "tag": "v0.3.6",
+      "assetId": 937099185,
+      "assetUpdatedAt": "2026-12-24T22:34:29Z",
+      "version": "0.3.6",
       "minOSVersion": "18.0",
-      "size": 426374210,
-      "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.4/Madeira-0.3.4.ipa"
+      "size": 426678915,
+      "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.6/Madeira-0.3.6.ipa"
     },
     "Xanerix/guoapp": {
       "releaseId": 465793456,
@@ -414,13 +414,13 @@
       "downloadURL": "https://github.com/BandarHL/BHInstagram/releases/download/1.2/bhinsta_sideloaded.ipa"
     },
     "Provenance-Emu/Provenance#alpha": {
-      "releaseId": 496230567,
+      "releaseId": 496663759,
       "tag": "alpha",
-      "assetId": 935015758,
-      "assetUpdatedAt": "2026-12-24T14:38:43Z",
+      "assetId": 937036112,
+      "assetUpdatedAt": "2026-12-24T22:17:19Z",
       "version": "3.4.0",
       "minOSVersion": "17.0",
-      "size": 827341739,
+      "size": 827447590,
       "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa"
     },
     "utmapp/UTM#hv": {
@@ -524,15 +524,14 @@
       "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.5/S2Arm.ipa"
     },
     "flectar/mail": {
-      "releaseId": 468443886,
-      "tag": "v0.1.0-beta.1",
-      "assetId": 829384616,
-      "assetUpdatedAt": "2026-12-03T22:37:50Z",
+      "releaseId": 496163485,
+      "tag": "v0.1.0-beta.2",
+      "assetId": 936621124,
+      "assetUpdatedAt": "2026-12-24T20:31:17Z",
       "version": "0.1.0",
       "minOSVersion": "17.0",
-      "size": 50212147,
-      "downloadURL": "https://github.com/flectar/mail/releases/download/v0.1.0-beta.1/flectar-mail-0.1.0-beta.1-ios-arm64.ipa",
-      "discoveredAt": "2026-12-09T03:32:11.574204Z"
+      "size": 111280352,
+      "downloadURL": "https://github.com/flectar/mail/releases/download/v0.1.0-beta.2/flectar-mail-0.1.0-beta.2-ios-arm64.ipa"
     },
     "huami1314/GestaltX": {
       "releaseId": 493254966,
