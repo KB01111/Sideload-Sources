@@ -5,12 +5,44 @@
   <id>https://kb01111.github.io/Sideload-Sources/feed.xml</id>
   <link href="https://kb01111.github.io/Sideload-Sources/feed.xml" rel="self"/>
   <link href="https://kb01111.github.io/Sideload-Sources/" rel="alternate" type="text/html"/>
-  <updated>2026-12-25T09:44:09Z</updated>
+  <updated>2026-12-25T17:43:26Z</updated>
   <author><name>KB01111</name><uri>https://github.com/KB01111</uri></author>
   <icon>https://kb01111.github.io/Sideload-Sources/assets/og-image.png</icon>
   <logo>https://kb01111.github.io/Sideload-Sources/assets/og-image.png</logo>
   <rights>Catalog metadata under the MIT License; apps remain under their upstream licenses.</rights>
   <generator uri="https://github.com/KB01111/Sideload-Sources">catalog_docs.py</generator>
+  <entry>
+    <title>Upstream update: Spotube 6 6.3.0</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-team-spotube-spotube-941638032</id>
+    <link href="https://github.com/team-spotube/spotube/releases/tag/v6.3.0"/>
+    <updated>2026-12-25T16:44:32Z</updated>
+    <summary>Detected official release v6.3.0 from team-spotube/spotube. The IPA reports app version 6.3.0 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
+    <category term="catalog-update"/>
+  </entry>
+  <entry>
+    <title>Upstream update: Mirarr 3.3.7</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-mirarr-app-mirarr-941909954</id>
+    <link href="https://github.com/mirarr-app/mirarr/releases/tag/3.3.7"/>
+    <updated>2026-12-25T17:43:26Z</updated>
+    <summary>Detected official release 3.3.7 from mirarr-app/mirarr. The IPA reports app version 3.3.7 and requires iOS 13.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
+    <category term="catalog-update"/>
+  </entry>
+  <entry>
+    <title>Upstream update: TwitchMods 32.5</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-gunnerkidBT-TwitchAdBlock-941681459</id>
+    <link href="https://github.com/gunnerkidBT/TwitchAdBlock/releases/tag/v32.5-0.1.40"/>
+    <updated>2026-12-25T16:52:28Z</updated>
+    <summary>Detected official release v32.5-0.1.40 from gunnerkidBT/TwitchAdBlock. The IPA reports app version 32.5 and requires iOS 16.4. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.</summary>
+    <category term="catalog-update"/>
+  </entry>
+  <entry>
+    <title>Upstream update: MyDouyin 0.4.18</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-margbug01-MyDouyin-941580736</id>
+    <link href="https://github.com/margbug01/MyDouyin/releases/tag/mobile-v0.4.18"/>
+    <updated>2026-12-25T16:29:46Z</updated>
+    <summary>Detected official release mobile-v0.4.18 from margbug01/MyDouyin. The IPA reports app version 0.4.18 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
+    <category term="catalog-update"/>
+  </entry>
   <entry>
     <title>Upstream update: TwinDesk 3.4.2</title>
     <id>https://kb01111.github.io/Sideload-Sources/news/auto-InukaAsith-TwinDesk-939393332</id>
@@ -217,38 +249,6 @@
     <link href="https://github.com/guohuiyuan/go-music-dl/releases/tag/v1.1.12"/>
     <updated>2026-12-23T12:25:38Z</updated>
     <summary>Detected official release v1.1.12 from guohuiyuan/go-music-dl. The IPA reports app version 1.1.12 and requires iOS 13.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
-    <category term="catalog-update"/>
-  </entry>
-  <entry>
-    <title>Upstream update: Breeze 3.1.5</title>
-    <id>https://kb01111.github.io/Sideload-Sources/news/auto-breeze-project-org-Breeze-927305953</id>
-    <link href="https://github.com/breeze-project-org/Breeze/releases/tag/v3.1.5"/>
-    <updated>2026-12-23T10:23:15Z</updated>
-    <summary>Detected official release v3.1.5 from breeze-project-org/Breeze. The IPA reports app version 3.1.5 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
-    <category term="catalog-update"/>
-  </entry>
-  <entry>
-    <title>Upstream update: MyDouyin 0.4.13</title>
-    <id>https://kb01111.github.io/Sideload-Sources/news/auto-margbug01-MyDouyin-927014927</id>
-    <link href="https://github.com/margbug01/MyDouyin/releases/tag/mobile-v0.4.13"/>
-    <updated>2026-12-23T09:22:50Z</updated>
-    <summary>Detected official release mobile-v0.4.13 from margbug01/MyDouyin. The IPA reports app version 0.4.13 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
-    <category term="catalog-update"/>
-  </entry>
-  <entry>
-    <title>Upstream update: Provenance Alpha 3.4.0</title>
-    <id>https://kb01111.github.io/Sideload-Sources/news/auto-Provenance-Emu-Provenance-924835884</id>
-    <link href="https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"/>
-    <updated>2026-12-23T00:42:54Z</updated>
-    <summary>Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.</summary>
-    <category term="catalog-update"/>
-  </entry>
-  <entry>
-    <title>Upstream update: TwitchMods 32.5</title>
-    <id>https://kb01111.github.io/Sideload-Sources/news/auto-gunnerkidBT-TwitchAdBlock-925905105</id>
-    <link href="https://github.com/gunnerkidBT/TwitchAdBlock/releases/tag/v32.5-0.1.39"/>
-    <updated>2026-12-23T05:07:47Z</updated>
-    <summary>Detected official release v32.5-0.1.39 from gunnerkidBT/TwitchAdBlock. The IPA reports app version 32.5 and requires iOS 16.4. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.</summary>
     <category term="catalog-update"/>
   </entry>
 </feed>

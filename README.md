@@ -118,16 +118,16 @@ The catalog currently contains **55 entries** across seven categories. Everythin
 | [**StikDebug**](https://kb01111.github.io/Sideload-Sources/apps/stikdebug.html) | On-device debugger &amp; JIT enabler for iOS 17.4+ | `3.4.0` | 17.4+ | [StikDebug/StikDebug](https://github.com/StikDebug/StikDebug/releases) |
 | **Entertainment** | | | | |
 | [**AerioTV**](https://kb01111.github.io/Sideload-Sources/apps/aeriotv.html) | IPTV player for user-configured servers and playlists | `1.8.45` | 18.0+ | [jonzey231/AerioTV](https://github.com/jonzey231/AerioTV/releases) |
-| [**Mirarr**](https://kb01111.github.io/Sideload-Sources/apps/mirarr.html) | FOSS movie &amp; TV app — watch movies and TV shows | `3.3.6` | 13.0+ | [mirarr-app/mirarr](https://github.com/mirarr-app/mirarr/releases) |
+| [**Mirarr**](https://kb01111.github.io/Sideload-Sources/apps/mirarr.html) | FOSS movie &amp; TV app — watch movies and TV shows | `3.3.7` | 13.0+ | [mirarr-app/mirarr](https://github.com/mirarr-app/mirarr/releases) |
 | [**MusicDL**](https://kb01111.github.io/Sideload-Sources/apps/musicdl.html) | Multi-source music search and download app | `1.1.12` | 13.0+ | [guohuiyuan/go-music-dl](https://github.com/guohuiyuan/go-music-dl/releases) |
-| [**MyDouyin**](https://kb01111.github.io/Sideload-Sources/apps/mydouyin.html) | Community-maintained iOS app | `0.4.17` | 15.0+ | [margbug01/MyDouyin](https://github.com/margbug01/MyDouyin/releases) |
+| [**MyDouyin**](https://kb01111.github.io/Sideload-Sources/apps/mydouyin.html) | Community-maintained iOS app | `0.4.18` | 15.0+ | [margbug01/MyDouyin](https://github.com/margbug01/MyDouyin/releases) |
 | [**NeriPlayer**](https://kb01111.github.io/Sideload-Sources/apps/neriplayer.html) | A native Android audio player that combines multi-source streaming, local | `1.0.0` | 18.0+ | [cwuom/NeriPlayer](https://github.com/cwuom/NeriPlayer/releases) |
 | [**TwitchMods**](https://kb01111.github.io/Sideload-Sources/apps/twitchmods.html) | Unofficial Twitch client modification | `32.5` | 16.4+ | [gunnerkidBT/TwitchAdBlock](https://github.com/gunnerkidBT/TwitchAdBlock/releases) |
 | [**Yattee**](https://kb01111.github.io/Sideload-Sources/apps/yattee.html) | Privacy YouTube frontend for iOS/tvOS/macOS (AGPL) | `2.0.0-beta.278` | 18.0+ | [yattee/yattee](https://github.com/yattee/yattee/releases) |
 | [**YouProEXTRA / YTKACE**](https://kb01111.github.io/Sideload-Sources/apps/youproextra-ytkace.html) | Modified YouTube builds; choose a compatible version | `21.51.1` | 17.0+ | [mrdrvt99/YouProEXTRA](https://github.com/mrdrvt99/YouProEXTRA/releases) |
 | **Music** | | | | |
 | [**Spotube 5 (Legacy)**](https://kb01111.github.io/Sideload-Sources/apps/spotube-5-legacy.html) | Open-source music client — legacy 5.x, iOS 14+ | `5.1.2` | 14.0+ | [team-spotube/spotube](https://github.com/team-spotube/spotube/releases) |
-| [**Spotube 6**](https://kb01111.github.io/Sideload-Sources/apps/spotube-6.html) | Open-source music client — current 6.x, iOS 18.2+ | `6.2.0` | 15.0+ | [team-spotube/spotube](https://github.com/team-spotube/spotube/releases) |
+| [**Spotube 6**](https://kb01111.github.io/Sideload-Sources/apps/spotube-6.html) | Open-source music client — current 6.x, iOS 18.2+ | `6.3.0` | 15.0+ | [team-spotube/spotube](https://github.com/team-spotube/spotube/releases) |
 | **Social** | | | | |
 | [**Apollo (Patched)**](https://kb01111.github.io/Sideload-Sources/apps/apollo-patched.html) | Reddit's Apollo — revived with custom API key (tweaked) | `1.15.11-0.1.3` | 15.0+ | [ichitaso/ApolloPatcher](https://github.com/ichitaso/ApolloPatcher/releases) |
 | [**BHInstagram**](https://kb01111.github.io/Sideload-Sources/apps/bhinstagram.html) | Modified Instagram with ad blocking and media downloads (tweaked) | `1.2` | 15.1+ | [BandarHL/BHInstagram](https://github.com/BandarHL/BHInstagram/releases) |
@@ -216,4 +216,4 @@ If this source saved you a search, a broken download or a sketchy mirror, a star
 
 The catalog tooling, documentation and generated metadata in this repository are released under the [MIT License](LICENSE). App packages remain the property of their upstream authors and are governed by their own licenses. This project is not affiliated with Apple, SideStore, AltStore, or any app vendor.
 
-<!-- seo-state:c7fcb2428232699d -->
+<!-- seo-state:e76667ff62cf2047 -->

@@ -602,13 +602,21 @@
       "iconURL": "https://github.com/team-spotube.png",
       "tintColor": "AF52DE",
       "category": "music",
-      "size": 47659467,
-      "version": "6.2.0",
-      "versionDate": "2026-12-08T03:28:41Z",
-      "versionDescription": "Spotube 6 upstream release v6.2.0; embedded app version 6.2.0. Requires iOS 15.0 or later.",
-      "downloadURL": "https://github.com/team-spotube/spotube/releases/download/v6.2.0/Spotube-ios.ipa",
+      "size": 49096748,
+      "version": "6.3.0",
+      "versionDate": "2026-12-25T16:44:32Z",
+      "versionDescription": "Spotube 6 upstream release v6.3.0; embedded app version 6.3.0. Requires iOS 15.0 or later.",
+      "downloadURL": "https://github.com/team-spotube/spotube/releases/download/v6.3.0/Spotube-ios.ipa",
       "minOSVersion": "15.0",
       "versions": [
+        {
+          "version": "6.3.0",
+          "date": "2026-12-25T16:44:32Z",
+          "size": 49096748,
+          "downloadURL": "https://github.com/team-spotube/spotube/releases/download/v6.3.0/Spotube-ios.ipa",
+          "localizedDescription": "Spotube 6 upstream release v6.3.0; embedded app version 6.3.0. Requires iOS 15.0 or later.",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "6.2.0",
           "date": "2026-12-08T03:28:41Z",
@@ -1164,13 +1172,21 @@
       "iconURL": "https://github.com/mirarr-app.png",
       "tintColor": "E50914",
       "category": "entertainment",
-      "size": 11801168,
-      "version": "3.3.6",
-      "versionDate": "2026-12-09T11:35:49Z",
-      "versionDescription": "Mirarr upstream release 3.3.6; embedded app version 3.3.6. Requires iOS 13.0 or later.",
-      "downloadURL": "https://github.com/mirarr-app/mirarr/releases/download/3.3.6/mirarr.ipa",
+      "size": 11873498,
+      "version": "3.3.7",
+      "versionDate": "2026-12-25T17:43:26Z",
+      "versionDescription": "Mirarr upstream release 3.3.7; embedded app version 3.3.7. Requires iOS 13.0 or later.",
+      "downloadURL": "https://github.com/mirarr-app/mirarr/releases/download/3.3.7/mirarr.ipa",
       "minOSVersion": "13.0",
       "versions": [
+        {
+          "version": "3.3.7",
+          "date": "2026-12-25T17:43:26Z",
+          "size": 11873498,
+          "downloadURL": "https://github.com/mirarr-app/mirarr/releases/download/3.3.7/mirarr.ipa",
+          "localizedDescription": "Mirarr upstream release 3.3.7; embedded app version 3.3.7. Requires iOS 13.0 or later.",
+          "minOSVersion": "13.0"
+        },
         {
           "version": "3.3.6",
           "date": "2026-12-09T11:35:49Z",
@@ -1256,18 +1272,18 @@
       },
       "screenshots": [],
       "version": "32.5",
-      "versionDate": "2026-12-23T05:07:47Z",
-      "versionDescription": "TwitchAdBlock fork v32.5-0.1.39; bundled Twitch 32.5. No-plugins IPA. Requires iOS 16.4 or later.",
-      "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.5-0.1.39/tv.twitch-32.5-TwitchAdBlock-0.1.39-no-plugins.ipa",
-      "size": 189401634,
+      "versionDate": "2026-12-25T16:52:28Z",
+      "versionDescription": "TwitchAdBlock fork v32.5-0.1.40; bundled Twitch 32.5. No-plugins IPA. Requires iOS 16.4 or later.",
+      "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.5-0.1.40/tv.twitch-32.5-TwitchAdBlock-0.1.40-no-plugins.ipa",
+      "size": 189408435,
       "minOSVersion": "16.4",
       "versions": [
         {
           "version": "32.5",
-          "date": "2026-12-23T05:07:47Z",
-          "size": 189401634,
-          "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.5-0.1.39/tv.twitch-32.5-TwitchAdBlock-0.1.39-no-plugins.ipa",
-          "localizedDescription": "TwitchAdBlock fork v32.5-0.1.39; bundled Twitch 32.5. No-plugins IPA. Requires iOS 16.4 or later.",
+          "date": "2026-12-25T16:52:28Z",
+          "size": 189408435,
+          "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.5-0.1.40/tv.twitch-32.5-TwitchAdBlock-0.1.40-no-plugins.ipa",
+          "localizedDescription": "TwitchAdBlock fork v32.5-0.1.40; bundled Twitch 32.5. No-plugins IPA. Requires iOS 16.4 or later.",
           "minOSVersion": "16.4"
         },
         {
@@ -2186,13 +2202,21 @@
         "privacy": []
       },
       "screenshots": [],
-      "version": "0.4.17",
-      "versionDate": "2026-12-25T09:44:09Z",
-      "versionDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.17 (embedded app version 0.4.17). Requires iOS 15.0 or later.",
-      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.17/mydouyin-ios-0.4.17-unsigned.ipa",
-      "size": 18383348,
+      "version": "0.4.18",
+      "versionDate": "2026-12-25T16:29:46Z",
+      "versionDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.18 (embedded app version 0.4.18). Requires iOS 15.0 or later.",
+      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.18/mydouyin-ios-0.4.18-unsigned.ipa",
+      "size": 18365630,
       "minOSVersion": "15.0",
       "versions": [
+        {
+          "version": "0.4.18",
+          "date": "2026-12-25T16:29:46Z",
+          "size": 18365630,
+          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.18/mydouyin-ios-0.4.18-unsigned.ipa",
+          "localizedDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.18 (embedded app version 0.4.18). Requires iOS 15.0 or later.",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.4.17",
           "date": "2026-12-25T09:44:09Z",
@@ -2263,14 +2287,6 @@
           "size": 19708526,
           "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.8/mydouyin-ios-0.4.8-unsigned.ipa",
           "localizedDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.8 (embedded app version 0.4.8). Requires iOS 17.0 or later.",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.4.7",
-          "date": "2026-12-20T12:33:54Z",
-          "size": 19513768,
-          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.7/mydouyin-ios-0.4.7-unsigned.ipa",
-          "localizedDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.7 (embedded app version 0.4.7). Requires iOS 17.0 or later.",
           "minOSVersion": "17.0"
         }
       ]
@@ -2371,6 +2387,46 @@
     }
   ],
   "news": [
+    {
+      "title": "Upstream update: Spotube 6 6.3.0",
+      "identifier": "auto-team-spotube-spotube-941638032",
+      "caption": "Detected official release v6.3.0 from team-spotube/spotube. The IPA reports app version 6.3.0 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-25T16:44:32Z",
+      "tintColor": "AF52DE",
+      "imageURL": "https://github.com/team-spotube.png",
+      "notify": true,
+      "url": "https://github.com/team-spotube/spotube/releases/tag/v6.3.0"
+    },
+    {
+      "title": "Upstream update: Mirarr 3.3.7",
+      "identifier": "auto-mirarr-app-mirarr-941909954",
+      "caption": "Detected official release 3.3.7 from mirarr-app/mirarr. The IPA reports app version 3.3.7 and requires iOS 13.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-25T17:43:26Z",
+      "tintColor": "E50914",
+      "imageURL": "https://github.com/mirarr-app.png",
+      "notify": true,
+      "url": "https://github.com/mirarr-app/mirarr/releases/tag/3.3.7"
+    },
+    {
+      "title": "Upstream update: TwitchMods 32.5",
+      "identifier": "auto-gunnerkidBT-TwitchAdBlock-941681459",
+      "caption": "Detected official release v32.5-0.1.40 from gunnerkidBT/TwitchAdBlock. The IPA reports app version 32.5 and requires iOS 16.4. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
+      "date": "2026-12-25T16:52:28Z",
+      "tintColor": "9146FF",
+      "imageURL": "https://github.com/gunnerkidBT.png",
+      "notify": true,
+      "url": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/tag/v32.5-0.1.40"
+    },
+    {
+      "title": "Upstream update: MyDouyin 0.4.18",
+      "identifier": "auto-margbug01-MyDouyin-941580736",
+      "caption": "Detected official release mobile-v0.4.18 from margbug01/MyDouyin. The IPA reports app version 0.4.18 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-25T16:29:46Z",
+      "tintColor": "4455AA",
+      "imageURL": "https://github.com/margbug01.png",
+      "notify": true,
+      "url": "https://github.com/margbug01/MyDouyin/releases/tag/mobile-v0.4.18"
+    },
     {
       "title": "Upstream update: TwinDesk 3.4.2",
       "identifier": "auto-InukaAsith-TwinDesk-939393332",
@@ -2630,46 +2686,6 @@
       "imageURL": "https://raw.githubusercontent.com/guohuiyuan/go-music-dl/main/internal/web/templates/static/images/icon.png",
       "notify": true,
       "url": "https://github.com/guohuiyuan/go-music-dl/releases/tag/v1.1.12"
-    },
-    {
-      "title": "Upstream update: Breeze 3.1.5",
-      "identifier": "auto-breeze-project-org-Breeze-927305953",
-      "caption": "Detected official release v3.1.5 from breeze-project-org/Breeze. The IPA reports app version 3.1.5 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-12-23T10:23:15Z",
-      "tintColor": "FF9F0A",
-      "imageURL": "https://github.com/breeze-project-org.png",
-      "notify": true,
-      "url": "https://github.com/breeze-project-org/Breeze/releases/tag/v3.1.5"
-    },
-    {
-      "title": "Upstream update: MyDouyin 0.4.13",
-      "identifier": "auto-margbug01-MyDouyin-927014927",
-      "caption": "Detected official release mobile-v0.4.13 from margbug01/MyDouyin. The IPA reports app version 0.4.13 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-12-23T09:22:50Z",
-      "tintColor": "4455AA",
-      "imageURL": "https://github.com/margbug01.png",
-      "notify": true,
-      "url": "https://github.com/margbug01/MyDouyin/releases/tag/mobile-v0.4.13"
-    },
-    {
-      "title": "Upstream update: Provenance Alpha 3.4.0",
-      "identifier": "auto-Provenance-Emu-Provenance-924835884",
-      "caption": "Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
-      "date": "2026-12-23T00:42:54Z",
-      "tintColor": "6E5CE6",
-      "imageURL": "https://github.com/Provenance-Emu.png",
-      "notify": true,
-      "url": "https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"
-    },
-    {
-      "title": "Upstream update: TwitchMods 32.5",
-      "identifier": "auto-gunnerkidBT-TwitchAdBlock-925905105",
-      "caption": "Detected official release v32.5-0.1.39 from gunnerkidBT/TwitchAdBlock. The IPA reports app version 32.5 and requires iOS 16.4. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
-      "date": "2026-12-23T05:07:47Z",
-      "tintColor": "9146FF",
-      "imageURL": "https://github.com/gunnerkidBT.png",
-      "notify": true,
-      "url": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/tag/v32.5-0.1.39"
     }
   ],
   "headerURL": "https://kb01111.github.io/Sideload-Sources/assets/og-image.png"
