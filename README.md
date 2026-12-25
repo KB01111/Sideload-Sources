@@ -85,7 +85,7 @@ The catalog currently contains **55 entries** across seven categories. Everythin
 | [**PPSSPP**](https://kb01111.github.io/Sideload-Sources/apps/ppsspp.html) | PSP emulator (iOS, Android, Desktop) | `20000.2.0` | 15.0+ | [hrydgard/ppsspp](https://github.com/hrydgard/ppsspp/releases) |
 | [**Provenance Alpha**](https://kb01111.github.io/Sideload-Sources/apps/provenance-alpha.html) | Preview build of the multi-system emulator frontend | `3.4.0` | 17.0+ | [Provenance-Emu/Provenance](https://github.com/Provenance-Emu/Provenance/releases) |
 | [**Provenance**](https://kb01111.github.io/Sideload-Sources/apps/provenance.html) | Multi-system emulator frontend for iOS/tvOS | `3.3.0` | 16.0+ | [Provenance-Emu/Provenance](https://github.com/Provenance-Emu/Provenance/releases) |
-| [**S2Arm**](https://kb01111.github.io/Sideload-Sources/apps/s2arm.html) | Run your own Switch games natively on iPhone, iPad, Mac and Android (Beta) | `0.8.5` | 18.0+ | [jhaizhou-ops/S2Arm](https://github.com/jhaizhou-ops/S2Arm/releases) |
+| [**S2Arm**](https://kb01111.github.io/Sideload-Sources/apps/s2arm.html) | Run your own Switch games natively on iPhone, iPad, Mac and Android (Beta) | `0.8.6` | 18.0+ | [jhaizhou-ops/S2Arm](https://github.com/jhaizhou-ops/S2Arm/releases) |
 | **Utilities** | | | | |
 | [**Aidoku**](https://kb01111.github.io/Sideload-Sources/apps/aidoku.html) | Manga reading app for iOS, iPadOS, and macOS | `0.9.1` | 15.0+ | [Aidoku/Aidoku](https://github.com/Aidoku/Aidoku/releases) |
 | [**AltStore Classic**](https://kb01111.github.io/Sideload-Sources/apps/altstore-classic.html) | Official AltStore Classic — sideload apps from your iPhone | `2.3.1` | 17.4+ | [altstoreio/AltStore](https://github.com/altstoreio/AltStore/releases) |
@@ -105,9 +105,9 @@ The catalog currently contains **55 entries** across seven categories. Everythin
 | [**Misaka**](https://kb01111.github.io/Sideload-Sources/apps/misaka.html) | iOS &amp; tvOS customisation for KFD &amp; MDC — successor to Cowabunga | `8.2.4 Beta` | 15.0+ | [straight-tamago/misaka](https://github.com/straight-tamago/misaka/releases) |
 | [**ModMyIPA**](https://kb01111.github.io/Sideload-Sources/apps/modmyipa.html) | Duplicate any IPA — install multiple copies side-by-side | `1.0` | 14.0+ | [powenn/ModMyIPA](https://github.com/powenn/ModMyIPA/releases) |
 | [**Reynard Browser**](https://kb01111.github.io/Sideload-Sources/apps/reynard-browser.html) | Gecko-based browser for iOS 13+ | `0.26.1` | 13.0+ | [minh-ton/reynard-browser](https://github.com/minh-ton/reynard-browser/releases) |
-| [**SideInstaller**](https://kb01111.github.io/Sideload-Sources/apps/sideinstaller.html) | Install SideStore on iOS 27, fully on-device | `2.6.0` | 17.4+ | [FrizzleM/SideInstaller](https://github.com/FrizzleM/SideInstaller/releases) |
+| [**SideInstaller**](https://kb01111.github.io/Sideload-Sources/apps/sideinstaller.html) | Install SideStore on iOS 27, fully on-device | `2.7.0` | 17.4+ | [FrizzleM/SideInstaller](https://github.com/FrizzleM/SideInstaller/releases) |
 | [**SideStore**](https://kb01111.github.io/Sideload-Sources/apps/sidestore.html) | AltStore fork - no AltServer required | `0.7.0-20260911.328+6032424a` | 15.0+ | [SideStore/SideStore](https://github.com/SideStore/SideStore/releases) |
-| [**TwinDesk**](https://kb01111.github.io/Sideload-Sources/apps/twindesk.html) | All your computers and your phone/iPhone, working as one desk. | `3.4.1` | 16.0+ | [InukaAsith/TwinDesk](https://github.com/InukaAsith/TwinDesk/releases) |
+| [**TwinDesk**](https://kb01111.github.io/Sideload-Sources/apps/twindesk.html) | All your computers and your phone/iPhone, working as one desk. | `3.4.2` | 16.0+ | [InukaAsith/TwinDesk](https://github.com/InukaAsith/TwinDesk/releases) |
 | [**UTM SE**](https://kb01111.github.io/Sideload-Sources/apps/utm-se.html) | UTM Slow Edition — no JIT required, App Store compliant | `5.0.9` | 15.0+ | [utmapp/UTM](https://github.com/utmapp/UTM/releases) |
 | [**UTM**](https://kb01111.github.io/Sideload-Sources/apps/utm.html) | Virtual machines for iOS &amp; macOS (QEMU) | `5.0.9` | 15.0+ | [utmapp/UTM](https://github.com/utmapp/UTM/releases) |
 | **Developer tools** | | | | |
@@ -120,7 +120,7 @@ The catalog currently contains **55 entries** across seven categories. Everythin
 | [**AerioTV**](https://kb01111.github.io/Sideload-Sources/apps/aeriotv.html) | IPTV player for user-configured servers and playlists | `1.8.45` | 18.0+ | [jonzey231/AerioTV](https://github.com/jonzey231/AerioTV/releases) |
 | [**Mirarr**](https://kb01111.github.io/Sideload-Sources/apps/mirarr.html) | FOSS movie &amp; TV app — watch movies and TV shows | `3.3.6` | 13.0+ | [mirarr-app/mirarr](https://github.com/mirarr-app/mirarr/releases) |
 | [**MusicDL**](https://kb01111.github.io/Sideload-Sources/apps/musicdl.html) | Multi-source music search and download app | `1.1.12` | 13.0+ | [guohuiyuan/go-music-dl](https://github.com/guohuiyuan/go-music-dl/releases) |
-| [**MyDouyin**](https://kb01111.github.io/Sideload-Sources/apps/mydouyin.html) | Community-maintained iOS app | `0.4.16` | 15.0+ | [margbug01/MyDouyin](https://github.com/margbug01/MyDouyin/releases) |
+| [**MyDouyin**](https://kb01111.github.io/Sideload-Sources/apps/mydouyin.html) | Community-maintained iOS app | `0.4.17` | 15.0+ | [margbug01/MyDouyin](https://github.com/margbug01/MyDouyin/releases) |
 | [**NeriPlayer**](https://kb01111.github.io/Sideload-Sources/apps/neriplayer.html) | A native Android audio player that combines multi-source streaming, local | `1.0.0` | 18.0+ | [cwuom/NeriPlayer](https://github.com/cwuom/NeriPlayer/releases) |
 | [**TwitchMods**](https://kb01111.github.io/Sideload-Sources/apps/twitchmods.html) | Unofficial Twitch client modification | `32.5` | 16.4+ | [gunnerkidBT/TwitchAdBlock](https://github.com/gunnerkidBT/TwitchAdBlock/releases) |
 | [**Yattee**](https://kb01111.github.io/Sideload-Sources/apps/yattee.html) | Privacy YouTube frontend for iOS/tvOS/macOS (AGPL) | `2.0.0-beta.278` | 18.0+ | [yattee/yattee](https://github.com/yattee/yattee/releases) |
@@ -216,4 +216,4 @@ If this source saved you a search, a broken download or a sketchy mirror, a star
 
 The catalog tooling, documentation and generated metadata in this repository are released under the [MIT License](LICENSE). App packages remain the property of their upstream authors and are governed by their own licenses. This project is not affiliated with Apple, SideStore, AltStore, or any app vendor.
 
-<!-- seo-state:caa2df878aa85204 -->
+<!-- seo-state:c7fcb2428232699d -->

@@ -41,14 +41,14 @@
       "downloadURL": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.12/music-dl-ios-unsigned.ipa"
     },
     "InukaAsith/TwinDesk": {
-      "releaseId": 495488552,
-      "tag": "v3.4.1",
-      "assetId": 933208800,
-      "assetUpdatedAt": "2026-12-24T08:09:47Z",
-      "version": "3.4.1",
+      "releaseId": 497086929,
+      "tag": "v3.4.2",
+      "assetId": 939393332,
+      "assetUpdatedAt": "2026-12-25T08:07:54Z",
+      "version": "3.4.2",
       "minOSVersion": "16.0",
-      "size": 5708407,
-      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.1/TwinDesk.ipa"
+      "size": 5762227,
+      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.2/TwinDesk.ipa"
     },
     "Aidoku/Aidoku": {
       "releaseId": 463867218,
@@ -344,14 +344,14 @@
       "downloadURL": "https://github.com/altstoreio/AltStore/releases/download/v2.3/AltStore_Classic_Notarized_2_3.ipa"
     },
     "FrizzleM/SideInstaller": {
-      "releaseId": 490306949,
-      "tag": "v2.6.0",
-      "assetId": 912078073,
-      "assetUpdatedAt": "2026-12-20T18:52:21Z",
-      "version": "2.6.0",
+      "releaseId": 496034469,
+      "tag": "v2.7.0",
+      "assetId": 936912698,
+      "assetUpdatedAt": "2026-12-24T21:44:56Z",
+      "version": "2.7.0",
       "minOSVersion": "17.4",
-      "size": 13030842,
-      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.6.0/SideInstaller.ipa"
+      "size": 13499342,
+      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.0/SideInstaller.ipa"
     },
     "Leviidev/Henge": {
       "releaseId": 441067590,
@@ -514,14 +514,14 @@
       "downloadURL": "https://github.com/shermanko/FullGram/releases/download/build-3861/Telegram.ipa"
     },
     "jhaizhou-ops/S2Arm": {
-      "releaseId": 493519065,
-      "tag": "v0.8.5",
-      "assetId": 923884067,
-      "assetUpdatedAt": "2026-12-22T20:54:47Z",
-      "version": "0.8.5",
+      "releaseId": 495819585,
+      "tag": "v0.8.6",
+      "assetId": 939668288,
+      "assetUpdatedAt": "2026-12-25T09:13:33Z",
+      "version": "0.8.6",
       "minOSVersion": "18.0",
-      "size": 76236687,
-      "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.5/S2Arm.ipa"
+      "size": 76236666,
+      "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.6/S2Arm.ipa"
     },
     "flectar/mail": {
       "releaseId": 496163485,
@@ -554,14 +554,14 @@
       "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.8/IPA-Watch-1.3.8-unsigned.ipa"
     },
     "margbug01/MyDouyin": {
-      "releaseId": 496962855,
-      "tag": "mobile-v0.4.16",
-      "assetId": 938696917,
-      "assetUpdatedAt": "2026-12-25T05:17:45Z",
-      "version": "0.4.16",
+      "releaseId": 497167975,
+      "tag": "mobile-v0.4.17",
+      "assetId": 939802878,
+      "assetUpdatedAt": "2026-12-25T09:43:51Z",
+      "version": "0.4.17",
       "minOSVersion": "15.0",
-      "size": 18361483,
-      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.16/mydouyin-ios-0.4.16-unsigned.ipa"
+      "size": 18383348,
+      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.17/mydouyin-ios-0.4.17-unsigned.ipa"
     },
     "ccch1mneyyy/dsh-Go": {
       "releaseId": 493205809,

@@ -1428,19 +1428,19 @@
         "privacy": []
       },
       "screenshots": [],
-      "version": "3.4.1",
-      "versionDate": "2026-12-24T08:09:47Z",
-      "versionDescription": "Automatically tracked IPA from InukaAsith/TwinDesk, upstream release v3.4.1 (embedded app version 3.4.1). Requires iOS 16.0 or later.",
-      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.1/TwinDesk.ipa",
-      "size": 5708407,
+      "version": "3.4.2",
+      "versionDate": "2026-12-25T08:27:32Z",
+      "versionDescription": "Automatically tracked IPA from InukaAsith/TwinDesk, upstream release v3.4.2 (embedded app version 3.4.2). Requires iOS 16.0 or later.",
+      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.2/TwinDesk.ipa",
+      "size": 5762227,
       "minOSVersion": "16.0",
       "versions": [
         {
-          "version": "3.4.1",
-          "date": "2026-12-24T08:09:47Z",
-          "size": 5708407,
-          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.1/TwinDesk.ipa",
-          "localizedDescription": "Automatically tracked IPA from InukaAsith/TwinDesk, upstream release v3.4.1 (embedded app version 3.4.1). Requires iOS 16.0 or later.",
+          "version": "3.4.2",
+          "date": "2026-12-25T08:27:32Z",
+          "size": 5762227,
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.2/TwinDesk.ipa",
+          "localizedDescription": "Automatically tracked IPA from InukaAsith/TwinDesk, upstream release v3.4.2 (embedded app version 3.4.2). Requires iOS 16.0 or later.",
           "minOSVersion": "16.0"
         }
       ]
@@ -1646,13 +1646,21 @@
         "privacy": []
       },
       "screenshots": [],
-      "version": "2.6.0",
-      "versionDate": "2026-12-20T18:52:22Z",
-      "versionDescription": "SideInstaller upstream release v2.6.0; embedded app version 2.6.0. Requires iOS 17.4 or later.",
-      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.6.0/SideInstaller.ipa",
-      "size": 13030842,
+      "version": "2.7.0",
+      "versionDate": "2026-12-24T21:44:56Z",
+      "versionDescription": "SideInstaller upstream release v2.7.0; embedded app version 2.7.0. Requires iOS 17.4 or later.",
+      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.0/SideInstaller.ipa",
+      "size": 13499342,
       "minOSVersion": "17.4",
       "versions": [
+        {
+          "version": "2.7.0",
+          "date": "2026-12-24T21:44:56Z",
+          "size": 13499342,
+          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.0/SideInstaller.ipa",
+          "localizedDescription": "SideInstaller upstream release v2.7.0; embedded app version 2.7.0. Requires iOS 17.4 or later.",
+          "minOSVersion": "17.4"
+        },
         {
           "version": "2.6.0",
           "date": "2026-12-20T18:52:22Z",
@@ -1667,14 +1675,6 @@
           "size": 12088921,
           "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.5.0/SideInstaller.ipa",
           "localizedDescription": "SideInstaller upstream release v2.5.0; embedded app version 2.5.0. Requires iOS 17.4 or later.",
-          "minOSVersion": "17.4"
-        },
-        {
-          "version": "2.4.2",
-          "date": "2026-12-07T09:15:00Z",
-          "size": 12014652,
-          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.4.2/SideInstaller.ipa",
-          "localizedDescription": "SideInstaller upstream release v2.4.2; embedded app version 2.4.2. Requires iOS 17.4 or later.",
           "minOSVersion": "17.4"
         }
       ]
@@ -1966,13 +1966,21 @@
         "privacy": []
       },
       "screenshots": [],
-      "version": "0.8.5",
-      "versionDate": "2026-12-22T21:36:17Z",
-      "versionDescription": "Automatically tracked IPA from jhaizhou-ops/S2Arm, upstream release v0.8.5 (embedded app version 0.8.5). Requires iOS 18.0 or later.",
-      "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.5/S2Arm.ipa",
-      "size": 76236687,
+      "version": "0.8.6",
+      "versionDate": "2026-12-25T09:32:54Z",
+      "versionDescription": "Automatically tracked IPA from jhaizhou-ops/S2Arm, upstream release v0.8.6 (embedded app version 0.8.6). Requires iOS 18.0 or later.",
+      "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.6/S2Arm.ipa",
+      "size": 76236666,
       "minOSVersion": "18.0",
       "versions": [
+        {
+          "version": "0.8.6",
+          "date": "2026-12-25T09:32:54Z",
+          "size": 76236666,
+          "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.6/S2Arm.ipa",
+          "localizedDescription": "Automatically tracked IPA from jhaizhou-ops/S2Arm, upstream release v0.8.6 (embedded app version 0.8.6). Requires iOS 18.0 or later.",
+          "minOSVersion": "18.0"
+        },
         {
           "version": "0.8.5",
           "date": "2026-12-22T21:36:17Z",
@@ -2178,13 +2186,21 @@
         "privacy": []
       },
       "screenshots": [],
-      "version": "0.4.16",
-      "versionDate": "2026-12-25T05:17:52Z",
-      "versionDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.16 (embedded app version 0.4.16). Requires iOS 15.0 or later.",
-      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.16/mydouyin-ios-0.4.16-unsigned.ipa",
-      "size": 18361483,
+      "version": "0.4.17",
+      "versionDate": "2026-12-25T09:44:09Z",
+      "versionDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.17 (embedded app version 0.4.17). Requires iOS 15.0 or later.",
+      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.17/mydouyin-ios-0.4.17-unsigned.ipa",
+      "size": 18383348,
       "minOSVersion": "15.0",
       "versions": [
+        {
+          "version": "0.4.17",
+          "date": "2026-12-25T09:44:09Z",
+          "size": 18383348,
+          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.17/mydouyin-ios-0.4.17-unsigned.ipa",
+          "localizedDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.17 (embedded app version 0.4.17). Requires iOS 15.0 or later.",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.4.16",
           "date": "2026-12-25T05:17:52Z",
@@ -2255,14 +2271,6 @@
           "size": 19513768,
           "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.7/mydouyin-ios-0.4.7-unsigned.ipa",
           "localizedDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.7 (embedded app version 0.4.7). Requires iOS 17.0 or later.",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.4.6",
-          "date": "2026-12-19T17:53:46Z",
-          "size": 19490253,
-          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.6/mydouyin-ios-0.4.6-unsigned.ipa",
-          "localizedDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.6 (embedded app version 0.4.6). Requires iOS 17.0 or later.",
           "minOSVersion": "17.0"
         }
       ]
@@ -2363,6 +2371,46 @@
     }
   ],
   "news": [
+    {
+      "title": "Upstream update: TwinDesk 3.4.2",
+      "identifier": "auto-InukaAsith-TwinDesk-939393332",
+      "caption": "Detected official release v3.4.2 from InukaAsith/TwinDesk. The IPA reports app version 3.4.2 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-25T08:27:32Z",
+      "tintColor": "4455AA",
+      "imageURL": "https://github.com/InukaAsith.png",
+      "notify": true,
+      "url": "https://github.com/InukaAsith/TwinDesk/releases/tag/v3.4.2"
+    },
+    {
+      "title": "Upstream update: SideInstaller 2.7.0",
+      "identifier": "auto-FrizzleM-SideInstaller-936912698",
+      "caption": "Detected official release v2.7.0 from FrizzleM/SideInstaller. The IPA reports app version 2.7.0 and requires iOS 17.4. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-24T21:44:56Z",
+      "tintColor": "00C7BE",
+      "imageURL": "https://github.com/FrizzleM.png",
+      "notify": true,
+      "url": "https://github.com/FrizzleM/SideInstaller/releases/tag/v2.7.0"
+    },
+    {
+      "title": "Upstream update: S2Arm 0.8.6",
+      "identifier": "auto-jhaizhou-ops-S2Arm-939668288",
+      "caption": "Detected official release v0.8.6 from jhaizhou-ops/S2Arm. The IPA reports app version 0.8.6 and requires iOS 18.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-25T09:32:54Z",
+      "tintColor": "4455AA",
+      "imageURL": "https://github.com/jhaizhou-ops.png",
+      "notify": true,
+      "url": "https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.8.6"
+    },
+    {
+      "title": "Upstream update: MyDouyin 0.4.17",
+      "identifier": "auto-margbug01-MyDouyin-939802878",
+      "caption": "Detected official release mobile-v0.4.17 from margbug01/MyDouyin. The IPA reports app version 0.4.17 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-25T09:44:09Z",
+      "tintColor": "4455AA",
+      "imageURL": "https://github.com/margbug01.png",
+      "notify": true,
+      "url": "https://github.com/margbug01/MyDouyin/releases/tag/mobile-v0.4.17"
+    },
     {
       "title": "Upstream update: MyDouyin 0.4.16",
       "identifier": "auto-margbug01-MyDouyin-938696917",
@@ -2622,46 +2670,6 @@
       "imageURL": "https://github.com/gunnerkidBT.png",
       "notify": true,
       "url": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/tag/v32.5-0.1.39"
-    },
-    {
-      "title": "Upstream update: Provenance Alpha 3.4.0",
-      "identifier": "auto-Provenance-Emu-Provenance-924584447",
-      "caption": "Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
-      "date": "2026-12-22T23:41:40Z",
-      "tintColor": "6E5CE6",
-      "imageURL": "https://github.com/Provenance-Emu.png",
-      "notify": true,
-      "url": "https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"
-    },
-    {
-      "title": "Upstream update: PPSSPP 20000.2.0",
-      "identifier": "auto-hrydgard-ppsspp-923223351",
-      "caption": "Detected official release v2.0.2 from hrydgard/ppsspp. The IPA reports app version 20000.2.0 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-12-22T18:26:10Z",
-      "tintColor": "1ABC9C",
-      "imageURL": "https://github.com/hrydgard.png",
-      "notify": true,
-      "url": "https://github.com/hrydgard/ppsspp/releases/tag/v2.0.2"
-    },
-    {
-      "title": "Upstream update: YTKACE 1.3.1",
-      "identifier": "auto-itzzace-ytkace-923334451",
-      "caption": "Detected official release v1.3.1 from itzzace/ytkace. The IPA reports app version 1.3.1 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-12-22T18:51:28Z",
-      "tintColor": "FF0000",
-      "imageURL": "https://github.com/mrdrvt99.png",
-      "notify": true,
-      "url": "https://github.com/itzzace/ytkace/releases/tag/v1.3.1"
-    },
-    {
-      "title": "Upstream update: Reynard Browser 0.26.0",
-      "identifier": "auto-minh-ton-reynard-browser-923741316",
-      "caption": "Detected official release 0.26.0 from minh-ton/reynard-browser. The IPA reports app version 0.26.0 and requires iOS 13.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-12-23T00:21:01Z",
-      "tintColor": "30D158",
-      "imageURL": "https://github.com/minh-ton.png",
-      "notify": true,
-      "url": "https://github.com/minh-ton/reynard-browser/releases/tag/0.26.0"
     }
   ],
   "headerURL": "https://kb01111.github.io/Sideload-Sources/assets/og-image.png"
