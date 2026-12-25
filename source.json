@@ -1,7 +1,7 @@
 {
   "name": "Kevin's GitHub Sideload Source",
   "identifier": "com.kevin.legit-github-sideload",
-  "subtitle": "54 direct GitHub Release IPAs — emulators, tweaked apps and dev tools, auto-updated",
+  "subtitle": "55 direct GitHub Release IPAs — emulators, tweaked apps and dev tools, auto-updated",
   "description": "SideStore/AltStore source with 55 direct upstream GitHub Release IPAs. Emulators, open-source apps, modified clients and developer tools — every package links to its original GitHub release, with no repacks. Alpha, beta and nightly builds are labelled previews. All listings are checked by a scheduled updater. Add via SideStore: Settings > Sources > Add Source > https://kb01111.github.io/Sideload-Sources/source.json",
   "iconURL": "https://github.com/KB01111.png",
   "website": "https://kb01111.github.io/Sideload-Sources/",
@@ -2178,13 +2178,21 @@
         "privacy": []
       },
       "screenshots": [],
-      "version": "0.4.15",
-      "versionDate": "2026-12-24T14:20:15Z",
-      "versionDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.15 (embedded app version 0.4.15). Requires iOS 15.0 or later.",
-      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.15/mydouyin-ios-0.4.15-unsigned.ipa",
-      "size": 18209190,
+      "version": "0.4.16",
+      "versionDate": "2026-12-25T05:17:52Z",
+      "versionDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.16 (embedded app version 0.4.16). Requires iOS 15.0 or later.",
+      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.16/mydouyin-ios-0.4.16-unsigned.ipa",
+      "size": 18361483,
       "minOSVersion": "15.0",
       "versions": [
+        {
+          "version": "0.4.16",
+          "date": "2026-12-25T05:17:52Z",
+          "size": 18361483,
+          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.16/mydouyin-ios-0.4.16-unsigned.ipa",
+          "localizedDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.16 (embedded app version 0.4.16). Requires iOS 15.0 or later.",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.4.15",
           "date": "2026-12-24T14:20:15Z",
@@ -2255,14 +2263,6 @@
           "size": 19490253,
           "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.6/mydouyin-ios-0.4.6-unsigned.ipa",
           "localizedDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.6 (embedded app version 0.4.6). Requires iOS 17.0 or later.",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.4.5",
-          "date": "2026-12-19T08:40:20Z",
-          "size": 19432956,
-          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.5/mydouyin-ios-0.4.5-unsigned.ipa",
-          "localizedDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.5 (embedded app version 0.4.5). Requires iOS 17.0 or later.",
           "minOSVersion": "17.0"
         }
       ]
@@ -2363,6 +2363,16 @@
     }
   ],
   "news": [
+    {
+      "title": "Upstream update: MyDouyin 0.4.16",
+      "identifier": "auto-margbug01-MyDouyin-938696917",
+      "caption": "Detected official release mobile-v0.4.16 from margbug01/MyDouyin. The IPA reports app version 0.4.16 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-25T05:17:52Z",
+      "tintColor": "4455AA",
+      "imageURL": "https://github.com/margbug01.png",
+      "notify": true,
+      "url": "https://github.com/margbug01/MyDouyin/releases/tag/mobile-v0.4.16"
+    },
     {
       "title": "New automatically discovered app: NeriPlayer",
       "identifier": "discovery-cwuom-neriplayer",
@@ -2652,16 +2662,6 @@
       "imageURL": "https://github.com/minh-ton.png",
       "notify": true,
       "url": "https://github.com/minh-ton/reynard-browser/releases/tag/0.26.0"
-    },
-    {
-      "title": "Upstream update: S2Arm 0.8.5",
-      "identifier": "auto-jhaizhou-ops-S2Arm-923884067",
-      "caption": "Detected official release v0.8.5 from jhaizhou-ops/S2Arm. The IPA reports app version 0.8.5 and requires iOS 18.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-12-22T21:36:17Z",
-      "tintColor": "4455AA",
-      "imageURL": "https://github.com/jhaizhou-ops.png",
-      "notify": true,
-      "url": "https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.8.5"
     }
   ],
   "headerURL": "https://kb01111.github.io/Sideload-Sources/assets/og-image.png"

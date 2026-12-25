@@ -5,12 +5,20 @@
   <id>https://kb01111.github.io/Sideload-Sources/feed.xml</id>
   <link href="https://kb01111.github.io/Sideload-Sources/feed.xml" rel="self"/>
   <link href="https://kb01111.github.io/Sideload-Sources/" rel="alternate" type="text/html"/>
-  <updated>2026-12-24T23:35:44Z</updated>
+  <updated>2026-12-25T05:17:52Z</updated>
   <author><name>KB01111</name><uri>https://github.com/KB01111</uri></author>
   <icon>https://kb01111.github.io/Sideload-Sources/assets/og-image.png</icon>
   <logo>https://kb01111.github.io/Sideload-Sources/assets/og-image.png</logo>
   <rights>Catalog metadata under the MIT License; apps remain under their upstream licenses.</rights>
   <generator uri="https://github.com/KB01111/Sideload-Sources">catalog_docs.py</generator>
+  <entry>
+    <title>Upstream update: MyDouyin 0.4.16</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-margbug01-MyDouyin-938696917</id>
+    <link href="https://github.com/margbug01/MyDouyin/releases/tag/mobile-v0.4.16"/>
+    <updated>2026-12-25T05:17:52Z</updated>
+    <summary>Detected official release mobile-v0.4.16 from margbug01/MyDouyin. The IPA reports app version 0.4.16 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
+    <category term="catalog-update"/>
+  </entry>
   <entry>
     <title>New automatically discovered app: NeriPlayer</title>
     <id>https://kb01111.github.io/Sideload-Sources/news/discovery-cwuom-neriplayer</id>
@@ -241,14 +249,6 @@
     <link href="https://github.com/minh-ton/reynard-browser/releases/tag/0.26.0"/>
     <updated>2026-12-23T00:21:01Z</updated>
     <summary>Detected official release 0.26.0 from minh-ton/reynard-browser. The IPA reports app version 0.26.0 and requires iOS 13.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
-    <category term="catalog-update"/>
-  </entry>
-  <entry>
-    <title>Upstream update: S2Arm 0.8.5</title>
-    <id>https://kb01111.github.io/Sideload-Sources/news/auto-jhaizhou-ops-S2Arm-923884067</id>
-    <link href="https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.8.5"/>
-    <updated>2026-12-22T21:36:17Z</updated>
-    <summary>Detected official release v0.8.5 from jhaizhou-ops/S2Arm. The IPA reports app version 0.8.5 and requires iOS 18.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
     <category term="catalog-update"/>
   </entry>
 </feed>
