@@ -87,17 +87,17 @@
       "iconURL": "https://github.com/Provenance-Emu.png",
       "tintColor": "6E5CE6",
       "category": "games",
-      "size": 827447590,
+      "size": 827671747,
       "version": "3.4.0",
-      "versionDate": "2026-12-24T22:17:55Z",
+      "versionDate": "2026-12-26T01:21:13Z",
       "versionDescription": "Provenance Alpha upstream release alpha; embedded app version 3.4.0. Requires iOS 17.0 or later.",
       "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
       "minOSVersion": "17.0",
       "versions": [
         {
           "version": "3.4.0",
-          "date": "2026-12-24T22:17:55Z",
-          "size": 827447590,
+          "date": "2026-12-26T01:21:13Z",
+          "size": 827671747,
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
           "localizedDescription": "Provenance Alpha upstream release alpha; embedded app version 3.4.0. Requires iOS 17.0 or later.",
           "minOSVersion": "17.0"
@@ -1389,13 +1389,21 @@
         "privacy": []
       },
       "screenshots": [],
-      "version": "1.1.12",
-      "versionDate": "2026-12-23T12:25:38Z",
-      "versionDescription": "Automatically tracked IPA from guohuiyuan/go-music-dl, upstream release v1.1.12 (embedded app version 1.1.12). Requires iOS 13.0 or later.",
-      "downloadURL": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.12/music-dl-ios-unsigned.ipa",
-      "size": 15698189,
+      "version": "1.1.13",
+      "versionDate": "2026-12-26T05:03:11Z",
+      "versionDescription": "Automatically tracked IPA from guohuiyuan/go-music-dl, upstream release v1.1.13 (embedded app version 1.1.13). Requires iOS 13.0 or later.",
+      "downloadURL": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.13/music-dl-ios-unsigned.ipa",
+      "size": 15699121,
       "minOSVersion": "13.0",
       "versions": [
+        {
+          "version": "1.1.13",
+          "date": "2026-12-26T05:03:11Z",
+          "size": 15699121,
+          "downloadURL": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.13/music-dl-ios-unsigned.ipa",
+          "localizedDescription": "Automatically tracked IPA from guohuiyuan/go-music-dl, upstream release v1.1.13 (embedded app version 1.1.13). Requires iOS 13.0 or later.",
+          "minOSVersion": "13.0"
+        },
         {
           "version": "1.1.12",
           "date": "2026-12-23T12:25:38Z",
@@ -1445,16 +1453,16 @@
       },
       "screenshots": [],
       "version": "3.5.1",
-      "versionDate": "2026-12-26T00:15:36Z",
+      "versionDate": "2026-12-26T01:54:53Z",
       "versionDescription": "Automatically tracked IPA from InukaAsith/TwinDesk, upstream release v3.5.1 (embedded app version 3.5.1). Requires iOS 16.0 or later.",
       "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.5.1/TwinDesk.ipa",
-      "size": 6294877,
+      "size": 6294852,
       "minOSVersion": "16.0",
       "versions": [
         {
           "version": "3.5.1",
-          "date": "2026-12-26T00:15:36Z",
-          "size": 6294877,
+          "date": "2026-12-26T01:54:53Z",
+          "size": 6294852,
           "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.5.1/TwinDesk.ipa",
           "localizedDescription": "Automatically tracked IPA from InukaAsith/TwinDesk, upstream release v3.5.1 (embedded app version 3.5.1). Requires iOS 16.0 or later.",
           "minOSVersion": "16.0"
@@ -2388,6 +2396,36 @@
   ],
   "news": [
     {
+      "title": "Upstream update: Provenance Alpha 3.4.0",
+      "identifier": "auto-Provenance-Emu-Provenance-943744494",
+      "caption": "Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
+      "date": "2026-12-26T01:21:13Z",
+      "tintColor": "6E5CE6",
+      "imageURL": "https://github.com/Provenance-Emu.png",
+      "notify": true,
+      "url": "https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"
+    },
+    {
+      "title": "Upstream update: MusicDL 1.1.13",
+      "identifier": "auto-guohuiyuan-go-music-dl-944556568",
+      "caption": "Detected official release v1.1.13 from guohuiyuan/go-music-dl. The IPA reports app version 1.1.13 and requires iOS 13.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-26T05:03:11Z",
+      "tintColor": "4455AA",
+      "imageURL": "https://raw.githubusercontent.com/guohuiyuan/go-music-dl/main/internal/web/templates/static/images/icon.png",
+      "notify": true,
+      "url": "https://github.com/guohuiyuan/go-music-dl/releases/tag/v1.1.13"
+    },
+    {
+      "title": "Upstream update: TwinDesk 3.5.1",
+      "identifier": "auto-InukaAsith-TwinDesk-943878184",
+      "caption": "Detected official release v3.5.1 from InukaAsith/TwinDesk. The IPA reports app version 3.5.1 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
+      "date": "2026-12-26T01:54:53Z",
+      "tintColor": "4455AA",
+      "imageURL": "https://github.com/InukaAsith.png",
+      "notify": true,
+      "url": "https://github.com/InukaAsith/TwinDesk/releases/tag/v3.5.1"
+    },
+    {
       "title": "Upstream update: TwinDesk 3.5.1",
       "identifier": "auto-InukaAsith-TwinDesk-943434094",
       "caption": "Detected official release v3.5.1 from InukaAsith/TwinDesk. The IPA reports app version 3.5.1 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
@@ -2656,36 +2694,6 @@
       "imageURL": "https://github.com/jevonlipsey.png",
       "notify": true,
       "url": "https://github.com/jevonlipsey/pico-ios/releases/tag/v2.0.0"
-    },
-    {
-      "title": "Upstream update: Reynard Browser 0.26.1",
-      "identifier": "auto-minh-ton-reynard-browser-930165009",
-      "caption": "Detected official release 0.26.1 from minh-ton/reynard-browser. The IPA reports app version 0.26.1 and requires iOS 13.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-12-23T20:09:29Z",
-      "tintColor": "30D158",
-      "imageURL": "https://github.com/minh-ton.png",
-      "notify": true,
-      "url": "https://github.com/minh-ton/reynard-browser/releases/tag/0.26.1"
-    },
-    {
-      "title": "Upstream update: Provenance Alpha 3.4.0",
-      "identifier": "auto-Provenance-Emu-Provenance-929647281",
-      "caption": "Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
-      "date": "2026-12-23T18:15:45Z",
-      "tintColor": "6E5CE6",
-      "imageURL": "https://github.com/Provenance-Emu.png",
-      "notify": true,
-      "url": "https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"
-    },
-    {
-      "title": "Upstream update: TwinDesk 3.4.0",
-      "identifier": "auto-InukaAsith-TwinDesk-928196728",
-      "caption": "Detected official release v3.4.0 from InukaAsith/TwinDesk. The IPA reports app version 3.4.0 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-12-23T14:10:53Z",
-      "tintColor": "4455AA",
-      "imageURL": "https://github.com/InukaAsith.png",
-      "notify": true,
-      "url": "https://github.com/InukaAsith/TwinDesk/releases/tag/v3.4.0"
     }
   ],
   "headerURL": "https://kb01111.github.io/Sideload-Sources/assets/og-image.png"

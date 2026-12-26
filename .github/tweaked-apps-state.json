@@ -31,23 +31,23 @@
       "downloadURL": "https://github.com/C0C0B01/KettuTweak/releases/download/v305.1/KettuTweak.ipa"
     },
     "guohuiyuan/go-music-dl": {
-      "releaseId": 494504830,
-      "tag": "v1.1.12",
-      "assetId": 927893850,
-      "assetUpdatedAt": "2026-12-23T12:25:38Z",
-      "version": "1.1.12",
+      "releaseId": 498059491,
+      "tag": "v1.1.13",
+      "assetId": 944556568,
+      "assetUpdatedAt": "2026-12-26T05:03:11Z",
+      "version": "1.1.13",
       "minOSVersion": "13.0",
-      "size": 15698189,
-      "downloadURL": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.12/music-dl-ios-unsigned.ipa"
+      "size": 15699121,
+      "downloadURL": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.13/music-dl-ios-unsigned.ipa"
     },
     "InukaAsith/TwinDesk": {
       "releaseId": 497846156,
       "tag": "v3.5.1",
-      "assetId": 943434094,
-      "assetUpdatedAt": "2026-12-25T23:59:50Z",
+      "assetId": 943878184,
+      "assetUpdatedAt": "2026-12-26T01:54:53Z",
       "version": "3.5.1",
       "minOSVersion": "16.0",
-      "size": 6294877,
+      "size": 6294852,
       "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.5.1/TwinDesk.ipa"
     },
     "Aidoku/Aidoku": {
@@ -414,13 +414,13 @@
       "downloadURL": "https://github.com/BandarHL/BHInstagram/releases/download/1.2/bhinsta_sideloaded.ipa"
     },
     "Provenance-Emu/Provenance#alpha": {
-      "releaseId": 496663759,
+      "releaseId": 497909104,
       "tag": "alpha",
-      "assetId": 937036112,
-      "assetUpdatedAt": "2026-12-24T22:17:19Z",
+      "assetId": 943744494,
+      "assetUpdatedAt": "2026-12-26T01:20:38Z",
       "version": "3.4.0",
       "minOSVersion": "17.0",
-      "size": 827447590,
+      "size": 827671747,
       "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa"
     },
     "utmapp/UTM#hv": {
