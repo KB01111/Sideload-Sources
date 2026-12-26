@@ -87,17 +87,17 @@
       "iconURL": "https://github.com/Provenance-Emu.png",
       "tintColor": "6E5CE6",
       "category": "games",
-      "size": 827671747,
+      "size": 827730413,
       "version": "3.4.0",
-      "versionDate": "2026-12-26T01:21:13Z",
+      "versionDate": "2026-12-26T08:48:30Z",
       "versionDescription": "Provenance Alpha upstream release alpha; embedded app version 3.4.0. Requires iOS 17.0 or later.",
       "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
       "minOSVersion": "17.0",
       "versions": [
         {
           "version": "3.4.0",
-          "date": "2026-12-26T01:21:13Z",
-          "size": 827671747,
+          "date": "2026-12-26T08:48:30Z",
+          "size": 827730413,
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
           "localizedDescription": "Provenance Alpha upstream release alpha; embedded app version 3.4.0. Requires iOS 17.0 or later.",
           "minOSVersion": "17.0"
@@ -251,13 +251,21 @@
       "iconURL": "https://github.com/jevonlipsey.png",
       "tintColor": "FF9500",
       "category": "games",
-      "size": 4912862,
-      "version": "2.0.0",
-      "versionDate": "2026-12-24T00:19:39Z",
-      "versionDescription": "Pocket8 upstream release v2.0.0; embedded app version 2.0.0. Requires iOS 15.0 or later.",
-      "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v2.0.0/pocket8.ipa",
+      "size": 5035627,
+      "version": "2.0.1",
+      "versionDate": "2026-12-26T07:56:49Z",
+      "versionDescription": "Pocket8 upstream release v2.0.1; embedded app version 2.0.1. Requires iOS 15.0 or later.",
+      "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v2.0.1/pocket8.ipa",
       "minOSVersion": "15.0",
       "versions": [
+        {
+          "version": "2.0.1",
+          "date": "2026-12-26T07:56:49Z",
+          "size": 5035627,
+          "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v2.0.1/pocket8.ipa",
+          "localizedDescription": "Pocket8 upstream release v2.0.1; embedded app version 2.0.1. Requires iOS 15.0 or later.",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "2.0.0",
           "date": "2026-12-24T00:19:39Z",
@@ -1390,16 +1398,16 @@
       },
       "screenshots": [],
       "version": "1.1.13",
-      "versionDate": "2026-12-26T05:03:11Z",
+      "versionDate": "2026-12-26T07:58:46Z",
       "versionDescription": "Automatically tracked IPA from guohuiyuan/go-music-dl, upstream release v1.1.13 (embedded app version 1.1.13). Requires iOS 13.0 or later.",
       "downloadURL": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.13/music-dl-ios-unsigned.ipa",
-      "size": 15699121,
+      "size": 15697498,
       "minOSVersion": "13.0",
       "versions": [
         {
           "version": "1.1.13",
-          "date": "2026-12-26T05:03:11Z",
-          "size": 15699121,
+          "date": "2026-12-26T07:58:46Z",
+          "size": 15697498,
           "downloadURL": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.13/music-dl-ios-unsigned.ipa",
           "localizedDescription": "Automatically tracked IPA from guohuiyuan/go-music-dl, upstream release v1.1.13 (embedded app version 1.1.13). Requires iOS 13.0 or later.",
           "minOSVersion": "13.0"
@@ -1545,13 +1553,21 @@
         "privacy": []
       },
       "screenshots": [],
-      "version": "0.3.6",
-      "versionDate": "2026-12-24T23:35:44Z",
-      "versionDescription": "Automatically tracked IPA from willfaust/Madeira, upstream release v0.3.6 (embedded app version 0.3.6). Requires iOS 18.0 or later.",
-      "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.6/Madeira-0.3.6.ipa",
-      "size": 426678915,
+      "version": "0.3.13",
+      "versionDate": "2026-12-26T06:40:43Z",
+      "versionDescription": "Automatically tracked IPA from willfaust/Madeira, upstream release v0.3.13 (embedded app version 0.3.13). Requires iOS 18.0 or later.",
+      "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.13/Madeira-0.3.13.ipa",
+      "size": 435385145,
       "minOSVersion": "18.0",
       "versions": [
+        {
+          "version": "0.3.13",
+          "date": "2026-12-26T06:40:43Z",
+          "size": 435385145,
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.13/Madeira-0.3.13.ipa",
+          "localizedDescription": "Automatically tracked IPA from willfaust/Madeira, upstream release v0.3.13 (embedded app version 0.3.13). Requires iOS 18.0 or later.",
+          "minOSVersion": "18.0"
+        },
         {
           "version": "0.3.6",
           "date": "2026-12-24T23:35:44Z",
@@ -2210,13 +2226,21 @@
         "privacy": []
       },
       "screenshots": [],
-      "version": "0.4.18",
-      "versionDate": "2026-12-25T16:29:46Z",
-      "versionDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.18 (embedded app version 0.4.18). Requires iOS 15.0 or later.",
-      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.18/mydouyin-ios-0.4.18-unsigned.ipa",
-      "size": 18365630,
+      "version": "0.4.19",
+      "versionDate": "2026-12-26T11:56:04Z",
+      "versionDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.19 (embedded app version 0.4.19). Requires iOS 15.0 or later.",
+      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.19/mydouyin-ios-0.4.19-unsigned.ipa",
+      "size": 18575129,
       "minOSVersion": "15.0",
       "versions": [
+        {
+          "version": "0.4.19",
+          "date": "2026-12-26T11:56:04Z",
+          "size": 18575129,
+          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.19/mydouyin-ios-0.4.19-unsigned.ipa",
+          "localizedDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.19 (embedded app version 0.4.19). Requires iOS 15.0 or later.",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.4.18",
           "date": "2026-12-25T16:29:46Z",
@@ -2287,14 +2311,6 @@
           "size": 20554617,
           "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.9/mydouyin-ios-0.4.9-unsigned.ipa",
           "localizedDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.9 (embedded app version 0.4.9). Requires iOS 17.0 or later.",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.4.8",
-          "date": "2026-12-21T05:43:33Z",
-          "size": 19708526,
-          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.8/mydouyin-ios-0.4.8-unsigned.ipa",
-          "localizedDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.8 (embedded app version 0.4.8). Requires iOS 17.0 or later.",
           "minOSVersion": "17.0"
         }
       ]
@@ -2395,6 +2411,56 @@
     }
   ],
   "news": [
+    {
+      "title": "Upstream update: Provenance Alpha 3.4.0",
+      "identifier": "auto-Provenance-Emu-Provenance-945404301",
+      "caption": "Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
+      "date": "2026-12-26T08:48:30Z",
+      "tintColor": "6E5CE6",
+      "imageURL": "https://github.com/Provenance-Emu.png",
+      "notify": true,
+      "url": "https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"
+    },
+    {
+      "title": "Upstream update: Pocket8 2.0.1",
+      "identifier": "auto-jevonlipsey-pico-ios-945207356",
+      "caption": "Detected official release v2.0.1 from jevonlipsey/pico-ios. The IPA reports app version 2.0.1 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-26T07:56:49Z",
+      "tintColor": "FF9500",
+      "imageURL": "https://github.com/jevonlipsey.png",
+      "notify": true,
+      "url": "https://github.com/jevonlipsey/pico-ios/releases/tag/v2.0.1"
+    },
+    {
+      "title": "Upstream update: MusicDL 1.1.13",
+      "identifier": "auto-guohuiyuan-go-music-dl-945214698",
+      "caption": "Detected official release v1.1.13 from guohuiyuan/go-music-dl. The IPA reports app version 1.1.13 and requires iOS 13.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
+      "date": "2026-12-26T07:58:46Z",
+      "tintColor": "4455AA",
+      "imageURL": "https://raw.githubusercontent.com/guohuiyuan/go-music-dl/main/internal/web/templates/static/images/icon.png",
+      "notify": true,
+      "url": "https://github.com/guohuiyuan/go-music-dl/releases/tag/v1.1.13"
+    },
+    {
+      "title": "Upstream update: Madeira 0.3.13",
+      "identifier": "auto-willfaust-Madeira-944732308",
+      "caption": "Detected official release v0.3.13 from willfaust/Madeira. The IPA reports app version 0.3.13 and requires iOS 18.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-26T06:40:43Z",
+      "tintColor": "4455AA",
+      "imageURL": "https://github.com/willfaust.png",
+      "notify": true,
+      "url": "https://github.com/willfaust/Madeira/releases/tag/v0.3.13"
+    },
+    {
+      "title": "Upstream update: MyDouyin 0.4.19",
+      "identifier": "auto-margbug01-MyDouyin-946196647",
+      "caption": "Detected official release mobile-v0.4.19 from margbug01/MyDouyin. The IPA reports app version 0.4.19 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-26T11:56:04Z",
+      "tintColor": "4455AA",
+      "imageURL": "https://github.com/margbug01.png",
+      "notify": true,
+      "url": "https://github.com/margbug01/MyDouyin/releases/tag/mobile-v0.4.19"
+    },
     {
       "title": "Upstream update: Provenance Alpha 3.4.0",
       "identifier": "auto-Provenance-Emu-Provenance-943744494",
@@ -2644,56 +2710,6 @@
       "imageURL": "https://github.com/Provenance-Emu.png",
       "notify": true,
       "url": "https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"
-    },
-    {
-      "title": "Upstream update: TwinDesk 3.4.1",
-      "identifier": "auto-InukaAsith-TwinDesk-931682132",
-      "caption": "Detected official release v3.4.1 from InukaAsith/TwinDesk. The IPA reports app version 3.4.1 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-12-24T02:10:38Z",
-      "tintColor": "4455AA",
-      "imageURL": "https://github.com/InukaAsith.png",
-      "notify": true,
-      "url": "https://github.com/InukaAsith/TwinDesk/releases/tag/v3.4.1"
-    },
-    {
-      "title": "Upstream update: Madeira 0.3.0",
-      "identifier": "auto-willfaust-Madeira-932526465",
-      "caption": "Detected official release v0.3.0 from willfaust/Madeira. The IPA reports app version 0.3.0 and requires iOS 18.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-12-24T05:23:51Z",
-      "tintColor": "4455AA",
-      "imageURL": "https://github.com/willfaust.png",
-      "notify": true,
-      "url": "https://github.com/willfaust/Madeira/releases/tag/v0.3.0"
-    },
-    {
-      "title": "Upstream update: MyDouyin 0.4.14",
-      "identifier": "auto-margbug01-MyDouyin-932363860",
-      "caption": "Detected official release mobile-v0.4.14 from margbug01/MyDouyin. The IPA reports app version 0.4.14 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-12-24T04:39:41Z",
-      "tintColor": "4455AA",
-      "imageURL": "https://github.com/margbug01.png",
-      "notify": true,
-      "url": "https://github.com/margbug01/MyDouyin/releases/tag/mobile-v0.4.14"
-    },
-    {
-      "title": "Upstream update: Provenance Alpha 3.4.0",
-      "identifier": "auto-Provenance-Emu-Provenance-931381758",
-      "caption": "Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
-      "date": "2026-12-24T00:36:45Z",
-      "tintColor": "6E5CE6",
-      "imageURL": "https://github.com/Provenance-Emu.png",
-      "notify": true,
-      "url": "https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"
-    },
-    {
-      "title": "Upstream update: Pocket8 2.0.0",
-      "identifier": "auto-jevonlipsey-pico-ios-931312561",
-      "caption": "Detected official release v2.0.0 from jevonlipsey/pico-ios. The IPA reports app version 2.0.0 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-12-24T00:19:39Z",
-      "tintColor": "FF9500",
-      "imageURL": "https://github.com/jevonlipsey.png",
-      "notify": true,
-      "url": "https://github.com/jevonlipsey/pico-ios/releases/tag/v2.0.0"
     }
   ],
   "headerURL": "https://kb01111.github.io/Sideload-Sources/assets/og-image.png"
