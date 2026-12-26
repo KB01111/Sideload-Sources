@@ -41,14 +41,14 @@
       "downloadURL": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.12/music-dl-ios-unsigned.ipa"
     },
     "InukaAsith/TwinDesk": {
-      "releaseId": 497086929,
-      "tag": "v3.4.2",
-      "assetId": 939393332,
-      "assetUpdatedAt": "2026-12-25T08:07:54Z",
-      "version": "3.4.2",
+      "releaseId": 497846156,
+      "tag": "v3.5.1",
+      "assetId": 943434094,
+      "assetUpdatedAt": "2026-12-25T23:59:50Z",
+      "version": "3.5.1",
       "minOSVersion": "16.0",
-      "size": 5762227,
-      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.2/TwinDesk.ipa"
+      "size": 6294877,
+      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.5.1/TwinDesk.ipa"
     },
     "Aidoku/Aidoku": {
       "releaseId": 463867218,
@@ -344,14 +344,14 @@
       "downloadURL": "https://github.com/altstoreio/AltStore/releases/download/v2.3/AltStore_Classic_Notarized_2_3.ipa"
     },
     "FrizzleM/SideInstaller": {
-      "releaseId": 496034469,
-      "tag": "v2.7.0",
-      "assetId": 936912698,
-      "assetUpdatedAt": "2026-12-24T21:44:56Z",
-      "version": "2.7.0",
+      "releaseId": 497645103,
+      "tag": "v2.7.1",
+      "assetId": 942329588,
+      "assetUpdatedAt": "2026-12-25T19:20:20Z",
+      "version": "2.7.1",
       "minOSVersion": "17.4",
-      "size": 13499342,
-      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.0/SideInstaller.ipa"
+      "size": 13495981,
+      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.1/SideInstaller.ipa"
     },
     "Leviidev/Henge": {
       "releaseId": 441067590,
