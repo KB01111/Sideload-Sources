@@ -73,14 +73,14 @@
       "discoveredAt": "2026-12-01T17:31:18.074447Z"
     },
     "willfaust/Madeira": {
-      "releaseId": 498090811,
-      "tag": "v0.3.13",
-      "assetId": 944732308,
-      "assetUpdatedAt": "2026-12-26T05:52:18Z",
-      "version": "0.3.13",
+      "releaseId": 498896870,
+      "tag": "v0.3.19",
+      "assetId": 948813240,
+      "assetUpdatedAt": "2026-12-26T21:53:08Z",
+      "version": "0.3.19",
       "minOSVersion": "18.0",
-      "size": 435385145,
-      "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.13/Madeira-0.3.13.ipa"
+      "size": 437829083,
+      "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.19/Madeira-0.3.19.ipa"
     },
     "Xanerix/guoapp": {
       "releaseId": 465793456,
@@ -114,14 +114,14 @@
       "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/3.3.0/Provenance-3.3.0-iOS.ipa"
     },
     "jevonlipsey/pico-ios": {
-      "releaseId": 498174971,
-      "tag": "v2.0.1",
-      "assetId": 945207356,
-      "assetUpdatedAt": "2026-12-26T07:56:49Z",
-      "version": "2.0.1",
+      "releaseId": 498856796,
+      "tag": "v2.1.0",
+      "assetId": 948610213,
+      "assetUpdatedAt": "2026-12-26T21:03:00Z",
+      "version": "2.1.0",
       "minOSVersion": "15.0",
-      "size": 5035627,
-      "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v2.0.1/pocket8.ipa"
+      "size": 5043400,
+      "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v2.1.0/pocket8.ipa"
     },
     "XITRIX/iTorrent": {
       "releaseId": 464808928,

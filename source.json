@@ -251,13 +251,21 @@
       "iconURL": "https://github.com/jevonlipsey.png",
       "tintColor": "FF9500",
       "category": "games",
-      "size": 5035627,
-      "version": "2.0.1",
-      "versionDate": "2026-12-26T07:56:49Z",
-      "versionDescription": "Pocket8 upstream release v2.0.1; embedded app version 2.0.1. Requires iOS 15.0 or later.",
-      "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v2.0.1/pocket8.ipa",
+      "size": 5043400,
+      "version": "2.1.0",
+      "versionDate": "2026-12-26T21:03:00Z",
+      "versionDescription": "Pocket8 upstream release v2.1.0; embedded app version 2.1.0. Requires iOS 15.0 or later.",
+      "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v2.1.0/pocket8.ipa",
       "minOSVersion": "15.0",
       "versions": [
+        {
+          "version": "2.1.0",
+          "date": "2026-12-26T21:03:00Z",
+          "size": 5043400,
+          "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v2.1.0/pocket8.ipa",
+          "localizedDescription": "Pocket8 upstream release v2.1.0; embedded app version 2.1.0. Requires iOS 15.0 or later.",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "2.0.1",
           "date": "2026-12-26T07:56:49Z",
@@ -1553,13 +1561,21 @@
         "privacy": []
       },
       "screenshots": [],
-      "version": "0.3.13",
-      "versionDate": "2026-12-26T06:40:43Z",
-      "versionDescription": "Automatically tracked IPA from willfaust/Madeira, upstream release v0.3.13 (embedded app version 0.3.13). Requires iOS 18.0 or later.",
-      "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.13/Madeira-0.3.13.ipa",
-      "size": 435385145,
+      "version": "0.3.19",
+      "versionDate": "2026-12-26T22:30:52Z",
+      "versionDescription": "Automatically tracked IPA from willfaust/Madeira, upstream release v0.3.19 (embedded app version 0.3.19). Requires iOS 18.0 or later.",
+      "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.19/Madeira-0.3.19.ipa",
+      "size": 437829083,
       "minOSVersion": "18.0",
       "versions": [
+        {
+          "version": "0.3.19",
+          "date": "2026-12-26T22:30:52Z",
+          "size": 437829083,
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.19/Madeira-0.3.19.ipa",
+          "localizedDescription": "Automatically tracked IPA from willfaust/Madeira, upstream release v0.3.19 (embedded app version 0.3.19). Requires iOS 18.0 or later.",
+          "minOSVersion": "18.0"
+        },
         {
           "version": "0.3.13",
           "date": "2026-12-26T06:40:43Z",
@@ -2420,6 +2436,26 @@
   ],
   "news": [
     {
+      "title": "Upstream update: Pocket8 2.1.0",
+      "identifier": "auto-jevonlipsey-pico-ios-948610213",
+      "caption": "Detected official release v2.1.0 from jevonlipsey/pico-ios. The IPA reports app version 2.1.0 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-26T21:03:00Z",
+      "tintColor": "FF9500",
+      "imageURL": "https://github.com/jevonlipsey.png",
+      "notify": true,
+      "url": "https://github.com/jevonlipsey/pico-ios/releases/tag/v2.1.0"
+    },
+    {
+      "title": "Upstream update: Madeira 0.3.19",
+      "identifier": "auto-willfaust-Madeira-948813240",
+      "caption": "Detected official release v0.3.19 from willfaust/Madeira. The IPA reports app version 0.3.19 and requires iOS 18.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-26T22:30:52Z",
+      "tintColor": "4455AA",
+      "imageURL": "https://github.com/willfaust.png",
+      "notify": true,
+      "url": "https://github.com/willfaust/Madeira/releases/tag/v0.3.19"
+    },
+    {
       "title": "Upstream update: Provenance Alpha 3.4.0",
       "identifier": "auto-Provenance-Emu-Provenance-947744499",
       "caption": "Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
@@ -2698,26 +2734,6 @@
       "imageURL": "https://github.com/margbug01.png",
       "notify": true,
       "url": "https://github.com/margbug01/MyDouyin/releases/tag/mobile-v0.4.15"
-    },
-    {
-      "title": "Upstream update: TwinDesk 3.4.1",
-      "identifier": "auto-InukaAsith-TwinDesk-933208800",
-      "caption": "Detected official release v3.4.1 from InukaAsith/TwinDesk. The IPA reports app version 3.4.1 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
-      "date": "2026-12-24T08:09:47Z",
-      "tintColor": "4455AA",
-      "imageURL": "https://github.com/InukaAsith.png",
-      "notify": true,
-      "url": "https://github.com/InukaAsith/TwinDesk/releases/tag/v3.4.1"
-    },
-    {
-      "title": "Upstream update: Madeira 0.3.3",
-      "identifier": "auto-willfaust-Madeira-933691655",
-      "caption": "Detected official release v0.3.3 from willfaust/Madeira. The IPA reports app version 0.3.3 and requires iOS 18.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-12-24T11:05:15Z",
-      "tintColor": "4455AA",
-      "imageURL": "https://github.com/willfaust.png",
-      "notify": true,
-      "url": "https://github.com/willfaust/Madeira/releases/tag/v0.3.3"
     }
   ],
   "headerURL": "https://kb01111.github.io/Sideload-Sources/assets/og-image.png"

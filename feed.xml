@@ -5,12 +5,28 @@
   <id>https://kb01111.github.io/Sideload-Sources/feed.xml</id>
   <link href="https://kb01111.github.io/Sideload-Sources/feed.xml" rel="self"/>
   <link href="https://kb01111.github.io/Sideload-Sources/" rel="alternate" type="text/html"/>
-  <updated>2026-12-26T17:37:28Z</updated>
+  <updated>2026-12-26T22:30:52Z</updated>
   <author><name>KB01111</name><uri>https://github.com/KB01111</uri></author>
   <icon>https://kb01111.github.io/Sideload-Sources/assets/og-image.png</icon>
   <logo>https://kb01111.github.io/Sideload-Sources/assets/og-image.png</logo>
   <rights>Catalog metadata under the MIT License; apps remain under their upstream licenses.</rights>
   <generator uri="https://github.com/KB01111/Sideload-Sources">catalog_docs.py</generator>
+  <entry>
+    <title>Upstream update: Pocket8 2.1.0</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-jevonlipsey-pico-ios-948610213</id>
+    <link href="https://github.com/jevonlipsey/pico-ios/releases/tag/v2.1.0"/>
+    <updated>2026-12-26T21:03:00Z</updated>
+    <summary>Detected official release v2.1.0 from jevonlipsey/pico-ios. The IPA reports app version 2.1.0 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
+    <category term="catalog-update"/>
+  </entry>
+  <entry>
+    <title>Upstream update: Madeira 0.3.19</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-willfaust-Madeira-948813240</id>
+    <link href="https://github.com/willfaust/Madeira/releases/tag/v0.3.19"/>
+    <updated>2026-12-26T22:30:52Z</updated>
+    <summary>Detected official release v0.3.19 from willfaust/Madeira. The IPA reports app version 0.3.19 and requires iOS 18.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
+    <category term="catalog-update"/>
+  </entry>
   <entry>
     <title>Upstream update: Provenance Alpha 3.4.0</title>
     <id>https://kb01111.github.io/Sideload-Sources/news/auto-Provenance-Emu-Provenance-947744499</id>
@@ -233,22 +249,6 @@
     <link href="https://github.com/margbug01/MyDouyin/releases/tag/mobile-v0.4.15"/>
     <updated>2026-12-24T14:20:15Z</updated>
     <summary>Detected official release mobile-v0.4.15 from margbug01/MyDouyin. The IPA reports app version 0.4.15 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
-    <category term="catalog-update"/>
-  </entry>
-  <entry>
-    <title>Upstream update: TwinDesk 3.4.1</title>
-    <id>https://kb01111.github.io/Sideload-Sources/news/auto-InukaAsith-TwinDesk-933208800</id>
-    <link href="https://github.com/InukaAsith/TwinDesk/releases/tag/v3.4.1"/>
-    <updated>2026-12-24T08:09:47Z</updated>
-    <summary>Detected official release v3.4.1 from InukaAsith/TwinDesk. The IPA reports app version 3.4.1 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.</summary>
-    <category term="catalog-update"/>
-  </entry>
-  <entry>
-    <title>Upstream update: Madeira 0.3.3</title>
-    <id>https://kb01111.github.io/Sideload-Sources/news/auto-willfaust-Madeira-933691655</id>
-    <link href="https://github.com/willfaust/Madeira/releases/tag/v0.3.3"/>
-    <updated>2026-12-24T11:05:15Z</updated>
-    <summary>Detected official release v0.3.3 from willfaust/Madeira. The IPA reports app version 0.3.3 and requires iOS 18.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
     <category term="catalog-update"/>
   </entry>
 </feed>
