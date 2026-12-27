@@ -1,14 +1,14 @@
 {
   "projects": {
     "gunnerkidBT/TwitchAdBlock": {
-      "releaseId": 497525090,
-      "tag": "v32.5-0.1.40",
-      "assetId": 941681459,
-      "assetUpdatedAt": "2026-12-25T16:52:20Z",
+      "releaseId": 499826491,
+      "tag": "v32.5-0.1.41",
+      "assetId": 953558956,
+      "assetUpdatedAt": "2026-12-27T17:41:14Z",
       "version": "32.5",
       "minOSVersion": "16.4",
-      "size": 189408435,
-      "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.5-0.1.40/tv.twitch-32.5-TwitchAdBlock-0.1.40-no-plugins.ipa"
+      "size": 189417791,
+      "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.5-0.1.41/tv.twitch-32.5-TwitchAdBlock-0.1.41-no-plugins.ipa"
     },
     "marioparaschiv/unbound": {
       "releaseId": 459833691,
@@ -145,11 +145,11 @@
     "LiveContainer/LiveContainer": {
       "releaseId": 210969496,
       "tag": "nightly",
-      "assetId": 951399608,
-      "assetUpdatedAt": "2026-12-27T09:31:48Z",
-      "version": "3.8.17",
+      "assetId": 952393553,
+      "assetUpdatedAt": "2026-12-27T13:27:15Z",
+      "version": "3.8.18",
       "minOSVersion": "15.0",
-      "size": 3081712,
+      "size": 3088770,
       "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa"
     },
     "SideStore/SideStore": {
@@ -553,14 +553,14 @@
       "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.4/IPA-Watch-1.4-unsigned.ipa"
     },
     "margbug01/MyDouyin": {
-      "releaseId": 498360989,
-      "tag": "mobile-v0.4.19",
-      "assetId": 946196647,
-      "assetUpdatedAt": "2026-12-26T11:56:03Z",
-      "version": "0.4.19",
+      "releaseId": 499746385,
+      "tag": "mobile-v0.4.20",
+      "assetId": 953177918,
+      "assetUpdatedAt": "2026-12-27T16:18:19Z",
+      "version": "0.4.20",
       "minOSVersion": "15.0",
-      "size": 18575129,
-      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.19/mydouyin-ios-0.4.19-unsigned.ipa"
+      "size": 22596887,
+      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.20/mydouyin-ios-0.4.20-unsigned.ipa"
     },
     "ccch1mneyyy/dsh-Go": {
       "releaseId": 493205809,
