@@ -62,25 +62,24 @@
       "discoveredAt": "2026-12-01T17:31:18.074447Z"
     },
     "Leviidev/Husk": {
-      "releaseId": 434752337,
-      "tag": "3.4",
-      "assetId": 711925305,
-      "assetUpdatedAt": "2026-11-05T03:33:21Z",
-      "version": "3.4",
+      "releaseId": 499193815,
+      "tag": "3.5",
+      "assetId": 950401362,
+      "assetUpdatedAt": "2026-12-27T05:00:40Z",
+      "version": "3.5",
       "minOSVersion": "15.5",
-      "size": 142303569,
-      "downloadURL": "https://github.com/Leviidev/Husk/releases/download/3.4/Husk.ipa",
-      "discoveredAt": "2026-12-01T17:31:18.074447Z"
+      "size": 316417852,
+      "downloadURL": "https://github.com/Leviidev/Husk/releases/download/3.5/Husk.ipa"
     },
     "willfaust/Madeira": {
-      "releaseId": 498896870,
-      "tag": "v0.3.19",
-      "assetId": 948813240,
-      "assetUpdatedAt": "2026-12-26T21:53:08Z",
-      "version": "0.3.19",
+      "releaseId": 499129034,
+      "tag": "v0.3.23",
+      "assetId": 950047762,
+      "assetUpdatedAt": "2026-12-27T03:20:34Z",
+      "version": "0.3.23",
       "minOSVersion": "18.0",
-      "size": 437829083,
-      "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.19/Madeira-0.3.19.ipa"
+      "size": 446446934,
+      "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.23/Madeira-0.3.23.ipa"
     },
     "Xanerix/guoapp": {
       "releaseId": 465793456,
@@ -344,14 +343,14 @@
       "downloadURL": "https://github.com/altstoreio/AltStore/releases/download/v2.3/AltStore_Classic_Notarized_2_3.ipa"
     },
     "FrizzleM/SideInstaller": {
-      "releaseId": 497645103,
-      "tag": "v2.7.1",
-      "assetId": 942329588,
-      "assetUpdatedAt": "2026-12-25T19:20:20Z",
-      "version": "2.7.1",
+      "releaseId": 499048143,
+      "tag": "v2.7.2",
+      "assetId": 949605710,
+      "assetUpdatedAt": "2026-12-27T01:17:12Z",
+      "version": "2.7.2",
       "minOSVersion": "17.4",
-      "size": 13495981,
-      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.1/SideInstaller.ipa"
+      "size": 14057392,
+      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.2/SideInstaller.ipa"
     },
     "Leviidev/Henge": {
       "releaseId": 441067590,

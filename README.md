@@ -78,8 +78,8 @@ The catalog currently contains **55 entries** across seven categories. Everythin
 | **Games & emulators** | | | | |
 | [**Delta**](https://kb01111.github.io/Sideload-Sources/apps/delta.html) | All-in-one retro emulator (NES/SNES/N64/GBA/DS) | `1.6` | 14.0+ | [rileytestut/Delta](https://github.com/rileytestut/Delta/releases) |
 | [**Dolphin (Beta)**](https://kb01111.github.io/Sideload-Sources/apps/dolphin-beta.html) | GameCube and Wii emulator — non-jailbroken Patreon beta | `5.0.0b6` | 14.0+ | [OatmealDome/dolphin-ios](https://github.com/OatmealDome/dolphin-ios/releases) |
-| [**Husk**](https://kb01111.github.io/Sideload-Sources/apps/husk.html) | Run Android on iOS | `3.4` | 15.5+ | [Leviidev/Husk](https://github.com/Leviidev/Husk/releases) |
-| [**Madeira**](https://kb01111.github.io/Sideload-Sources/apps/madeira.html) | Run x86-64 Windows PC games on jailed iOS via FEX-Emu + Wine + DXMT | `0.3.19` | 18.0+ | [willfaust/Madeira](https://github.com/willfaust/Madeira/releases) |
+| [**Husk**](https://kb01111.github.io/Sideload-Sources/apps/husk.html) | Run Android on iOS | `3.5` | 15.5+ | [Leviidev/Husk](https://github.com/Leviidev/Husk/releases) |
+| [**Madeira**](https://kb01111.github.io/Sideload-Sources/apps/madeira.html) | Run x86-64 Windows PC games on jailed iOS via FEX-Emu + Wine + DXMT | `0.3.23` | 18.0+ | [willfaust/Madeira](https://github.com/willfaust/Madeira/releases) |
 | [**Pocket8**](https://kb01111.github.io/Sideload-Sources/apps/pocket8.html) | Open-source PICO-8 cartridge player for iOS | `2.1.0` | 15.0+ | [jevonlipsey/pico-ios](https://github.com/jevonlipsey/pico-ios/releases) |
 | [**PojavLauncher**](https://kb01111.github.io/Sideload-Sources/apps/pojavlauncher.html) | Minecraft: Java Edition on iOS (Swift/ObjC + Java) | `2.2` | 12.2+ | [PojavLauncherTeam/PojavLauncher_iOS](https://github.com/PojavLauncherTeam/PojavLauncher_iOS/releases) |
 | [**PPSSPP**](https://kb01111.github.io/Sideload-Sources/apps/ppsspp.html) | PSP emulator (iOS, Android, Desktop) | `20000.2.0` | 15.0+ | [hrydgard/ppsspp](https://github.com/hrydgard/ppsspp/releases) |
@@ -105,7 +105,7 @@ The catalog currently contains **55 entries** across seven categories. Everythin
 | [**Misaka**](https://kb01111.github.io/Sideload-Sources/apps/misaka.html) | iOS &amp; tvOS customisation for KFD &amp; MDC — successor to Cowabunga | `8.2.4 Beta` | 15.0+ | [straight-tamago/misaka](https://github.com/straight-tamago/misaka/releases) |
 | [**ModMyIPA**](https://kb01111.github.io/Sideload-Sources/apps/modmyipa.html) | Duplicate any IPA — install multiple copies side-by-side | `1.0` | 14.0+ | [powenn/ModMyIPA](https://github.com/powenn/ModMyIPA/releases) |
 | [**Reynard Browser**](https://kb01111.github.io/Sideload-Sources/apps/reynard-browser.html) | Gecko-based browser for iOS 13+ | `0.26.1` | 13.0+ | [minh-ton/reynard-browser](https://github.com/minh-ton/reynard-browser/releases) |
-| [**SideInstaller**](https://kb01111.github.io/Sideload-Sources/apps/sideinstaller.html) | Install SideStore on iOS 27, fully on-device | `2.7.1` | 17.4+ | [FrizzleM/SideInstaller](https://github.com/FrizzleM/SideInstaller/releases) |
+| [**SideInstaller**](https://kb01111.github.io/Sideload-Sources/apps/sideinstaller.html) | Install SideStore on iOS 27, fully on-device | `2.7.2` | 17.4+ | [FrizzleM/SideInstaller](https://github.com/FrizzleM/SideInstaller/releases) |
 | [**SideStore**](https://kb01111.github.io/Sideload-Sources/apps/sidestore.html) | AltStore fork - no AltServer required | `0.7.0-20260911.328+6032424a` | 15.0+ | [SideStore/SideStore](https://github.com/SideStore/SideStore/releases) |
 | [**TwinDesk**](https://kb01111.github.io/Sideload-Sources/apps/twindesk.html) | All your computers and your phone/iPhone, working as one desk. | `3.5.1` | 16.0+ | [InukaAsith/TwinDesk](https://github.com/InukaAsith/TwinDesk/releases) |
 | [**UTM SE**](https://kb01111.github.io/Sideload-Sources/apps/utm-se.html) | UTM Slow Edition — no JIT required, App Store compliant | `5.0.9` | 15.0+ | [utmapp/UTM](https://github.com/utmapp/UTM/releases) |
@@ -216,4 +216,4 @@ If this source saved you a search, a broken download or a sketchy mirror, a star
 
 The catalog tooling, documentation and generated metadata in this repository are released under the [MIT License](LICENSE). App packages remain the property of their upstream authors and are governed by their own licenses. This project is not affiliated with Apple, SideStore, AltStore, or any app vendor.
 
-<!-- seo-state:c6d934e8172c1c7a -->
+<!-- seo-state:a7ca77cef686114b -->
