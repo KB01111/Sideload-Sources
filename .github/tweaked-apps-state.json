@@ -145,11 +145,11 @@
     "LiveContainer/LiveContainer": {
       "releaseId": 210969496,
       "tag": "nightly",
-      "assetId": 901885540,
-      "assetUpdatedAt": "2026-12-18T16:08:59Z",
-      "version": "3.8.16",
+      "assetId": 951399608,
+      "assetUpdatedAt": "2026-12-27T09:31:48Z",
+      "version": "3.8.17",
       "minOSVersion": "15.0",
-      "size": 3073366,
+      "size": 3081712,
       "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa"
     },
     "SideStore/SideStore": {
@@ -573,15 +573,14 @@
       "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.3.0/dsh-go-2.3.0-ios-unsigned.ipa"
     },
     "cwuom/NeriPlayer": {
-      "releaseId": 496565137,
-      "tag": "NeriPlayer-6b7718877.12250204",
-      "assetId": 936537191,
-      "assetUpdatedAt": "2026-12-24T20:10:53Z",
+      "releaseId": 499487040,
+      "tag": "NeriPlayer-6a810de1f.12271707",
+      "assetId": 951936315,
+      "assetUpdatedAt": "2026-12-27T11:41:04Z",
       "version": "1.0.0",
       "minOSVersion": "18.0",
-      "size": 18194029,
-      "downloadURL": "https://github.com/cwuom/NeriPlayer/releases/download/NeriPlayer-6b7718877.12250204/NeriPlayer-iOS-preview-6b7718877.12250204.ipa",
-      "discoveredAt": "2026-12-25T03:26:26.260019Z"
+      "size": 18448348,
+      "downloadURL": "https://github.com/cwuom/NeriPlayer/releases/download/NeriPlayer-6a810de1f.12271707/NeriPlayer-iOS-preview-6a810de1f.12271707.ipa"
     }
   }
 }
