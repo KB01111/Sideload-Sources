@@ -2298,13 +2298,21 @@
         "privacy": []
       },
       "screenshots": [],
-      "version": "0.4.21",
-      "versionDate": "2026-12-28T10:15:41Z",
-      "versionDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.21 (embedded app version 0.4.21). Requires iOS 15.0 or later.",
-      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.21/mydouyin-ios-0.4.21-unsigned.ipa",
-      "size": 22698622,
+      "version": "0.4.22",
+      "versionDate": "2026-12-28T17:38:00Z",
+      "versionDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.22 (embedded app version 0.4.22). Requires iOS 15.0 or later.",
+      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.22/mydouyin-ios-0.4.22-unsigned.ipa",
+      "size": 22774374,
       "minOSVersion": "15.0",
       "versions": [
+        {
+          "version": "0.4.22",
+          "date": "2026-12-28T17:38:00Z",
+          "size": 22774374,
+          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.22/mydouyin-ios-0.4.22-unsigned.ipa",
+          "localizedDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.22 (embedded app version 0.4.22). Requires iOS 15.0 or later.",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.4.21",
           "date": "2026-12-28T10:15:41Z",
@@ -2375,14 +2383,6 @@
           "size": 17674596,
           "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.13/mydouyin-ios-0.4.13-unsigned.ipa",
           "localizedDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.13 (embedded app version 0.4.13). Requires iOS 15.0 or later.",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.4.12",
-          "date": "2026-12-22T17:15:35Z",
-          "size": 17582469,
-          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.12/mydouyin-ios-0.4.12-unsigned.ipa",
-          "localizedDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.12 (embedded app version 0.4.12). Requires iOS 15.0 or later.",
           "minOSVersion": "15.0"
         }
       ]
@@ -2483,6 +2483,16 @@
     }
   ],
   "news": [
+    {
+      "title": "Upstream update: MyDouyin 0.4.22",
+      "identifier": "auto-margbug01-MyDouyin-959908949",
+      "caption": "Detected official release mobile-v0.4.22 from margbug01/MyDouyin. The IPA reports app version 0.4.22 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-28T17:38:00Z",
+      "tintColor": "4455AA",
+      "imageURL": "https://github.com/margbug01.png",
+      "notify": true,
+      "url": "https://github.com/margbug01/MyDouyin/releases/tag/mobile-v0.4.22"
+    },
     {
       "title": "Upstream update: Provenance Alpha 3.4.0",
       "identifier": "auto-Provenance-Emu-Provenance-957191954",
@@ -2772,16 +2782,6 @@
       "imageURL": "https://github.com/InukaAsith.png",
       "notify": true,
       "url": "https://github.com/InukaAsith/TwinDesk/releases/tag/v3.5.1"
-    },
-    {
-      "title": "Upstream update: SideInstaller 2.7.1",
-      "identifier": "auto-FrizzleM-SideInstaller-942329588",
-      "caption": "Detected official release v2.7.1 from FrizzleM/SideInstaller. The IPA reports app version 2.7.1 and requires iOS 17.4. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-12-25T19:20:21Z",
-      "tintColor": "00C7BE",
-      "imageURL": "https://github.com/FrizzleM.png",
-      "notify": true,
-      "url": "https://github.com/FrizzleM/SideInstaller/releases/tag/v2.7.1"
     }
   ],
   "headerURL": "https://kb01111.github.io/Sideload-Sources/assets/og-image.png"
