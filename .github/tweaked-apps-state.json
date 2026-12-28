@@ -72,14 +72,14 @@
       "downloadURL": "https://github.com/Leviidev/Husk/releases/download/3.5.1/Husk.ipa"
     },
     "willfaust/Madeira": {
-      "releaseId": 499129034,
-      "tag": "v0.3.23",
-      "assetId": 950047762,
-      "assetUpdatedAt": "2026-12-27T03:20:34Z",
-      "version": "0.3.23",
+      "releaseId": 500347745,
+      "tag": "v0.3.30",
+      "assetId": 956177765,
+      "assetUpdatedAt": "2026-12-28T04:26:20Z",
+      "version": "0.3.30",
       "minOSVersion": "18.0",
-      "size": 446446934,
-      "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.23/Madeira-0.3.23.ipa"
+      "size": 447767867,
+      "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.30/Madeira-0.3.30.ipa"
     },
     "Xanerix/guoapp": {
       "releaseId": 465793456,
@@ -413,13 +413,13 @@
       "downloadURL": "https://github.com/BandarHL/BHInstagram/releases/download/1.2/bhinsta_sideloaded.ipa"
     },
     "Provenance-Emu/Provenance#alpha": {
-      "releaseId": 498680787,
+      "releaseId": 500358102,
       "tag": "alpha",
-      "assetId": 947744499,
-      "assetUpdatedAt": "2026-12-26T17:37:11Z",
+      "assetId": 956232521,
+      "assetUpdatedAt": "2026-12-28T04:39:05Z",
       "version": "3.4.0",
       "minOSVersion": "17.0",
-      "size": 827751653,
+      "size": 827948080,
       "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa"
     },
     "utmapp/UTM#hv": {
