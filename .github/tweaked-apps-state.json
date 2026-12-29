@@ -41,14 +41,14 @@
       "downloadURL": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.13/music-dl-ios-unsigned.ipa"
     },
     "InukaAsith/TwinDesk": {
-      "releaseId": 500534245,
-      "tag": "v3.6.3",
-      "assetId": 957454498,
-      "assetUpdatedAt": "2026-12-28T09:24:53Z",
-      "version": "3.6.3",
+      "releaseId": 502262117,
+      "tag": "v3.6.4",
+      "assetId": 964585697,
+      "assetUpdatedAt": "2026-12-29T11:06:22Z",
+      "version": "3.6.4",
       "minOSVersion": "16.0",
-      "size": 7245358,
-      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.6.3/TwinDesk.ipa"
+      "size": 7233009,
+      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.6.4/TwinDesk.ipa"
     },
     "Aidoku/Aidoku": {
       "releaseId": 463867218,
@@ -413,13 +413,13 @@
       "downloadURL": "https://github.com/BandarHL/BHInstagram/releases/download/1.2/bhinsta_sideloaded.ipa"
     },
     "Provenance-Emu/Provenance#alpha": {
-      "releaseId": 500559492,
+      "releaseId": 502008978,
       "tag": "alpha",
-      "assetId": 957191954,
-      "assetUpdatedAt": "2026-12-28T08:29:03Z",
+      "assetId": 963505048,
+      "assetUpdatedAt": "2026-12-29T07:20:50Z",
       "version": "3.4.0",
       "minOSVersion": "17.0",
-      "size": 827945921,
+      "size": 827880737,
       "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa"
     },
     "utmapp/UTM#hv": {
