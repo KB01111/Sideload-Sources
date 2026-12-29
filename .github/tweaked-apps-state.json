@@ -41,14 +41,14 @@
       "downloadURL": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.13/music-dl-ios-unsigned.ipa"
     },
     "InukaAsith/TwinDesk": {
-      "releaseId": 502262117,
-      "tag": "v3.6.4",
-      "assetId": 964585697,
-      "assetUpdatedAt": "2026-12-29T11:06:22Z",
-      "version": "3.6.4",
+      "releaseId": 502409794,
+      "tag": "v3.6.5",
+      "assetId": 965182267,
+      "assetUpdatedAt": "2026-12-29T13:11:42Z",
+      "version": "3.6.5",
       "minOSVersion": "16.0",
-      "size": 7233009,
-      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.6.4/TwinDesk.ipa"
+      "size": 7656922,
+      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.6.5/TwinDesk.ipa"
     },
     "Aidoku/Aidoku": {
       "releaseId": 463867218,
@@ -343,14 +343,14 @@
       "downloadURL": "https://github.com/altstoreio/AltStore/releases/download/v2.3/AltStore_Classic_Notarized_2_3.ipa"
     },
     "FrizzleM/SideInstaller": {
-      "releaseId": 500778162,
-      "tag": "v2.7.3",
-      "assetId": 958097846,
-      "assetUpdatedAt": "2026-12-28T11:36:43Z",
-      "version": "2.7.3",
+      "releaseId": 502796575,
+      "tag": "v2.7.4",
+      "assetId": 966604917,
+      "assetUpdatedAt": "2026-12-29T17:56:22Z",
+      "version": "2.7.4",
       "minOSVersion": "17.4",
-      "size": 14065473,
-      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.3/SideInstaller.ipa"
+      "size": 14075619,
+      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.4/SideInstaller.ipa"
     },
     "Leviidev/Henge": {
       "releaseId": 441067590,
@@ -413,13 +413,13 @@
       "downloadURL": "https://github.com/BandarHL/BHInstagram/releases/download/1.2/bhinsta_sideloaded.ipa"
     },
     "Provenance-Emu/Provenance#alpha": {
-      "releaseId": 502008978,
+      "releaseId": 502486281,
       "tag": "alpha",
-      "assetId": 963505048,
-      "assetUpdatedAt": "2026-12-29T07:20:50Z",
+      "assetId": 965473414,
+      "assetUpdatedAt": "2026-12-29T14:12:04Z",
       "version": "3.4.0",
       "minOSVersion": "17.0",
-      "size": 827880737,
+      "size": 828059883,
       "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa"
     },
     "utmapp/UTM#hv": {
@@ -553,14 +553,14 @@
       "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.4/IPA-Watch-1.4-unsigned.ipa"
     },
     "margbug01/MyDouyin": {
-      "releaseId": 501233400,
-      "tag": "mobile-v0.4.22",
-      "assetId": 959908949,
-      "assetUpdatedAt": "2026-12-28T17:37:49Z",
-      "version": "0.4.22",
+      "releaseId": 502535860,
+      "tag": "mobile-v0.4.23",
+      "assetId": 965654635,
+      "assetUpdatedAt": "2026-12-29T14:46:31Z",
+      "version": "0.4.23",
       "minOSVersion": "15.0",
-      "size": 22774374,
-      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.22/mydouyin-ios-0.4.22-unsigned.ipa"
+      "size": 22933400,
+      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.23/mydouyin-ios-0.4.23-unsigned.ipa"
     },
     "ccch1mneyyy/dsh-Go": {
       "releaseId": 493205809,
