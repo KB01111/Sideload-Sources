@@ -5,12 +5,20 @@
   <id>https://kb01111.github.io/Sideload-Sources/feed.xml</id>
   <link href="https://kb01111.github.io/Sideload-Sources/feed.xml" rel="self"/>
   <link href="https://kb01111.github.io/Sideload-Sources/" rel="alternate" type="text/html"/>
-  <updated>2026-12-28T17:38:00Z</updated>
+  <updated>2026-12-29T06:30:48Z</updated>
   <author><name>KB01111</name><uri>https://github.com/KB01111</uri></author>
   <icon>https://kb01111.github.io/Sideload-Sources/assets/og-image.png</icon>
   <logo>https://kb01111.github.io/Sideload-Sources/assets/og-image.png</logo>
   <rights>Catalog metadata under the MIT License; apps remain under their upstream licenses.</rights>
   <generator uri="https://github.com/KB01111/Sideload-Sources">catalog_docs.py</generator>
+  <entry>
+    <title>Upstream update: Madeira 0.3.31</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-willfaust-Madeira-963285401</id>
+    <link href="https://github.com/willfaust/Madeira/releases/tag/v0.3.31"/>
+    <updated>2026-12-29T06:30:48Z</updated>
+    <summary>Detected official release v0.3.31 from willfaust/Madeira. The IPA reports app version 0.3.31 and requires iOS 18.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
+    <category term="catalog-update"/>
+  </entry>
   <entry>
     <title>Upstream update: MyDouyin 0.4.22</title>
     <id>https://kb01111.github.io/Sideload-Sources/news/auto-margbug01-MyDouyin-959908949</id>
@@ -241,14 +249,6 @@
     <link href="https://github.com/InukaAsith/TwinDesk/releases/tag/v3.5.1"/>
     <updated>2026-12-26T01:54:53Z</updated>
     <summary>Detected official release v3.5.1 from InukaAsith/TwinDesk. The IPA reports app version 3.5.1 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.</summary>
-    <category term="catalog-update"/>
-  </entry>
-  <entry>
-    <title>Upstream update: TwinDesk 3.5.1</title>
-    <id>https://kb01111.github.io/Sideload-Sources/news/auto-InukaAsith-TwinDesk-943434094</id>
-    <link href="https://github.com/InukaAsith/TwinDesk/releases/tag/v3.5.1"/>
-    <updated>2026-12-26T00:15:36Z</updated>
-    <summary>Detected official release v3.5.1 from InukaAsith/TwinDesk. The IPA reports app version 3.5.1 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
     <category term="catalog-update"/>
   </entry>
 </feed>

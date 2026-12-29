@@ -1593,13 +1593,21 @@
         "privacy": []
       },
       "screenshots": [],
-      "version": "0.3.30",
-      "versionDate": "2026-12-28T04:27:03Z",
-      "versionDescription": "Automatically tracked IPA from willfaust/Madeira, upstream release v0.3.30 (embedded app version 0.3.30). Requires iOS 18.0 or later.",
-      "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.30/Madeira-0.3.30.ipa",
-      "size": 447767867,
+      "version": "0.3.31",
+      "versionDate": "2026-12-29T06:30:48Z",
+      "versionDescription": "Automatically tracked IPA from willfaust/Madeira, upstream release v0.3.31 (embedded app version 0.3.31). Requires iOS 18.0 or later.",
+      "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.31/Madeira-0.3.31.ipa",
+      "size": 447796869,
       "minOSVersion": "18.0",
       "versions": [
+        {
+          "version": "0.3.31",
+          "date": "2026-12-29T06:30:48Z",
+          "size": 447796869,
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.31/Madeira-0.3.31.ipa",
+          "localizedDescription": "Automatically tracked IPA from willfaust/Madeira, upstream release v0.3.31 (embedded app version 0.3.31). Requires iOS 18.0 or later.",
+          "minOSVersion": "18.0"
+        },
         {
           "version": "0.3.30",
           "date": "2026-12-28T04:27:03Z",
@@ -2484,6 +2492,16 @@
   ],
   "news": [
     {
+      "title": "Upstream update: Madeira 0.3.31",
+      "identifier": "auto-willfaust-Madeira-963285401",
+      "caption": "Detected official release v0.3.31 from willfaust/Madeira. The IPA reports app version 0.3.31 and requires iOS 18.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-29T06:30:48Z",
+      "tintColor": "4455AA",
+      "imageURL": "https://github.com/willfaust.png",
+      "notify": true,
+      "url": "https://github.com/willfaust/Madeira/releases/tag/v0.3.31"
+    },
+    {
       "title": "Upstream update: MyDouyin 0.4.22",
       "identifier": "auto-margbug01-MyDouyin-959908949",
       "caption": "Detected official release mobile-v0.4.22 from margbug01/MyDouyin. The IPA reports app version 0.4.22 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
@@ -2768,16 +2786,6 @@
       "identifier": "auto-InukaAsith-TwinDesk-943878184",
       "caption": "Detected official release v3.5.1 from InukaAsith/TwinDesk. The IPA reports app version 3.5.1 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
       "date": "2026-12-26T01:54:53Z",
-      "tintColor": "4455AA",
-      "imageURL": "https://github.com/InukaAsith.png",
-      "notify": true,
-      "url": "https://github.com/InukaAsith/TwinDesk/releases/tag/v3.5.1"
-    },
-    {
-      "title": "Upstream update: TwinDesk 3.5.1",
-      "identifier": "auto-InukaAsith-TwinDesk-943434094",
-      "caption": "Detected official release v3.5.1 from InukaAsith/TwinDesk. The IPA reports app version 3.5.1 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-12-26T00:15:36Z",
       "tintColor": "4455AA",
       "imageURL": "https://github.com/InukaAsith.png",
       "notify": true,
