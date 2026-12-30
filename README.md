@@ -136,7 +136,7 @@ The catalog currently contains **55 entries** across seven categories. Everythin
 | [**Twitter/X Mods (BHTwitter + NeoFreeBird)**](https://kb01111.github.io/Sideload-Sources/apps/twitter-x-mods-bhtwitter-plus-neofreebird.html) | Modified X/Twitter builds with ad blocking and downloads | `6.12.0` | 15.4+ | [NeoFreeBird/app](https://github.com/NeoFreeBird/app/releases) |
 | **Books & reading** | | | | |
 | [**Breeze**](https://kb01111.github.io/Sideload-Sources/apps/breeze.html) | Flutter manga and comic reader with plugin sources | `3.1.5` | 15.0+ | [breeze-project-org/Breeze](https://github.com/breeze-project-org/Breeze/releases) |
-| [**Paperback**](https://kb01111.github.io/Sideload-Sources/apps/paperback.html) | Manga reader — extensions, tracking &amp; downloads | `0.8.11` | 13.0+ | [Paperback-iOS/app](https://github.com/Paperback-iOS/app/releases) |
+| [**Paperback**](https://kb01111.github.io/Sideload-Sources/apps/paperback.html) | Manga reader — extensions, tracking &amp; downloads | `0.9` | 15.0+ | [Paperback-iOS/app](https://github.com/Paperback-iOS/app/releases) |
 <!-- CATALOG:END -->
 
 The table is generated from `source.json` by the updater. Each app name links to its static page on the catalog site. If a row looks wrong, the upstream release metadata is the source of truth.
@@ -216,4 +216,4 @@ If this source saved you a search, a broken download or a sketchy mirror, a star
 
 The catalog tooling, documentation and generated metadata in this repository are released under the [MIT License](LICENSE). App packages remain the property of their upstream authors and are governed by their own licenses. This project is not affiliated with Apple, SideStore, AltStore, or any app vendor.
 
-<!-- seo-state:f01438379929160f -->
+<!-- seo-state:65537f82aa27757e -->

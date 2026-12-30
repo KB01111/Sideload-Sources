@@ -87,17 +87,17 @@
       "iconURL": "https://github.com/Provenance-Emu.png",
       "tintColor": "6E5CE6",
       "category": "games",
-      "size": 828059883,
+      "size": 828001059,
       "version": "3.4.0",
-      "versionDate": "2026-12-29T14:12:42Z",
+      "versionDate": "2026-12-29T20:38:25Z",
       "versionDescription": "Provenance Alpha upstream release alpha; embedded app version 3.4.0. Requires iOS 17.0 or later.",
       "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
       "minOSVersion": "17.0",
       "versions": [
         {
           "version": "3.4.0",
-          "date": "2026-12-29T14:12:42Z",
-          "size": 828059883,
+          "date": "2026-12-29T20:38:25Z",
+          "size": 828001059,
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
           "localizedDescription": "Provenance Alpha upstream release alpha; embedded app version 3.4.0. Requires iOS 17.0 or later.",
           "minOSVersion": "17.0"
@@ -1017,13 +1017,21 @@
       "iconURL": "https://github.com/Paperback-iOS.png",
       "tintColor": "FF9F0A",
       "category": "books",
-      "size": 13597210,
-      "version": "0.8.11",
-      "versionDate": "2025-05-20T13:56:35Z",
-      "versionDescription": "Paperback upstream release v0.8.11-r2; embedded app version 0.8.11. Requires iOS 13.0 or later.",
-      "downloadURL": "https://github.com/Paperback-iOS/app/releases/download/v0.8.11-r2/Paperback.ipa",
-      "minOSVersion": "13.0",
+      "size": 21596658,
+      "version": "0.9",
+      "versionDate": "2026-12-29T19:40:57Z",
+      "versionDescription": "Paperback upstream release v0.9-r223; embedded app version 0.9. Requires iOS 15.0 or later.",
+      "downloadURL": "https://github.com/Paperback-iOS/app/releases/download/v0.9-r223/Paperback.ipa",
+      "minOSVersion": "15.0",
       "versions": [
+        {
+          "version": "0.9",
+          "date": "2026-12-29T19:40:57Z",
+          "size": 21596658,
+          "downloadURL": "https://github.com/Paperback-iOS/app/releases/download/v0.9-r223/Paperback.ipa",
+          "localizedDescription": "Paperback upstream release v0.9-r223; embedded app version 0.9. Requires iOS 15.0 or later.",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.8.11",
           "date": "2025-05-20T13:56:35Z",
@@ -2493,6 +2501,26 @@
   "news": [
     {
       "title": "Upstream update: Provenance Alpha 3.4.0",
+      "identifier": "auto-Provenance-Emu-Provenance-967354837",
+      "caption": "Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
+      "date": "2026-12-29T20:38:25Z",
+      "tintColor": "6E5CE6",
+      "imageURL": "https://github.com/Provenance-Emu.png",
+      "notify": true,
+      "url": "https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"
+    },
+    {
+      "title": "Upstream update: Paperback 0.9",
+      "identifier": "auto-Paperback-iOS-app-967097583",
+      "caption": "Detected official release v0.9-r223 from Paperback-iOS/app. The IPA reports app version 0.9 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-29T19:40:57Z",
+      "tintColor": "FF9F0A",
+      "imageURL": "https://github.com/Paperback-iOS.png",
+      "notify": true,
+      "url": "https://github.com/Paperback-iOS/app/releases/tag/v0.9-r223"
+    },
+    {
+      "title": "Upstream update: Provenance Alpha 3.4.0",
       "identifier": "auto-Provenance-Emu-Provenance-965473414",
       "caption": "Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
       "date": "2026-12-29T14:12:42Z",
@@ -2770,26 +2798,6 @@
       "imageURL": "https://raw.githubusercontent.com/ahalotaibi/IPA-Watch/v1.3.1/ios/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "notify": true,
       "url": "https://github.com/ahalotaibi/IPA-Watch/releases/tag/v1.4"
-    },
-    {
-      "title": "Upstream update: Provenance Alpha 3.4.0",
-      "identifier": "auto-Provenance-Emu-Provenance-945404301",
-      "caption": "Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
-      "date": "2026-12-26T08:48:30Z",
-      "tintColor": "6E5CE6",
-      "imageURL": "https://github.com/Provenance-Emu.png",
-      "notify": true,
-      "url": "https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"
-    },
-    {
-      "title": "Upstream update: Pocket8 2.0.1",
-      "identifier": "auto-jevonlipsey-pico-ios-945207356",
-      "caption": "Detected official release v2.0.1 from jevonlipsey/pico-ios. The IPA reports app version 2.0.1 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-12-26T07:56:49Z",
-      "tintColor": "FF9500",
-      "imageURL": "https://github.com/jevonlipsey.png",
-      "notify": true,
-      "url": "https://github.com/jevonlipsey/pico-ios/releases/tag/v2.0.1"
     }
   ],
   "headerURL": "https://kb01111.github.io/Sideload-Sources/assets/og-image.png"

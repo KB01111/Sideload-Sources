@@ -413,13 +413,13 @@
       "downloadURL": "https://github.com/BandarHL/BHInstagram/releases/download/1.2/bhinsta_sideloaded.ipa"
     },
     "Provenance-Emu/Provenance#alpha": {
-      "releaseId": 502486281,
+      "releaseId": 502995596,
       "tag": "alpha",
-      "assetId": 965473414,
-      "assetUpdatedAt": "2026-12-29T14:12:04Z",
+      "assetId": 967354837,
+      "assetUpdatedAt": "2026-12-29T20:38:07Z",
       "version": "3.4.0",
       "minOSVersion": "17.0",
-      "size": 828059883,
+      "size": 828001059,
       "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa"
     },
     "utmapp/UTM#hv": {
@@ -483,14 +483,14 @@
       "downloadURL": "https://github.com/straight-tamago/misaka/releases/download/8.2.4/misaka-v8.2.4.ipa"
     },
     "Paperback-iOS/app": {
-      "releaseId": 219794874,
-      "tag": "v0.8.11-r2",
-      "assetId": 256372732,
-      "assetUpdatedAt": "2025-05-20T13:55:37Z",
-      "version": "0.8.11",
-      "minOSVersion": "13.0",
-      "size": 13597210,
-      "downloadURL": "https://github.com/Paperback-iOS/app/releases/download/v0.8.11-r2/Paperback.ipa"
+      "releaseId": 502926642,
+      "tag": "v0.9-r223",
+      "assetId": 967097583,
+      "assetUpdatedAt": "2026-12-29T19:40:52Z",
+      "version": "0.9",
+      "minOSVersion": "15.0",
+      "size": 21596658,
+      "downloadURL": "https://github.com/Paperback-iOS/app/releases/download/v0.9-r223/Paperback.ipa"
     },
     "Paisseon/Azula": {
       "releaseId": 95908911,
