@@ -553,14 +553,14 @@
       "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.4/IPA-Watch-1.4-unsigned.ipa"
     },
     "margbug01/MyDouyin": {
-      "releaseId": 502535860,
-      "tag": "mobile-v0.4.23",
-      "assetId": 965654635,
-      "assetUpdatedAt": "2026-12-29T14:46:31Z",
-      "version": "0.4.23",
+      "releaseId": 503608394,
+      "tag": "mobile-v0.4.24",
+      "assetId": 970316604,
+      "assetUpdatedAt": "2026-12-30T08:04:50Z",
+      "version": "0.4.24",
       "minOSVersion": "15.0",
-      "size": 22933400,
-      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.23/mydouyin-ios-0.4.23-unsigned.ipa"
+      "size": 22949347,
+      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.24/mydouyin-ios-0.4.24-unsigned.ipa"
     },
     "ccch1mneyyy/dsh-Go": {
       "releaseId": 493205809,

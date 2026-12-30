@@ -2314,13 +2314,21 @@
         "privacy": []
       },
       "screenshots": [],
-      "version": "0.4.23",
-      "versionDate": "2026-12-29T14:46:52Z",
-      "versionDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.23 (embedded app version 0.4.23). Requires iOS 15.0 or later.",
-      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.23/mydouyin-ios-0.4.23-unsigned.ipa",
-      "size": 22933400,
+      "version": "0.4.24",
+      "versionDate": "2026-12-30T08:05:11Z",
+      "versionDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.24 (embedded app version 0.4.24). Requires iOS 15.0 or later.",
+      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.24/mydouyin-ios-0.4.24-unsigned.ipa",
+      "size": 22949347,
       "minOSVersion": "15.0",
       "versions": [
+        {
+          "version": "0.4.24",
+          "date": "2026-12-30T08:05:11Z",
+          "size": 22949347,
+          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.24/mydouyin-ios-0.4.24-unsigned.ipa",
+          "localizedDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.24 (embedded app version 0.4.24). Requires iOS 15.0 or later.",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.4.23",
           "date": "2026-12-29T14:46:52Z",
@@ -2391,14 +2399,6 @@
           "size": 18209190,
           "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.15/mydouyin-ios-0.4.15-unsigned.ipa",
           "localizedDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.15 (embedded app version 0.4.15). Requires iOS 15.0 or later.",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.4.14",
-          "date": "2026-12-24T04:39:41Z",
-          "size": 17778910,
-          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.14/mydouyin-ios-0.4.14-unsigned.ipa",
-          "localizedDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.14 (embedded app version 0.4.14). Requires iOS 15.0 or later.",
           "minOSVersion": "15.0"
         }
       ]
@@ -2499,6 +2499,16 @@
     }
   ],
   "news": [
+    {
+      "title": "Upstream update: MyDouyin 0.4.24",
+      "identifier": "auto-margbug01-MyDouyin-970316604",
+      "caption": "Detected official release mobile-v0.4.24 from margbug01/MyDouyin. The IPA reports app version 0.4.24 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-30T08:05:11Z",
+      "tintColor": "4455AA",
+      "imageURL": "https://github.com/margbug01.png",
+      "notify": true,
+      "url": "https://github.com/margbug01/MyDouyin/releases/tag/mobile-v0.4.24"
+    },
     {
       "title": "Upstream update: Provenance Alpha 3.4.0",
       "identifier": "auto-Provenance-Emu-Provenance-969306712",
@@ -2788,16 +2798,6 @@
       "imageURL": "https://github.com/willfaust.png",
       "notify": true,
       "url": "https://github.com/willfaust/Madeira/releases/tag/v0.3.19"
-    },
-    {
-      "title": "Upstream update: Provenance Alpha 3.4.0",
-      "identifier": "auto-Provenance-Emu-Provenance-947744499",
-      "caption": "Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
-      "date": "2026-12-26T17:37:28Z",
-      "tintColor": "6E5CE6",
-      "imageURL": "https://github.com/Provenance-Emu.png",
-      "notify": true,
-      "url": "https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"
     }
   ],
   "headerURL": "https://kb01111.github.io/Sideload-Sources/assets/og-image.png"
