@@ -87,17 +87,17 @@
       "iconURL": "https://github.com/Provenance-Emu.png",
       "tintColor": "6E5CE6",
       "category": "games",
-      "size": 828130079,
+      "size": 828131208,
       "version": "3.4.0",
-      "versionDate": "2026-12-31T11:59:36Z",
+      "versionDate": "2026-12-31T14:25:36Z",
       "versionDescription": "Provenance Alpha upstream release alpha; embedded app version 3.4.0. Requires iOS 17.0 or later.",
       "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
       "minOSVersion": "17.0",
       "versions": [
         {
           "version": "3.4.0",
-          "date": "2026-12-31T11:59:36Z",
-          "size": 828130079,
+          "date": "2026-12-31T14:25:36Z",
+          "size": 828131208,
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
           "localizedDescription": "Provenance Alpha upstream release alpha; embedded app version 3.4.0. Requires iOS 17.0 or later.",
           "minOSVersion": "17.0"
@@ -384,13 +384,21 @@
       "iconURL": "https://github.com/LiveContainer.png",
       "tintColor": "AF52DE",
       "category": "utilities",
-      "size": 3088770,
-      "version": "3.8.18",
-      "versionDate": "2026-12-27T13:27:15Z",
-      "versionDescription": "LiveContainer upstream release nightly; embedded app version 3.8.18. Requires iOS 15.0 or later.",
+      "size": 3110633,
+      "version": "3.8.19",
+      "versionDate": "2026-12-31T17:40:21Z",
+      "versionDescription": "LiveContainer upstream release nightly; embedded app version 3.8.19. Requires iOS 15.0 or later.",
       "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
       "minOSVersion": "15.0",
       "versions": [
+        {
+          "version": "3.8.19",
+          "date": "2026-12-31T17:40:21Z",
+          "size": 3110633,
+          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
+          "localizedDescription": "LiveContainer upstream release nightly; embedded app version 3.8.19. Requires iOS 15.0 or later.",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "3.8.18",
           "date": "2026-12-27T13:27:15Z",
@@ -2314,13 +2322,21 @@
         "privacy": []
       },
       "screenshots": [],
-      "version": "0.4.25",
-      "versionDate": "2026-12-31T05:55:41Z",
-      "versionDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.25 (embedded app version 0.4.25). Requires iOS 15.0 or later.",
-      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.25/mydouyin-ios-0.4.25-unsigned.ipa",
-      "size": 23171093,
+      "version": "0.4.26",
+      "versionDate": "2026-12-31T15:16:14Z",
+      "versionDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.26 (embedded app version 0.4.26). Requires iOS 15.0 or later.",
+      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.26/mydouyin-ios-0.4.26-unsigned.ipa",
+      "size": 23202543,
       "minOSVersion": "15.0",
       "versions": [
+        {
+          "version": "0.4.26",
+          "date": "2026-12-31T15:16:14Z",
+          "size": 23202543,
+          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.26/mydouyin-ios-0.4.26-unsigned.ipa",
+          "localizedDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.26 (embedded app version 0.4.26). Requires iOS 15.0 or later.",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.4.25",
           "date": "2026-12-31T05:55:41Z",
@@ -2391,14 +2407,6 @@
           "size": 18383348,
           "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.17/mydouyin-ios-0.4.17-unsigned.ipa",
           "localizedDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.17 (embedded app version 0.4.17). Requires iOS 15.0 or later.",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.4.16",
-          "date": "2026-12-25T05:17:52Z",
-          "size": 18361483,
-          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.16/mydouyin-ios-0.4.16-unsigned.ipa",
-          "localizedDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.16 (embedded app version 0.4.16). Requires iOS 15.0 or later.",
           "minOSVersion": "15.0"
         }
       ]
@@ -2499,6 +2507,36 @@
     }
   ],
   "news": [
+    {
+      "title": "Upstream update: Provenance Alpha 3.4.0",
+      "identifier": "auto-Provenance-Emu-Provenance-978474448",
+      "caption": "Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
+      "date": "2026-12-31T14:25:36Z",
+      "tintColor": "6E5CE6",
+      "imageURL": "https://github.com/Provenance-Emu.png",
+      "notify": true,
+      "url": "https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"
+    },
+    {
+      "title": "Upstream update: LiveContainer 3.8.19",
+      "identifier": "auto-LiveContainer-LiveContainer-979372927",
+      "caption": "Detected official release nightly from LiveContainer/LiveContainer. The IPA reports app version 3.8.19 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-31T17:40:21Z",
+      "tintColor": "AF52DE",
+      "imageURL": "https://github.com/LiveContainer.png",
+      "notify": true,
+      "url": "https://github.com/LiveContainer/LiveContainer/releases/tag/nightly"
+    },
+    {
+      "title": "Upstream update: MyDouyin 0.4.26",
+      "identifier": "auto-margbug01-MyDouyin-978710248",
+      "caption": "Detected official release mobile-v0.4.26 from margbug01/MyDouyin. The IPA reports app version 0.4.26 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-31T15:16:14Z",
+      "tintColor": "4455AA",
+      "imageURL": "https://github.com/margbug01.png",
+      "notify": true,
+      "url": "https://github.com/margbug01/MyDouyin/releases/tag/mobile-v0.4.26"
+    },
     {
       "title": "Upstream update: Provenance Alpha 3.4.0",
       "identifier": "auto-Provenance-Emu-Provenance-977799138",
@@ -2768,36 +2806,6 @@
       "imageURL": "https://github.com/margbug01.png",
       "notify": true,
       "url": "https://github.com/margbug01/MyDouyin/releases/tag/mobile-v0.4.20"
-    },
-    {
-      "title": "Upstream update: LiveContainer 3.8.17",
-      "identifier": "auto-LiveContainer-LiveContainer-951399608",
-      "caption": "Detected official release nightly from LiveContainer/LiveContainer. The IPA reports app version 3.8.17 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-12-27T09:31:48Z",
-      "tintColor": "AF52DE",
-      "imageURL": "https://github.com/LiveContainer.png",
-      "notify": true,
-      "url": "https://github.com/LiveContainer/LiveContainer/releases/tag/nightly"
-    },
-    {
-      "title": "Upstream update: NeriPlayer 1.0.0",
-      "identifier": "auto-cwuom-NeriPlayer-951936315",
-      "caption": "Detected official release NeriPlayer-6a810de1f.12271707 from cwuom/NeriPlayer. The IPA reports app version 1.0.0 and requires iOS 18.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
-      "date": "2026-12-27T11:41:19Z",
-      "tintColor": "4455AA",
-      "imageURL": "https://github.com/cwuom.png",
-      "notify": true,
-      "url": "https://github.com/cwuom/NeriPlayer/releases/tag/NeriPlayer-6a810de1f.12271707"
-    },
-    {
-      "title": "Upstream update: Husk 3.5",
-      "identifier": "auto-Leviidev-Husk-950401362",
-      "caption": "Detected official release 3.5 from Leviidev/Husk. The IPA reports app version 3.5 and requires iOS 15.5. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-12-27T05:00:57Z",
-      "tintColor": "4455AA",
-      "imageURL": "https://github.com/Leviidev.png",
-      "notify": true,
-      "url": "https://github.com/Leviidev/Husk/releases/tag/3.5"
     }
   ],
   "headerURL": "https://kb01111.github.io/Sideload-Sources/assets/og-image.png"
