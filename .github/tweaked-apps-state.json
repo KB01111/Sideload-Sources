@@ -413,13 +413,13 @@
       "downloadURL": "https://github.com/BandarHL/BHInstagram/releases/download/1.2/bhinsta_sideloaded.ipa"
     },
     "Provenance-Emu/Provenance#alpha": {
-      "releaseId": 503920026,
+      "releaseId": 504928612,
       "tag": "alpha",
-      "assetId": 971657847,
-      "assetUpdatedAt": "2026-12-30T12:47:49Z",
+      "assetId": 976044354,
+      "assetUpdatedAt": "2026-12-31T05:00:01Z",
       "version": "3.4.0",
       "minOSVersion": "17.0",
-      "size": 828138587,
+      "size": 828006391,
       "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa"
     },
     "utmapp/UTM#hv": {
@@ -553,14 +553,14 @@
       "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.4/IPA-Watch-1.4-unsigned.ipa"
     },
     "margbug01/MyDouyin": {
-      "releaseId": 503608394,
-      "tag": "mobile-v0.4.24",
-      "assetId": 970316604,
-      "assetUpdatedAt": "2026-12-30T08:04:50Z",
-      "version": "0.4.24",
+      "releaseId": 504972107,
+      "tag": "mobile-v0.4.25",
+      "assetId": 976261414,
+      "assetUpdatedAt": "2026-12-31T05:55:35Z",
+      "version": "0.4.25",
       "minOSVersion": "15.0",
-      "size": 22949347,
-      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.24/mydouyin-ios-0.4.24-unsigned.ipa"
+      "size": 23171093,
+      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.25/mydouyin-ios-0.4.25-unsigned.ipa"
     },
     "ccch1mneyyy/dsh-Go": {
       "releaseId": 493205809,

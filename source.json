@@ -87,17 +87,17 @@
       "iconURL": "https://github.com/Provenance-Emu.png",
       "tintColor": "6E5CE6",
       "category": "games",
-      "size": 828138587,
+      "size": 828006391,
       "version": "3.4.0",
-      "versionDate": "2026-12-30T12:48:05Z",
+      "versionDate": "2026-12-31T05:00:31Z",
       "versionDescription": "Provenance Alpha upstream release alpha; embedded app version 3.4.0. Requires iOS 17.0 or later.",
       "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
       "minOSVersion": "17.0",
       "versions": [
         {
           "version": "3.4.0",
-          "date": "2026-12-30T12:48:05Z",
-          "size": 828138587,
+          "date": "2026-12-31T05:00:31Z",
+          "size": 828006391,
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
           "localizedDescription": "Provenance Alpha upstream release alpha; embedded app version 3.4.0. Requires iOS 17.0 or later.",
           "minOSVersion": "17.0"
@@ -2314,13 +2314,21 @@
         "privacy": []
       },
       "screenshots": [],
-      "version": "0.4.24",
-      "versionDate": "2026-12-30T08:05:11Z",
-      "versionDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.24 (embedded app version 0.4.24). Requires iOS 15.0 or later.",
-      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.24/mydouyin-ios-0.4.24-unsigned.ipa",
-      "size": 22949347,
+      "version": "0.4.25",
+      "versionDate": "2026-12-31T05:55:41Z",
+      "versionDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.25 (embedded app version 0.4.25). Requires iOS 15.0 or later.",
+      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.25/mydouyin-ios-0.4.25-unsigned.ipa",
+      "size": 23171093,
       "minOSVersion": "15.0",
       "versions": [
+        {
+          "version": "0.4.25",
+          "date": "2026-12-31T05:55:41Z",
+          "size": 23171093,
+          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.25/mydouyin-ios-0.4.25-unsigned.ipa",
+          "localizedDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.25 (embedded app version 0.4.25). Requires iOS 15.0 or later.",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.4.24",
           "date": "2026-12-30T08:05:11Z",
@@ -2391,14 +2399,6 @@
           "size": 18361483,
           "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.16/mydouyin-ios-0.4.16-unsigned.ipa",
           "localizedDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.16 (embedded app version 0.4.16). Requires iOS 15.0 or later.",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.4.15",
-          "date": "2026-12-24T14:20:15Z",
-          "size": 18209190,
-          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.15/mydouyin-ios-0.4.15-unsigned.ipa",
-          "localizedDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.15 (embedded app version 0.4.15). Requires iOS 15.0 or later.",
           "minOSVersion": "15.0"
         }
       ]
@@ -2499,6 +2499,26 @@
     }
   ],
   "news": [
+    {
+      "title": "Upstream update: Provenance Alpha 3.4.0",
+      "identifier": "auto-Provenance-Emu-Provenance-976044354",
+      "caption": "Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.",
+      "date": "2026-12-31T05:00:31Z",
+      "tintColor": "6E5CE6",
+      "imageURL": "https://github.com/Provenance-Emu.png",
+      "notify": true,
+      "url": "https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"
+    },
+    {
+      "title": "Upstream update: MyDouyin 0.4.25",
+      "identifier": "auto-margbug01-MyDouyin-976261414",
+      "caption": "Detected official release mobile-v0.4.25 from margbug01/MyDouyin. The IPA reports app version 0.4.25 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2026-12-31T05:55:41Z",
+      "tintColor": "4455AA",
+      "imageURL": "https://github.com/margbug01.png",
+      "notify": true,
+      "url": "https://github.com/margbug01/MyDouyin/releases/tag/mobile-v0.4.25"
+    },
     {
       "title": "Upstream update: Provenance Alpha 3.4.0",
       "identifier": "auto-Provenance-Emu-Provenance-971657847",
@@ -2778,26 +2798,6 @@
       "imageURL": "https://github.com/willfaust.png",
       "notify": true,
       "url": "https://github.com/willfaust/Madeira/releases/tag/v0.3.23"
-    },
-    {
-      "title": "Upstream update: SideInstaller 2.7.2",
-      "identifier": "auto-FrizzleM-SideInstaller-949605710",
-      "caption": "Detected official release v2.7.2 from FrizzleM/SideInstaller. The IPA reports app version 2.7.2 and requires iOS 17.4. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-12-27T01:17:13Z",
-      "tintColor": "00C7BE",
-      "imageURL": "https://github.com/FrizzleM.png",
-      "notify": true,
-      "url": "https://github.com/FrizzleM/SideInstaller/releases/tag/v2.7.2"
-    },
-    {
-      "title": "Upstream update: Pocket8 2.1.0",
-      "identifier": "auto-jevonlipsey-pico-ios-948610213",
-      "caption": "Detected official release v2.1.0 from jevonlipsey/pico-ios. The IPA reports app version 2.1.0 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-12-26T21:03:00Z",
-      "tintColor": "FF9500",
-      "imageURL": "https://github.com/jevonlipsey.png",
-      "notify": true,
-      "url": "https://github.com/jevonlipsey/pico-ios/releases/tag/v2.1.0"
     }
   ],
   "headerURL": "https://kb01111.github.io/Sideload-Sources/assets/og-image.png"
