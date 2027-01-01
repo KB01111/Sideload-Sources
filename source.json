@@ -2322,13 +2322,21 @@
         "privacy": []
       },
       "screenshots": [],
-      "version": "0.4.26",
-      "versionDate": "2026-12-31T15:16:14Z",
-      "versionDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.26 (embedded app version 0.4.26). Requires iOS 15.0 or later.",
-      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.26/mydouyin-ios-0.4.26-unsigned.ipa",
-      "size": 23202543,
+      "version": "0.4.27",
+      "versionDate": "2027-01-01T17:52:11Z",
+      "versionDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.27 (embedded app version 0.4.27). Requires iOS 15.0 or later.",
+      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.27/mydouyin-ios-0.4.27-unsigned.ipa",
+      "size": 23492164,
       "minOSVersion": "15.0",
       "versions": [
+        {
+          "version": "0.4.27",
+          "date": "2027-01-01T17:52:11Z",
+          "size": 23492164,
+          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.27/mydouyin-ios-0.4.27-unsigned.ipa",
+          "localizedDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.27 (embedded app version 0.4.27). Requires iOS 15.0 or later.",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.4.26",
           "date": "2026-12-31T15:16:14Z",
@@ -2400,14 +2408,6 @@
           "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.18/mydouyin-ios-0.4.18-unsigned.ipa",
           "localizedDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.18 (embedded app version 0.4.18). Requires iOS 15.0 or later.",
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.4.17",
-          "date": "2026-12-25T09:44:09Z",
-          "size": 18383348,
-          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.17/mydouyin-ios-0.4.17-unsigned.ipa",
-          "localizedDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.17 (embedded app version 0.4.17). Requires iOS 15.0 or later.",
-          "minOSVersion": "15.0"
         }
       ]
     },
@@ -2425,13 +2425,21 @@
         "privacy": []
       },
       "screenshots": [],
-      "version": "2.3.0",
-      "versionDate": "2026-12-22T17:28:23Z",
-      "versionDescription": "Automatically tracked IPA from ccch1mneyyy/dsh-Go, upstream release v2.3.0 (embedded app version 2.3.0). Requires iOS 15.0 or later.",
-      "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.3.0/dsh-go-2.3.0-ios-unsigned.ipa",
-      "size": 171934776,
+      "version": "2.4.0",
+      "versionDate": "2027-01-01T15:49:15Z",
+      "versionDescription": "Automatically tracked IPA from ccch1mneyyy/dsh-Go, upstream release v2.4.0 (embedded app version 2.4.0). Requires iOS 15.0 or later.",
+      "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.4.0/dsh-go-2.4.0-ios-unsigned.ipa",
+      "size": 173999024,
       "minOSVersion": "15.0",
       "versions": [
+        {
+          "version": "2.4.0",
+          "date": "2027-01-01T15:49:15Z",
+          "size": 173999024,
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.4.0/dsh-go-2.4.0-ios-unsigned.ipa",
+          "localizedDescription": "Automatically tracked IPA from ccch1mneyyy/dsh-Go, upstream release v2.4.0 (embedded app version 2.4.0). Requires iOS 15.0 or later.",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "2.3.0",
           "date": "2026-12-22T17:28:23Z",
@@ -2507,6 +2515,26 @@
     }
   ],
   "news": [
+    {
+      "title": "Upstream update: MyDouyin 0.4.27",
+      "identifier": "auto-margbug01-MyDouyin-985069809",
+      "caption": "Detected official release mobile-v0.4.27 from margbug01/MyDouyin. The IPA reports app version 0.4.27 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2027-01-01T17:52:11Z",
+      "tintColor": "4455AA",
+      "imageURL": "https://github.com/margbug01.png",
+      "notify": true,
+      "url": "https://github.com/margbug01/MyDouyin/releases/tag/mobile-v0.4.27"
+    },
+    {
+      "title": "Upstream update: DSH Go 2.4.0",
+      "identifier": "auto-ccch1mneyyy-dsh-Go-984511585",
+      "caption": "Detected official release v2.4.0 from ccch1mneyyy/dsh-Go. The IPA reports app version 2.4.0 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
+      "date": "2027-01-01T15:49:15Z",
+      "tintColor": "4455AA",
+      "imageURL": "https://github.com/ccch1mneyyy.png",
+      "notify": true,
+      "url": "https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v2.4.0"
+    },
     {
       "title": "Upstream update: SideInstaller 2.7.5",
       "identifier": "auto-FrizzleM-SideInstaller-983447270",
@@ -2786,26 +2814,6 @@
       "imageURL": "https://github.com/mrdrvt99.png",
       "notify": true,
       "url": "https://github.com/itzzace/ytkace/releases/tag/v1.3.2"
-    },
-    {
-      "title": "Upstream update: Husk 3.5.1",
-      "identifier": "auto-Leviidev-Husk-954749754",
-      "caption": "Detected official release 3.5.1 from Leviidev/Husk. The IPA reports app version 3.5.1 and requires iOS 15.5. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-12-27T22:20:24Z",
-      "tintColor": "4455AA",
-      "imageURL": "https://github.com/Leviidev.png",
-      "notify": true,
-      "url": "https://github.com/Leviidev/Husk/releases/tag/3.5.1"
-    },
-    {
-      "title": "Upstream update: LiveContainer 3.8.18",
-      "identifier": "auto-LiveContainer-LiveContainer-952393553",
-      "caption": "Detected official release nightly from LiveContainer/LiveContainer. The IPA reports app version 3.8.18 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.",
-      "date": "2026-12-27T13:27:15Z",
-      "tintColor": "AF52DE",
-      "imageURL": "https://github.com/LiveContainer.png",
-      "notify": true,
-      "url": "https://github.com/LiveContainer/LiveContainer/releases/tag/nightly"
     }
   ],
   "headerURL": "https://kb01111.github.io/Sideload-Sources/assets/og-image.png"

@@ -553,24 +553,24 @@
       "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.4/IPA-Watch-1.4-unsigned.ipa"
     },
     "margbug01/MyDouyin": {
-      "releaseId": 505510651,
-      "tag": "mobile-v0.4.26",
-      "assetId": 978710248,
-      "assetUpdatedAt": "2026-12-31T15:15:35Z",
-      "version": "0.4.26",
+      "releaseId": 506737757,
+      "tag": "mobile-v0.4.27",
+      "assetId": 985069809,
+      "assetUpdatedAt": "2027-01-01T17:52:09Z",
+      "version": "0.4.27",
       "minOSVersion": "15.0",
-      "size": 23202543,
-      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.26/mydouyin-ios-0.4.26-unsigned.ipa"
+      "size": 23492164,
+      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.27/mydouyin-ios-0.4.27-unsigned.ipa"
     },
     "ccch1mneyyy/dsh-Go": {
-      "releaseId": 493205809,
-      "tag": "v2.3.0",
-      "assetId": 922941767,
-      "assetUpdatedAt": "2026-12-22T17:28:16Z",
-      "version": "2.3.0",
+      "releaseId": 506623997,
+      "tag": "v2.4.0",
+      "assetId": 984511585,
+      "assetUpdatedAt": "2027-01-01T15:46:57Z",
+      "version": "2.4.0",
       "minOSVersion": "15.0",
-      "size": 171934776,
-      "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.3.0/dsh-go-2.3.0-ios-unsigned.ipa"
+      "size": 173999024,
+      "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.4.0/dsh-go-2.4.0-ios-unsigned.ipa"
     },
     "cwuom/NeriPlayer": {
       "releaseId": 499487040,
