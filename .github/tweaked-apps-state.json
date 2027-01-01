@@ -343,14 +343,14 @@
       "downloadURL": "https://github.com/altstoreio/AltStore/releases/download/v2.3/AltStore_Classic_Notarized_2_3.ipa"
     },
     "FrizzleM/SideInstaller": {
-      "releaseId": 502796575,
-      "tag": "v2.7.4",
-      "assetId": 966604917,
-      "assetUpdatedAt": "2026-12-29T17:56:22Z",
-      "version": "2.7.4",
+      "releaseId": 506416384,
+      "tag": "v2.7.5",
+      "assetId": 983447270,
+      "assetUpdatedAt": "2027-01-01T11:43:38Z",
+      "version": "2.7.5",
       "minOSVersion": "17.4",
-      "size": 14075619,
-      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.4/SideInstaller.ipa"
+      "size": 14078940,
+      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.5/SideInstaller.ipa"
     },
     "Leviidev/Henge": {
       "releaseId": 441067590,
