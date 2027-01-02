@@ -5,12 +5,36 @@
   <id>https://kb01111.github.io/Sideload-Sources/feed.xml</id>
   <link href="https://kb01111.github.io/Sideload-Sources/feed.xml" rel="self"/>
   <link href="https://kb01111.github.io/Sideload-Sources/" rel="alternate" type="text/html"/>
-  <updated>2027-01-02T03:56:50Z</updated>
+  <updated>2027-01-02T12:17:17Z</updated>
   <author><name>KB01111</name><uri>https://github.com/KB01111</uri></author>
   <icon>https://kb01111.github.io/Sideload-Sources/assets/og-image.png</icon>
   <logo>https://kb01111.github.io/Sideload-Sources/assets/og-image.png</logo>
   <rights>Catalog metadata under the MIT License; apps remain under their upstream licenses.</rights>
   <generator uri="https://github.com/KB01111/Sideload-Sources">catalog_docs.py</generator>
+  <entry>
+    <title>Upstream update: TwinDesk 4.0.1</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-InukaAsith-TwinDesk-989239951</id>
+    <link href="https://github.com/InukaAsith/TwinDesk/releases/tag/v4.0.1"/>
+    <updated>2027-01-02T12:17:17Z</updated>
+    <summary>Detected official release v4.0.1 from InukaAsith/TwinDesk. The IPA reports app version 4.0.1 and requires iOS 16.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
+    <category term="catalog-update"/>
+  </entry>
+  <entry>
+    <title>Upstream update: Madeira 0.3.35</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-willfaust-Madeira-988886983</id>
+    <link href="https://github.com/willfaust/Madeira/releases/tag/v0.3.35"/>
+    <updated>2027-01-02T10:05:27Z</updated>
+    <summary>Detected official release v0.3.35 from willfaust/Madeira. The IPA reports app version 0.3.35 and requires iOS 18.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
+    <category term="catalog-update"/>
+  </entry>
+  <entry>
+    <title>Upstream update: MyDouyin 0.4.28</title>
+    <id>https://kb01111.github.io/Sideload-Sources/news/auto-margbug01-MyDouyin-988967620</id>
+    <link href="https://github.com/margbug01/MyDouyin/releases/tag/mobile-v0.4.28"/>
+    <updated>2027-01-02T10:15:41Z</updated>
+    <summary>Detected official release mobile-v0.4.28 from margbug01/MyDouyin. The IPA reports app version 0.4.28 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
+    <category term="catalog-update"/>
+  </entry>
   <entry>
     <title>Upstream update: GuoApp 2.0.7</title>
     <id>https://kb01111.github.io/Sideload-Sources/news/auto-Xanerix-guoapp-987501403</id>
@@ -225,30 +249,6 @@
     <link href="https://github.com/FrizzleM/SideInstaller/releases/tag/v2.7.3"/>
     <updated>2026-12-28T11:36:44Z</updated>
     <summary>Detected official release v2.7.3 from FrizzleM/SideInstaller. The IPA reports app version 2.7.3 and requires iOS 17.4. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
-    <category term="catalog-update"/>
-  </entry>
-  <entry>
-    <title>Upstream update: MyDouyin 0.4.21</title>
-    <id>https://kb01111.github.io/Sideload-Sources/news/auto-margbug01-MyDouyin-957696719</id>
-    <link href="https://github.com/margbug01/MyDouyin/releases/tag/mobile-v0.4.21"/>
-    <updated>2026-12-28T10:15:41Z</updated>
-    <summary>Detected official release mobile-v0.4.21 from margbug01/MyDouyin. The IPA reports app version 0.4.21 and requires iOS 15.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
-    <category term="catalog-update"/>
-  </entry>
-  <entry>
-    <title>Upstream update: Provenance Alpha 3.4.0</title>
-    <id>https://kb01111.github.io/Sideload-Sources/news/auto-Provenance-Emu-Provenance-956232521</id>
-    <link href="https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"/>
-    <updated>2026-12-28T04:40:04Z</updated>
-    <summary>Detected official release alpha from Provenance-Emu/Provenance. The IPA reports app version 3.4.0 and requires iOS 17.0. Catalog metadata was refreshed by the scheduled GitHub Action. The IPA's embedded app version is unchanged, so SideStore may not display its normal Update button even though the upstream package changed; refresh the source and reinstall manually if you need this tweak-only rebuild.</summary>
-    <category term="catalog-update"/>
-  </entry>
-  <entry>
-    <title>Upstream update: Madeira 0.3.30</title>
-    <id>https://kb01111.github.io/Sideload-Sources/news/auto-willfaust-Madeira-956177765</id>
-    <link href="https://github.com/willfaust/Madeira/releases/tag/v0.3.30"/>
-    <updated>2026-12-28T04:27:03Z</updated>
-    <summary>Detected official release v0.3.30 from willfaust/Madeira. The IPA reports app version 0.3.30 and requires iOS 18.0. Catalog metadata was refreshed by the scheduled GitHub Action. SideStore can offer the newer version after the source refresh; you still need to tap its Update button in SideStore.</summary>
     <category term="catalog-update"/>
   </entry>
 </feed>
