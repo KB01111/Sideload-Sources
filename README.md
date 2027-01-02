@@ -95,7 +95,7 @@ The catalog currently contains **55 entries** across seven categories. Everythin
 | [**Feather**](https://kb01111.github.io/Sideload-Sources/apps/feather.html) | On-device IPA signer &amp; installer | `2.10.0` | 16.0+ | [claration/feather](https://github.com/claration/feather/releases) |
 | [**Flectar Mail**](https://kb01111.github.io/Sideload-Sources/apps/flectar-mail.html) | Built from the ground up for speed | `0.1.0` | 17.0+ | [flectar/mail](https://github.com/flectar/mail/releases) |
 | [**GestaltX**](https://kb01111.github.io/Sideload-Sources/apps/gestaltx.html) | An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device | `1.2.4` | 26.0+ | [huami1314/GestaltX](https://github.com/huami1314/GestaltX/releases) |
-| [**GuoApp**](https://kb01111.github.io/Sideload-Sources/apps/guoapp.html) | Community-maintained iOS app | `2.0.6` | 15.5+ | [Xanerix/guoapp](https://github.com/Xanerix/guoapp/releases) |
+| [**GuoApp**](https://kb01111.github.io/Sideload-Sources/apps/guoapp.html) | Community-maintained iOS app | `2.0.7` | 15.5+ | [Xanerix/guoapp](https://github.com/Xanerix/guoapp/releases) |
 | [**Henge**](https://kb01111.github.io/Sideload-Sources/apps/henge.html) | Run macOS on iOS and iPadOS | `0.3.0` | 17.0+ | [Leviidev/Henge](https://github.com/Leviidev/Henge/releases) |
 | [**IPA Watch**](https://kb01111.github.io/Sideload-Sources/apps/ipa-watch.html) | Track GitHub releases for sideloaded iOS apps | `1.4` | 16.0+ | [ahalotaibi/IPA-Watch](https://github.com/ahalotaibi/IPA-Watch/releases) |
 | [**iSH**](https://kb01111.github.io/Sideload-Sources/apps/ish.html) | Linux shell on iOS - Alpine via usermode x86 emulation | `1.3.3` | 11.0+ | [ish-app/ish](https://github.com/ish-app/ish/releases) |
@@ -216,4 +216,4 @@ If this source saved you a search, a broken download or a sketchy mirror, a star
 
 The catalog tooling, documentation and generated metadata in this repository are released under the [MIT License](LICENSE). App packages remain the property of their upstream authors and are governed by their own licenses. This project is not affiliated with Apple, SideStore, AltStore, or any app vendor.
 
-<!-- seo-state:d34779e73012cc50 -->
+<!-- seo-state:2f995cc41a1a5c5d -->

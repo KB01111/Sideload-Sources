@@ -82,15 +82,14 @@
       "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.31/Madeira-0.3.31.ipa"
     },
     "Xanerix/guoapp": {
-      "releaseId": 465793456,
-      "tag": "app-v2.0.6-118",
-      "assetId": 820505545,
-      "assetUpdatedAt": "2026-12-02T03:56:22Z",
-      "version": "2.0.6",
+      "releaseId": 507214450,
+      "tag": "app-v2.0.7-119",
+      "assetId": 987501403,
+      "assetUpdatedAt": "2027-01-02T03:56:48Z",
+      "version": "2.0.7",
       "minOSVersion": "15.5",
-      "size": 49682434,
-      "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-v2.0.6-118/guoapp-2.0.6%2B118-ios-unsigned.ipa",
-      "discoveredAt": "2026-12-04T03:27:49.194151Z"
+      "size": 56375478,
+      "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-v2.0.7-119/guoapp-2.0.7%2B119-ios-unsigned.ipa"
     },
     "RileyTestut/Delta": {
       "releaseId": 164904258,
